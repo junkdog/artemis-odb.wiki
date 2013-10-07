@@ -1,3 +1,4 @@
+- **[[Home|Home]]**
 - **[[About|About]]**
 - **[[Manual|Manual]]**
 	- [[Introduction|Manual#Introduction]]
