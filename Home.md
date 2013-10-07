@@ -2,6 +2,7 @@
 
  - **[About](wiki/About)**
  - **[Manual](wiki/Manual)**
+ - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 
 ## Preamble
 
