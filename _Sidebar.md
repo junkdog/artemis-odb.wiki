@@ -1,5 +1,5 @@
 - **[About](wiki/About)**
-- **[Manual](wiki/Manual)**
+- **[Manual](/wiki/Manual)**
 	- [Introduction](Manual#Introduction)
 	- [Internals and small history](Manual#InternalsAndSmallHistory)
 	- [World](Manual#World)
