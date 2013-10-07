@@ -1,7 +1,7 @@
 - **[[Home|Home]]**
 - **[[About|About]]**
 - **[[Manual|Manual]]**
-	- [[Introduction|Manual#Introduction]]
+	- [[Introduction|Manual#wiki-Introduction]]
 	- [[Internals and small history|Manual#InternalsAndSmallHistory]]
 	- [[World|Manual#World]]
 	- [[Entity|Manual#Entity]]
