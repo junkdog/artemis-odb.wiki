@@ -1,7 +1,7 @@
 ## com.artemis.Component
 The original component type.
 
-### Pros (assuming nearly all entities use have the component)
+### Pros
   - Easiest to work with
   - The only component type which _"safely"_ can be shared between multiple entity instances (such as marker-type components, that don't hold any actual data except for the type itself).
 
