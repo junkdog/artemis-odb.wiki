@@ -7,6 +7,7 @@
 - [World](#World)
 - [Entity](#Entity)
 - [Component](#Component)
+	- [Component-Types](Component Types) (new in 0.5.0)
 - [ComponentMapper](#ComponentMapper)
 - [Managers](#Managers)
 	- [EntityManager](#EntityManager)
