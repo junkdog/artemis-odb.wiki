@@ -82,6 +82,7 @@ Components are pure data classes, they do not have any logic in them other than 
 
 All components extend the Component class, which the framework relies on to differentiate them from other classes.
 
+Version `0.5.0` introduces additional component types, see [Component-Types] for more info.
 
 ## <a id="ComponentMapper"></a>ComponentMapper
 
