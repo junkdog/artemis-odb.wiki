@@ -5,7 +5,7 @@
  - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 
 ## New in `0.4.1-SNAPSHOT`
- - **[Component Types](Component Types)**
+ - **[Component Types](https://github.com/junkdog/artemis-odb/wiki/Component%20Types)**
 
 ## Preamble
 
