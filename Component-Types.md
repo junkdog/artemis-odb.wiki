@@ -19,7 +19,7 @@ Pooled components are recycled once they're removed from an entity. Use in situa
 
 ### Cons
   - Somewhat cumbersome to implement vs normal components.
-    - `@PackedWeaver` can however be used to automate the conversion.
+    - `@PooledWeaver` can however be used to automate the conversion.
 
 ## com.artemis.PackedComponent
 Packed components only exist as a single instance per `CompoentMapper` plus one held by the `ComponentManager`. The template implementation uses a static primitive array to hold the data for all entities.
