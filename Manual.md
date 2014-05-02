@@ -221,31 +221,31 @@ public class MovementSystem extends EntityProcessingSystem {
 
 You can compose aspects by using three types of conditions. The first one is the default, the AND conditions, where an entity must possess all of the specified component types.
 
-The Aspect will require the entity to possess A and B and C:
+The Aspect will require the entity to possess A, B, and C:
 
 ```java
 Aspect.getAspectForAll(A, B, C)
 ```
 
-The Aspect will require the entity to possess at least one of X or Y or Z:
+The Aspect will require the entity to possess at least one of X, Y, or Z:
 
 ```java
 Aspect.getAspectForOne(X, Y, Z)
 ```
 
-The Aspect will require the entity to possess at least one of X or Y or Z:
+The Aspect will require the entity to possess all of A, B, and C but none of U or V:
 
 ```java
 Aspect.getAspectForAll(A, B, C).exclude(U, V)
 ```
 
-Or all entities possessing (A,B,C) and one of (X,Y,Z) but none of (U,V):
+Or all entities possessing A, B, and C, one of X, Y, or Z, and none of U or V:
 
 ```java
 Aspect.getAspectForAll(A, B, C).one(X, Y, Z).exclude(U, V)
 ```
 
-You can consider the matching as: (AND mix) && (OR mix) && !(OR mix)
+You can consider the matching as: (A and C and B) AND (X or Y or Z) AND !(U or V)
 
 
 ## <a id="EntitySystem"></a>Entity System
