@@ -4,7 +4,10 @@
  - **[Manual](wiki/Manual)**
  - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 
-## New in `0.4.1-SNAPSHOT`
+## New in `0.5.1-SNAPSHOT`
+ - **[Component Dependency Matrix]**
+
+## New in `0.5.0`
  - **[Component Types](https://github.com/junkdog/artemis-odb/wiki/Component%20Types)**
 
 ## Preamble
