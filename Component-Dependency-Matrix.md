@@ -1,5 +1,5 @@
 ## What it does
-Generates an html report over describing the relationship between systems, managers and components.
+Generates an html report describing the relationship between systems, managers and components.
 
 ## Example
  - [Naturally Selected 2d][ns2d] ([github](https://github.com/DaanVanYperen/naturally-selected-2d))
