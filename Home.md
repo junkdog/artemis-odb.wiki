@@ -5,7 +5,8 @@
  - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 
 ## New in `0.5.1-SNAPSHOT`
- - **[Component Dependency Matrix](https://github.com/junkdog/artemis-odb/wiki/Component-Dependency-Matrix)**
+ - **[[Packed Weaver]]:** *struct* emulation in artemis.
+ - **[[Component Dependency Matrix]]:** Generate reports for project's internal structure.
 
 ## New in `0.5.0`
  - **[Component Types](https://github.com/junkdog/artemis-odb/wiki/Component%20Types)**
