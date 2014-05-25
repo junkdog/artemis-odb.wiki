@@ -1,5 +1,10 @@
 ## How to use weave faux structs with `@PackedWeaver`
 
+Packed components offer a way to lay out components contiguously in memory. This oftentimes involves a lot of boilerplate and inconvenient obfuscation from too many getters/setters/mutator methods.
+
+`@PackedWeaver` offers a simple way of achieving a more memory-friendly layout without introducing any of the boilerplate usually associated with these kind of optimizations.
+
+
 #### Component requirements
 
 - Only primitive types are permitted for fields. Objects aren't welcome.
@@ -34,7 +39,77 @@ generated methods. Ergo, getters/setters are still invoked, it's just happening 
 the scenes.
 
 
+#### Playing nice with IDE:s
+
+Many IDE:s editors are tightly coupled with the compiler. Eclipse is happy to start
+complaining once it notices that the fields have gone missing, but still thinks that
+classes are trying to invoke those.
+
+Add the following to the `pom.xml`:
+
+```xml
+    <properties>
+        <artemis.ideFriendlyPacking>false</artemis.ideFriendlyPacking>
+        <artemis.enableArtemisPlugin>true</artemis.enableArtemisPlugin>
+    </properties>
+
+    <profiles>
+        <profile>
+            <id>ide</id>
+            <properties>
+                <artemis.ideFriendlyPacking>true</artemis.ideFriendlyPacking>
+            </properties>
+        </profile>
+    </profiles>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>net.onedaybeard.artemis</groupId>
+                <artifactId>artemis-odb-maven-plugin</artifactId>
+                <version>${project.version}</version>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>artemis</goal> <!-- weaving -->
+                            <goal>matrix</goal> <!-- CDM report -->
+                        </goals>
+                        <configuration>
+                            <ideFriendlyPacking>${artemis.ideFriendlyPacking}</ideFriendlyPacking>
+                            <enableArtemisPlugin>${artemis.enabled}</enableArtemisPlugin>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+```
+
+Then configure the IDE to always run with the `ide` profile. In eclipse, it's under `project properties -> Maven -> Active Maven Profiles (comma separated)`.
+
+
+#### Referencing several components of the same type at once
+
+Each `ComponentMapper` has its own instance of the `PackedComponent` which it is acting on. This can be problematic when two simultaneous references are required inside the same scope. To overcome this either create a 2nd mapper of the same type or tuck away an extra instance of the component type with `ComponentMapper#get(entity, forceNewInstance)`
+
+
 #### Internal representation reference
+
+Reusing the example from the top of the page:
+
+```java
+    @PackedWeaver
+    public class ExampleComponent extends Component {
+        public float x;
+        public float y;
+
+        public void set(Vec2f vec) {
+            this.x,= vec.x;
+            this.y = vec.y;
+        }
+    }
+```
+
 
 The above class looks something like this after it's been compiled:
 
@@ -87,3 +162,7 @@ The above class looks something like this after it's been compiled:
         }
     }
 ```
+
+#### Resources
+
+- Adam Martin's [Data Structures for Entity Systems: Contiguous memory](http://t-machine.org/index.php/2014/03/08/data-structures-for-entity-systems-contiguous-memory/).
