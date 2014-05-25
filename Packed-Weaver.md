@@ -1,4 +1,3 @@
-
 ## How to use weave faux structs with `@PackedWeaver`
 
 #### Component requirements
@@ -35,7 +34,7 @@ generated methods. Ergo, getters/setters are still invoked, it's just happening 
 the scenes.
 
 
-### Internal representation reference
+#### Internal representation reference
 
 The above class looks something like this after it's been compiled:
 
