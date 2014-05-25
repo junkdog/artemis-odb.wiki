@@ -76,7 +76,6 @@ Add the following to the `pom.xml`:
                         </goals>
                         <configuration>
                             <ideFriendlyPacking>${artemis.ideFriendlyPacking}</ideFriendlyPacking>
-                            <enableArtemisPlugin>${artemis.enabled}</enableArtemisPlugin>
                         </configuration>
                     </execution>
                 </executions>
