@@ -41,11 +41,11 @@ the scenes.
 
 #### Playing nice with IDE:s
 
-Many IDE:s editors are tightly coupled with the compiler. Eclipse is happy to start
-complaining once it notices that the fields have gone missing, but still thinks that
+Most IDE editors are tightly coupled with the compiler. Eclipse tends to bail out 
+once it notices that fields have gone missing, but still thinks that
 classes are trying to invoke those.
 
-Add the following to the `pom.xml`:
+To overcome this, tell artemis to keep the original fields in the components (they're just there to keep the IDE happy, they aren't actually used). Add the following to the `pom.xml`:
 
 ```xml
     <properties>
