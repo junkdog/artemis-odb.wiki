@@ -66,7 +66,7 @@ To overcome this, tell artemis to keep the original fields in the components (th
             <plugin>
                 <groupId>net.onedaybeard.artemis</groupId>
                 <artifactId>artemis-odb-maven-plugin</artifactId>
-                <version>${project.version}</version>
+                <version>0.6.0</version>
                 <executions>
                     <execution>
                         <goals>
