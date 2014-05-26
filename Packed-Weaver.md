@@ -1,4 +1,4 @@
-## How to weave off-heap faux structs with `@PackedWeaver`
+## Weaving off-heap faux structs with `@PackedWeaver`
 
 Packed components offer a way to lay out components contiguously in memory. This oftentimes involves a lot of boilerplate and inconvenient obfuscation from too many getters/setters/mutator methods.
 
