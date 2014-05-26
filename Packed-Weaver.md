@@ -50,7 +50,6 @@ Add the following to the `pom.xml`:
 ```xml
     <properties>
         <artemis.ideFriendlyPacking>false</artemis.ideFriendlyPacking>
-        <artemis.enableArtemisPlugin>true</artemis.enableArtemisPlugin>
     </properties>
 
     <profiles>
