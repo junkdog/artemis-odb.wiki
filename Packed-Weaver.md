@@ -24,7 +24,7 @@ public class ExampleComponent extends Component {
     public float y;
 
     public void set(Vec2f vec) {
-        this.x,= vec.x;
+        this.x = vec.x;
         this.y = vec.y;
     }
 }
