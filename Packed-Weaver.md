@@ -134,8 +134,6 @@ public class ExampleComponent extends PackedComponent {
 
     private static void $grow() {
         ByteBuffer newBuffer = ByteBuffer.allocateDirect($data.capacity() * 2);
-        newBuffer.put($data);
-        
         for (int i = 0, s = $data.capacity(); s > i; i++)
             newBuffer.put(i, $data.get(i));
         
