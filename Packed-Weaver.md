@@ -20,13 +20,13 @@ the component with `@PackedWeaver`:
 ```java
 @PackedWeaver
 public class ExampleComponent extends Component {
-	public float x;
-	public float y;
+    public float x;
+    public float y;
 
-	public void set(Vec2f vec) {
-		this.x,= vec.x;
-		this.y = vec.y;
-	}
+    public void set(Vec2f vec) {
+        this.x,= vec.x;
+        this.y = vec.y;
+    }
 }
 ```
 
@@ -49,37 +49,37 @@ To overcome this, tell artemis to keep the original fields in the components (th
 
 ```xml
 <properties>
-	<artemis.ideFriendlyPacking>false</artemis.ideFriendlyPacking>
+    <artemis.ideFriendlyPacking>false</artemis.ideFriendlyPacking>
 </properties>
 
 <profiles>
-	<profile>
-		<id>ide</id>
-		<properties>
-			<artemis.ideFriendlyPacking>true</artemis.ideFriendlyPacking>
-		</properties>
-	</profile>
+    <profile>
+        <id>ide</id>
+        <properties>
+            <artemis.ideFriendlyPacking>true</artemis.ideFriendlyPacking>
+        </properties>
+    </profile>
 </profiles>
 
 <build>
-	<plugins>
-		<plugin>
-			<groupId>net.onedaybeard.artemis</groupId>
-			<artifactId>artemis-odb-maven-plugin</artifactId>
-			<version>0.6.0</version>
-			<executions>
-				<execution>
-					<goals>
-						<goal>artemis</goal> <!-- weaving -->
-						<goal>matrix</goal> <!-- CDM report -->
-					</goals>
-					<configuration>
-						<ideFriendlyPacking>${artemis.ideFriendlyPacking}</ideFriendlyPacking>
-					</configuration>
-				</execution>
-			</executions>
-		</plugin>
-	</plugins>
+    <plugins>
+        <plugin>
+            <groupId>net.onedaybeard.artemis</groupId>
+            <artifactId>artemis-odb-maven-plugin</artifactId>
+            <version>0.6.0</version>
+            <executions>
+                <execution>
+                    <goals>
+                        <goal>artemis</goal> <!-- weaving -->
+                        <goal>matrix</goal> <!-- CDM report -->
+                    </goals>
+                    <configuration>
+                        <ideFriendlyPacking>${artemis.ideFriendlyPacking}</ideFriendlyPacking>
+                    </configuration>
+                </execution>
+            </executions>
+        </plugin>
+    </plugins>
 </build>
 ```
 
@@ -98,13 +98,13 @@ Reusing the example from the top of the page:
 ```java
 @PackedWeaver
 public class ExampleComponent extends Component {
-	public float x;
-	public float y;
+    public float x;
+    public float y;
 
-	public void set(Vec2f vec) {
-		this.x,= vec.x;
-		this.y = vec.y;
-	}
+    public void set(Vec2f vec) {
+        this.x,= vec.x;
+        this.y = vec.y;
+    }
 }
 ```
 
@@ -114,50 +114,54 @@ The above class looks something like this after it's been compiled:
 ```java
 public class ExampleComponent extends PackedComponent {
 
-	private int $stride;
-	private static final int $_SIZE_OF = 8; // float + float = 8 bytes
-	private static ByteBuffer $data = ByteBuffer.allocateDirect(128 * $_SIZE_OF);
+    private int $stride;
+    private static final int $_SIZE_OF = 8; // float + float = 8 bytes
+    private static ByteBuffer $data = ByteBuffer.allocateDirect(128 * $_SIZE_OF);
 
 
-	@Override
-	protected PackedComponent forEntity(Entity e) {
-		this.$stride = $_SIZE_OF * e.getId();
-		if (($data.capacity() - $_SIZE_OF) <= $stride) $grow();
-		return this;
-	}
+    @Override
+    protected PackedComponent forEntity(Entity e) {
+        this.$stride = $_SIZE_OF * e.getId();
+        if (($data.capacity() - $_SIZE_OF) <= $stride) $grow();
+        return this;
+    }
 
-	@Override
-	protected void reset() {
-		$data.putFloat($stride + 0, 0);
-		$data.putFloat($stride + 4, 0);
-	}
+    @Override
+    protected void reset() {
+        $data.putFloat($stride + 0, 0);
+        $data.putFloat($stride + 4, 0);
+    }
 
-	private static void $grow() {
-		ByteBuffer newBuffer = ByteBuffer.allocateDirect($data.capacity() * 2);
-		newBuffer.put($data);
-		$data = newBuffer;
-	}
+    private static void $grow() {
+        ByteBuffer newBuffer = ByteBuffer.allocateDirect($data.capacity() * 2);
+        newBuffer.put($data);
+        
+        for (int i = 0, s = $data.capacity(); s > i; i++)
+            newBuffer.put(i, $data.get(i));
+        
+        $data = newBuffer;
+    }
 
-	public float x() {
-		return $data.getFloat($stride + 0);
-	}
+    public float x() {
+        return $data.getFloat($stride + 0);
+    }
 
-	public float y() {
-		return $data.getFloat($stride + 4);
-	}
+    public float y() {
+        return $data.getFloat($stride + 4);
+    }
 
-	public void x(float value) {
-		$data.putFloat($stride + 0, value);
-	}
+    public void x(float value) {
+        $data.putFloat($stride + 0, value);
+    }
 
-	public void y(float value) {
-		$data.putFloat($stride + 4, value);
-	}
+    public void y(float value) {
+        $data.putFloat($stride + 4, value);
+    }
 
-	public void set(Vec2f vec) {
-		$data.putFloat($stride + 0, v.x);
-		$data.putFloat($stride + 4, v.y);
-	}
+    public void set(Vec2f vec) {
+        $data.putFloat($stride + 0, v.x);
+        $data.putFloat($stride + 4, v.y);
+    }
 }
 ```
 
