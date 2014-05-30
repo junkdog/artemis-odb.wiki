@@ -180,9 +180,7 @@ c.a.PackedBenchmark.packed_position_world     avgt        50       40.279       
 c.a.PackedBenchmark.plain_position_world      avgt        50       40.705        0.082    us/op
 ```
 
-#### Running the benchmarks
-
-From artemis' root folder:
+To manually run the benchmarks - from artemis' root folder:
 
 ```
 mvn clean install
