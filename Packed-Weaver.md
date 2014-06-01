@@ -2,7 +2,12 @@
 
 Packed components offer a way to lay out components contiguously in memory. This oftentimes involves a lot of boilerplate and inconvenient obfuscation from too many getters/setters/mutator methods.
 
-`@PackedWeaver` offers a simple way of achieving a more memory-friendly layout without introducing any of the boilerplate usually associated with these kind of optimizations. It also works with android.
+`@PackedWeaver` offers a simple way of achieving a more memory-friendly layout without introducing any of the boilerplate usually associated with these kind of optimizations.
+
+#### At a glance
+- Structs for artemis.
+- Completely transparent. No extra code required.
+- Works with android too.
 
 
 #### Component requirements
@@ -34,7 +39,7 @@ Direct field access is permitted - even encouraged. By not using getters/setters
 accessing component values, one can write `exampleComponent.x += 4` instead of 
 `exampleComponent.setX(exampleComponent.getX() + 4)`.
 
-During compilation, each class accessing woven components are rewritten to act on the
+During compilation (post-compile), each class accessing woven components are rewritten to act on the
 generated methods. Ergo, getters/setters are still invoked, it's just happening behind
 the scenes.
 
