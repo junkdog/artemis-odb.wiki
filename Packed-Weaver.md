@@ -45,18 +45,19 @@ Most IDE editors are tightly coupled with the compiler. Eclipse tends to bail ou
 once it notices that fields have gone missing, but still thinks that
 classes are trying to invoke those.
 
-To overcome this, tell artemis to keep the original fields in the components (they're just there to keep the IDE happy, they aren't actually used). Add the following to the `pom.xml`:
+At the moment, it is recommended to only perform weaving when building the full project
+(ie, building from CLI or similar). Add the following to the `pom.xml`:
 
 ```xml
 <properties>
-    <artemis.ideFriendlyPacking>false</artemis.ideFriendlyPacking>
+    <artemis.enableArtemisPlugin>true</artemis.enableArtemisPlugin>
 </properties>
 
 <profiles>
     <profile>
         <id>ide</id>
         <properties>
-            <artemis.ideFriendlyPacking>true</artemis.ideFriendlyPacking>
+            <artemis.enableArtemisPlugin>false</artemis.enableArtemisPlugin>
         </properties>
     </profile>
 </profiles>
@@ -74,7 +75,7 @@ To overcome this, tell artemis to keep the original fields in the components (th
                         <goal>matrix</goal> <!-- CDM report -->
                     </goals>
                     <configuration>
-                        <ideFriendlyPacking>${artemis.ideFriendlyPacking}</ideFriendlyPacking>
+                        <enableArtemisPlugin>${artemis.enablePlugin}</enableArtemisPlugin>
                     </configuration>
                 </execution>
             </executions>
@@ -166,19 +167,32 @@ public class ExampleComponent extends PackedComponent {
 #### Performance
 
 *Take the results with a grain of salt. There are no guarantees that the benchmark is correct,
-but hopefully.*
+but hopefully. If you know your way around benchmarking, feel free to take a look at the code.*
 
 All benchmarks run `World#process` - at every 100th iteration an entity is deleted and then
-recreated. The *packed* and *plain* benchmarks have an additional system which updates a 
-single component for all entities at every iteration; *plain* and *packed* work with normal
-`com.artemis.Component' and 'com.artemis.PackedComponent' respectively.
+recreated. All benchmarks have an additional system updating a single component per entity,
+except *baseline* - which only iterates all entities without actually reading/updating the
+component.
+
+*plain*, *pooled* and *packed* work with normal `com.artemis.Component',
+`com.artemis.PooledComponent' and 'com.artemis.PackedComponent' respectively.
 
 ```
-Benchmark                                     Mode   Samples         Mean   Mean error    Units
-c.a.PackedBenchmark.baseline_world            avgt        50       40.219        0.046    us/op
-c.a.PackedBenchmark.packed_position_world     avgt        50       40.279        0.089    us/op
-c.a.PackedBenchmark.plain_position_world      avgt        50       40.705        0.082    us/op
+# VM invoker: /home/junkdog/opt/apps/jdk1.7.0_55/jre/bin/java
+
+Benchmark 
+c.a.ComponentTypeBenchmark.baseline_world     avgt        15       10.435        0.029    us/op
+c.a.ComponentTypeBenchmark.packed_world       avgt        15       41.457        0.166    us/op
+c.a.ComponentTypeBenchmark.plain_world        avgt        15       37.438        0.087    us/op
+c.a.ComponentTypeBenchmark.pooled_world       avgt        15       33.975        0.105    us/op
 ```
+
+**Reflecting on the results:**
+
+- The struct-like approach yields the worst performance; supposedly, due to the overhead from method calls vs direct field access.
+- EntitySystems don't internally impose any ordering on its entities - processing entities in ascending `entityId` order would reduce cache misses. [#87](../../issues/87)
+- ByteBuffer - injected by `@PackedWeaver` - performs boundary checks when invoking `get` and `put` methods. Weaving with `sun.misc.Unsafe` should perform better. Support for choosing between `java.nio.ByteBuffer` and `sun.misc.Unsafe` is planned for a post-0.6.0 release: [#86](../../issues/86)
+- `@PooledComponent` is likely to perform much worse in the real world. Be wary.
 
 To manually run the benchmarks - from artemis' root folder:
 
