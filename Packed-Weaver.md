@@ -186,10 +186,10 @@ component.
 # VM invoker: /home/junkdog/opt/apps/jdk1.7.0_55/jre/bin/java
 
 Benchmark 
-c.a.ComponentTypeBenchmark.baseline_world     avgt        15       10.435        0.029    us/op
-c.a.ComponentTypeBenchmark.packed_world       avgt        15       41.457        0.166    us/op
-c.a.ComponentTypeBenchmark.plain_world        avgt        15       37.438        0.087    us/op
-c.a.ComponentTypeBenchmark.pooled_world       avgt        15       33.975        0.105    us/op
+c.a.ComponentTypeBenchmark.baseline_world     avgt        15       10.821        0.138    us/op
+c.a.ComponentTypeBenchmark.packed_world       avgt        15       35.276        0.533    us/op
+c.a.ComponentTypeBenchmark.plain_world        avgt        15       30.739        0.195    us/op
+c.a.ComponentTypeBenchmark.pooled_world       avgt        15       28.426        0.043    us/op
 ```
 
 **Reflecting on the results:**
