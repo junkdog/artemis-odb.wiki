@@ -28,7 +28,7 @@ Generates an html report describing the relationship between systems, managers a
 
 ### From the command line
 ```
-$ java -jar artemis-odb-matrix-0.5.1-SNAPSHOT-cli.jar --help
+$ java -jar artemis-odb-matrix-0.6.0-cli.jar --help
 Usage: artemis-odb-matrix [options]
   Options:
   * -c, --cless-folder
