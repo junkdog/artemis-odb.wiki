@@ -2,7 +2,7 @@
 Generates an html report describing the relationship between systems, managers and components.
 
 ## Example
- - [Naturally Selected 2d][ns2d] ([github](https://github.com/DaanVanYperen/naturally-selected-2d))
+[![Shaman's Weirding Game: Component Dependency Matrix](https://raw.githubusercontent.com/wiki/junkdog/artemis-odb/images/cdm.png)](http://junkdog.github.io/matrix.html)
 
 ## Usage
 
