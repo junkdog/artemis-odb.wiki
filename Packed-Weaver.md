@@ -195,7 +195,7 @@ c.a.ComponentTypeBenchmark.pooled_world       avgt        15       28.426       
 **Reflecting on the results:**
 
 - The struct-like approach yields the worst performance; supposedly, due to the overhead from method calls vs direct field access.
-- EntitySystems don't internally impose any ordering on its entities - processing entities in ascending `entityId` order would reduce cache misses. [#87](../../issues/87)
+- ~~EntitySystems don't internally impose any ordering on its entities - processing entities in ascending `entityId` order would reduce cache misses. [#87](../../issues/87)~~ Fixed, improved performance throughout.
 - ByteBuffer - injected by `@PackedWeaver` - performs boundary checks when invoking `get` and `put` methods. Weaving with `sun.misc.Unsafe` should perform better. Support for choosing between `java.nio.ByteBuffer` and `sun.misc.Unsafe` is planned for a post-0.6.0 release: [#86](../../issues/86)
 - `@PooledComponent` is likely to perform much worse in the real world. Be wary.
 
