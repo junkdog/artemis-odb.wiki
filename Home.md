@@ -4,7 +4,7 @@
  - **[Manual](wiki/Manual)**
  - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 
-## New in `0.5.1-SNAPSHOT`
+## New in `0.6.0`
  - **[[Packed Weaver]]:** *struct* emulation in artemis.
  - **[[Component Dependency Matrix]]:** Generate reports for project's internal structure.
 
