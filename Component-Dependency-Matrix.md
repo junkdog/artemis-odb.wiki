@@ -45,7 +45,7 @@ Usage: artemis-odb-matrix [options]
 ```
 
 ```
-$ java -jar artemis-odb-matrix-0.5.1-SNAPSHOT-cli.jar \
+$ java -jar artemis-odb-matrix-0.6.0-cli.jar \
     -l "Naturally Selected 2D" \
     -c ~/opt/dev/git/naturally-selected-2d/core/build/classes/ \
     -o ~/opt/dev/git/junkdog.github.io/matrix-ns2d.html 
@@ -53,3 +53,4 @@ $ java -jar artemis-odb-matrix-0.5.1-SNAPSHOT-cli.jar \
 ```
 
  [ns2d]: http://junkdog.github.io/matrix-ns2d.html
+
