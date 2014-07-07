@@ -4,7 +4,11 @@
  - **[Manual](wiki/Manual)**
  - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 
+## New in `0.6.1`
+ - **[[Command Line Tool]]**: Bytecode weaving and matrix generation.
+
 ## New in `0.6.0`
+ - **[[GWT]]**: Running game in the browser.
  - **[[Packed Weaver]]:** *struct* emulation in artemis.
  - **[[Component Dependency Matrix]]:** Generate reports for project's internal structure.
 
