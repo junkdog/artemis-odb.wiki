@@ -1,8 +1,8 @@
 Stand-alone executable jar for weaving components and generating the component dependency matrix.
 
 ```
-$ java -jar artemis-odb-cli-0.6.3.jar 
-Usage: artemis-odb-cli-0.6.3.jar [options] [command] [command options]
+$ java -jar artemis-odb-cli-0.6.5.jar 
+Usage: artemis-odb-cli-0.6.5.jar [options] [command] [command options]
   Options:
     -h, --help
        Displays this help message.
