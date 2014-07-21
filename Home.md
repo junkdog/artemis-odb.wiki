@@ -4,6 +4,11 @@
  - **[Manual](wiki/Manual)**
  - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 
+
+
+## New in `0.6.6-SNAPSHOT`
+ - **[[@Profile]]**: Profile entity systems with user-defined classes.
+
 ## New in `0.6.1`
  - **[[Command Line Tool]]**: Bytecode weaving and matrix generation.
 
