@@ -7,7 +7,7 @@ Injects conditional profiler call at start of `begin()` and before any exit poin
 ```java
 @Profile(using=Profiler.class, enabled=true)
 public class VoidSystem extends VoidEntitySystem {
-    public TestSystem() {
+    public VoidSystem() {
         super();
     }
     
@@ -22,8 +22,8 @@ public class VoidSystem extends VoidEntitySystem {
 public class VoidSystem extends VoidEntitySystem {
     private Profiler $profiler;
     
-    public TestSystem()     {
-        super(Aspect.getEmpty(), 0.05f);
+    public VoidSystem()     {
+        super();
     }
     
     @Override
