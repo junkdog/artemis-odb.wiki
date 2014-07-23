@@ -15,7 +15,7 @@ See below for a rough outline of the steps required, refer to the playn quicksta
 * Add gwt pom dependency identical to Artemis (currently 2.6.0)
 * Tweak maven plugin to get the artemis-odb reflection helper to work:
 
-```
+```xml
     <plugin>
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>gwt-maven-plugin</artifactId>
