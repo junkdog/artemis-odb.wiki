@@ -1,8 +1,8 @@
 ## Incorporating Artemis into my gwt project
 
 There are several quickstart examples available:
-* LibGDX: https://github.com/DaanVanYperen/libgdx-artemis-quickstart
-* PlayN: https://github.com/DaanVanYperen/playn-artemis-quickstart
+* LibGDX/gradle: https://github.com/DaanVanYperen/libgdx-artemis-quickstart
+* PlayN/maven: https://github.com/DaanVanYperen/playn-artemis-quickstart
 
 See below for a rough outline of the steps required, refer to the playn quickstart example commits for a step by step guide.
 
