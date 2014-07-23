@@ -26,7 +26,7 @@ public class VoidSystem extends VoidEntitySystem {
 public class VoidSystem extends VoidEntitySystem {
     private Profiler $profiler;
     
-    public VoidSystem()     {
+    public VoidSystem() {
         super();
     }
     
