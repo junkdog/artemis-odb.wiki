@@ -3,6 +3,9 @@ Component mappers provide a fast way to access entities’ components. Although 
 An example could be retrieving a Position component from your entity. The first thing you need to do is to decorate your entity system class with the [[@Wire]] annotation:
 
 ```java
+@Wire
+public class MySystem extends ... {
+
 ComponentMapper<Position> positionMapper;
 ```
 
