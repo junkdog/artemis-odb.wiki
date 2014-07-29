@@ -1,0 +1,13 @@
+The ```@Wire``` annotation will inject [[Component mappers|ComponentMapper]] and [[entity systems|EntitySystem]] into other entity systems at runtime.
+
+```
+@Wire
+public class MySystem extends ... {
+
+ComponentMapper<Position> positionMapper;
+MySlaveSystem mySlaveSystem;
+```
+
+By default, the @Wire injection does not inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=true)```. Annotation parameters are not supported on gwt at this moment.
+
+By default, the @Wire injection fails when injection fails with a NPE. Override this behavior via ```@Wire(failOnNull=false)```. 
