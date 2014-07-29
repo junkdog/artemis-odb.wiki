@@ -33,8 +33,6 @@
   * [[LibGDX|GWT]]
   * [[PlayN|GWT]]
 - **Misc**
-  * [[Bag|Bag]]
-  * [[Utils|Utils]]
 - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
 - **[[Demos]]**
