@@ -1,6 +1,6 @@
 The ```@Wire``` annotation will inject [[Component mappers|ComponentMapper]], [[entity systems|EntitySystem]] and [[managers|Manager]] into entity systems at runtime.
 
-```
+```java
 @Wire
 public class MySystem extends ... {
 
