@@ -1,4 +1,4 @@
-## **Nota Bene:** Implemented but not yet in any release.
+## `Nota Bene: Implemented but not yet in any release.`
 
 Profile `EntitySystems` with user-specified profiler class.
 
