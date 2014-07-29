@@ -6,6 +6,7 @@ public class MySystem extends ... {
 
 ComponentMapper<Position> positionMapper;
 MySlaveSystem mySlaveSystem;
+TagManager tagManager;
 ```
 
 By default, the @Wire injection does not inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=true)```. Annotation parameters are not supported on gwt at this moment.
