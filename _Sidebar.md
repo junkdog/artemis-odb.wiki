@@ -23,8 +23,6 @@
   * [[TagManager]]
   * [[TeamManager]]
   * [[UUidEntityManager]]
-  * [[EntityManager]]
-  * [[ComponentManager]]
 - **Annotations**
   * [[@Wire]]
   * [[@Profile]]
