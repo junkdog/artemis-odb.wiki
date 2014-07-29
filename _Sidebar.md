@@ -27,7 +27,7 @@
   * [[@Wire]]
   * [[@Profile]]
   * [[@PackedWeaver|Packed-Weaver]]
-  * [[@PooledWeaver|Pooled-Weaver]]
+  * [[@PooledWeaver|Component Types]]
 - **Framework Support**
   * [[Browser via GWT|GWT]]
   * [[LibGDX|GWT]]
