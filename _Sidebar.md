@@ -10,7 +10,6 @@
   * [[ComponentMapper]] 
   * [[Manager]]
   * [[Aspect]]
-  * [[Event]]
 - **Advanced Topics**
   * [[Dependency Injection (DI)|@Wire]]
   * [[Pooling components|Component Types]]
