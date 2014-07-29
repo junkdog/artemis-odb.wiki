@@ -12,7 +12,7 @@ UUID:s are automatically assigned to entities upon creation, but can also be man
 world.createEntity(uuid)
 
 // after an entity has been created
-e.setUuid(UUID newUuid)
+entity.setUuid(UUID newUuid)
 // or
 world.getManager(UuidEntityManager.class).setUuid(Entity e, UUID newUuid)
 ```
