@@ -7,3 +7,6 @@ Artemis-odb provides optional managers that can be added into your world instanc
  * [[PlayerManager]] - Assign entities to players.
  * [[UUidEntityManager]] - Provide entities with a UUID.
 
+### <a id="Events"></a>Events
+
+All managers implement the EntityObserver interface, which means they receive events like added(), changed(), deleted(), disabled() or enabled(). Adding a manager into the world automatically makes it a listener for those events.
