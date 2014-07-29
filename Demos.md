@@ -1,0 +1,32 @@
+## Games using this library
+### Open source
+| game                          | source/binaries                      | [matrix][cdm]     | author                         |
+|-------------------------------|--------------------------------------|-------------------|--------------------------------|
+| [Sine][sine]                  | [source][sine-src]                   | [cdm][sine-cdm]   | [@timtipgames][sine-auth]      |
+| [Ned et les Maki][ned]        | [source][ned-src]                    | N/A               | [Geeky Gobling Prod][ned-auth] |
+| [Naturally Selected 2D][ns2d] | [source][ns2d-src] [play][ns2d-play] | [cdm][ns2d-cdm]   | [@DaanVanYperen][dvy]          |
+| [The Underkeep][tu]           | [source][tu-src] [play][tu-play]     | [cdm][tu-cdm]     | [@DaanVanYperen][dvy]          |
+| Spaceship Warrior Redux       | [source][sw-src] [play][sw-play]     | [cdm][sw-cdm]     | updated by [@Flet][flet]       |
+
+ [cdm]: https://github.com/junkdog/artemis-odb/wiki/Component-Dependency-Matrix
+ [cli]: https://github.com/junkdog/artemis-odb/wiki/Command-Line-Tool
+ [sine]: http://www.ludumdare.com/compo/ludum-dare-27/?action=preview&uid=15341
+ [sine-src]: https://dl.dropboxusercontent.com/u/3057562/sine/sine-src.jar
+ [sine-cdm]: http://junkdog.github.io/matrix-sine.html
+ [sine-auth]: http://twitter.com/timtipgames
+ [ned]: http://devnewton.bci.im/en/games/nedetlesmaki
+ [ned-src]: https://github.com/devnewton/nedetlesmaki
+ [ned-auth]: http://geekygoblin.org/
+ [ns2d]: http://www.ludumdare.com/compo/minild-50/?action=preview&uid=22396
+ [ns2d-src]: https://github.com/DaanVanYperen/naturally-selected-2d
+ [ns2d-play]: http://ludum.mostlyoriginal.net/game/ns2d/
+ [ns2d-cdm]: http://junkdog.github.io/matrix-ns2d.html
+ [tu]: http://www.ludumdare.com/compo/ludum-dare-29/?action=preview&uid=22396
+ [tu-src]: https://github.com/DaanVanYperen/underkeep
+ [tu-play]: http://www.mostlyoriginal.net/play-underkeep/
+ [tu-cdm]: http://junkdog.github.io/matrix-tu.html
+ [dvy]: https://github.com/DaanVanYperen
+ [sw-src]: https://github.com/Flet/spasceship-warrior-gradle
+ [sw-play]: http://flet.github.io/spaceship-warrior-redux/
+ [sw-cdm]: http://junkdog.github.io/matrix-sw.html
+ [flet]: https://github.com/Flet/ 
