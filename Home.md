@@ -1,57 +1,16 @@
-# Artemis
+## Artemis-odb
 
- - **[About](wiki/About)**
- - **[Manual](wiki/Manual)**
- - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
+[[Artemis-odb|About]] is a [high performance](https://github.com/junkdog/entity-system-benchmarks) java based [[Entity-Component-System|Introduction]] framework.<br/>
+It is actively maintained, and a continuation of the popular [Artemis](http://gamadu.com/artemis/).
 
+Highlights:
+- Full GWT support.
+- Better performance, more GC-friendly, [[less boilerplate|@Wire]].
+- New component types: [packed](https://github.com/junkdog/artemis-odb/wiki/Packed-Weaver) and pooled, leveraged by bytecode injection.
+- Generate [[Component Dependency Matrices|Component-Dependency-Matrix]] from existing classes.
 
-
-## New in `0.6.6-SNAPSHOT`
- - **[[@Profile]]**: Profile entity systems with user-defined classes.
-
-## New in `0.6.1`
- - **[[Command Line Tool]]**: Bytecode weaving and matrix generation.
-
-## New in `0.6.0`
- - **[[GWT]]**: Running game in the browser.
- - **[[Packed Weaver]]:** *struct* emulation in artemis.
- - **[[Component Dependency Matrix]]:** Generate reports for project's internal structure.
-
-## New in `0.5.0`
- - **[Component Types](https://github.com/junkdog/artemis-odb/wiki/Component%20Types)**
-
-## Original documentation
-
-- **[[Home|Home]]**
-- **[[About|About]]**
-- **[[Manual|Manual]]**
-	- [[Introduction|Manual#wiki-Introduction]]
-	- [[Internals and small history|Manual#wiki-InternalsAndSmallHistory]]
-	- [[World|Manual#wiki-World]]
-	- [[Entity|Manual#wiki-Entity]]
-	- [[Component|Manual#wiki-Component]]
-	- [[ComponentMapper|Manual#wiki-ComponentMapper]]
-	- [[Managers|Manual#wiki-Managers]]
-		- [[EntityManager|Manual#wiki-EntityManager]]
-		- [[ComponentManager|Manual#wiki-ComponentManager]]
-		- [[Custom managers|Manual#wiki-CustomManagers]]
-			- [[GroupManager|Manual#wiki-GroupManager]]
-			- [[TagManager|Manual#wiki-TagManager]]
-			- [[PlayerManager|Manual#wiki-PlayerManager]]
-			- [[TeamManager|Manual#wiki-TeamManager]]
-		- [[Events|Manual#wiki-Events]]
-	- [[Aspect|Manual#wiki-Aspect]]
-	- [[EntitySystem|Manual#wiki-EntitySystem]]
-		- [[EntitySystem|Manual#wiki-EntitySystem2]]
-			- [[EntityProcessingSystem|Manual#wiki-EntityProcessingSystem]]
-		- [[IntervalEntitySystem|Manual#wiki-IntervalEntitySystem]]
-			- [[IntervalEntityProcessingSystem|Manual#wiki-IntervalEntityProcessingSystem]]
-		- [[DelayedEntitySystem|Manual#wiki-DelayedEntitySystem]]
-			- [[VoidEntitySystem|Manual#wiki-VoidEntitySystem]]
-	- Advanced topics
-		- Complex systems for physics, rendering AI and scripting, etc.
-		- Parallelism/Multi-threading
-		- Data driven and RDBMS connection
-	- [[Bag and ImmutableBag|Manual#wiki-BagAndImmutableBag]]
-	- [[Utils|Manual#wiki-Utils]]
+### Quickstart
+- **[[Downloading Artemis|GettingStarted]]**
 - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
+- [Changelog](https://github.com/junkdog/artemis-odb/blob/master/CHANGELOG.md)
+- [[Demos]]
