@@ -12,4 +12,4 @@ public class MySystem extends ... {
 
 By default, the @Wire injection does not inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=true)```. Annotation parameters are not supported on gwt at this moment.
 
-By default, the @Wire injection fails when injection fails with a NPE. Override this behavior via ```@Wire(failOnNull=false)```. 
+By default, if @Wire fails to inject a field - typically because the requested type hasn't been added to the world instance - a `MundaneWireException` is thrown. Override this behavior via ```@Wire(failOnNull=false)```. 
