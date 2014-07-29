@@ -1,6 +1,6 @@
 - **[[Home]]**
 - **[[What is Artemis-odb?|About]]**
-  * [[Introduction to Entity Component Systems|Introduction]]
+  * [[Introduction to Entity Component Systems|Introduction-to-Entity-Systems]]
   * [[Getting started with artemis-odb|GettingStarted]]
 - **The Basics**
   * [[World]]
