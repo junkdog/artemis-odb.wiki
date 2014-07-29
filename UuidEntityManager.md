@@ -5,9 +5,17 @@ World world = new World();
 world.setManager(new UuidEntityManager());
 ```
 
-Add entities to the UUID manager upon creation:
+UUID:s are automatically assigned to entities upon creation, but can also be manually set:
 
-```world.getManager(UuidEntityManager.class).setUuid(Entity e, UUID newUuid)```
+```java
+// setting an explicit UUID during creation
+world.createEntity(uuid)
+
+// after an entity has been created
+e.setUuid(UUID newUuid)
+// or
+world.getManager(UuidEntityManager.class).setUuid(Entity e, UUID newUuid)
+```
 
 You can now query the system when needed.
 
