@@ -7,7 +7,7 @@
 
 ### Initializing a World
 
-Typically you start your game by instancing a world, add any [[managers|Manager]] and [[entity systems|EntitySystem]], and finally tell the world to initialize the systems and begin [[Dependency Injection|@Wire]]. You can init parts of the game here, but typically you delegate instancing entities and loading assets to your systems and managers.
+Typically you start your game by instancing a world, add any [[managers|Manager]] and [[entity systems|EntitySystem]] your game needs, and finally tell the world to initialize the systems and begin [[Dependency Injection|@Wire]]. You can init parts of the game here, but typically you delegate instancing entities and loading assets to your systems and managers.
 
 ```java
 World world = new World();
