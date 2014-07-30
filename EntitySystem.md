@@ -20,7 +20,7 @@ world.initialize();
 
 #### Update loop
 
-Your registered systems are called in sequence each time you run:
+Your registered systems are called in whatever order you added them to the world each time you run:
 
 ```java
 world.setDelta(float delta)
