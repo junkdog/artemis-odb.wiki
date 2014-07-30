@@ -6,6 +6,8 @@ There are several quickstart examples available:
 
 See below for a rough outline of the steps required, refer to the playn quickstart example commits for a step by step guide.
 
+See [[@Wire]] if you are having issues with reflection and artemis.
+
 #### Alter Mygame.gwt.xml
 * ```<inherits name='com.artemis.backends.artemis_backends_gwt' />```
 * add ```<extend-configuration-property name="artemis.reflect.include" value="my.game.components" />``` for each package with components and systems (needed for ```@Wire```)
