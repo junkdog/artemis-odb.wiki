@@ -26,8 +26,8 @@
 - **Systems**
   * [[VoidEntitySystem]]
   * [[EntityProcessingSystem]]
-  * [[IntervalEntityProcessingSystem]]
-  * [[DelayedEntityProcessingSystem]]
+  * [[IntervalEntityProcessingS..]]
+  * [[DelayedEntityProcessingS..]]
 - **Annotations**
   * [[@Wire]]
   * [[@Profile]]
