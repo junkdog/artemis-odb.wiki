@@ -29,10 +29,9 @@
   * [[@PackedWeaver|Packed-Weaver]]
   * [[@PooledWeaver|Component Types]]
 - **Framework Support**
-  * [[Browser via GWT|GWT]]
+  * [[GWT (HTML5)|GWT]]
   * [[LibGDX|GWT]]
   * [[PlayN|GWT]]
-- **Misc**
 - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
 - **[[Demos]]**
