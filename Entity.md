@@ -1,3 +1,26 @@
 In artemis-odb, an Entity wraps a set of related components, and provides helper methods for component and entity management.
 
 You cannot customize entities directly, extend the functionality by means of custom [[components|Component]].
+
+### Creating
+
+Artemis-odb provides an entity builder for quick and easy ```EntityBuilder``` to assemble your entities.
+
+```java
+ Entity myEntity = new EntityBuilder(world)
+ .with(new Pos(10,10), new Anim("Chicken"))
+ .tag("boss")
+ .group("enemies")
+ .build();
+```
+
+Alternatively, if you need to squeeze every drop of performance out of Artemis, you can create entities directly:
+
+```java
+ Entity myEntity = world.createEntity()
+   .addComponent(new Pos(10,10))
+   .addComponent(new Anim("chicken.png"));
+  world.getManager(TagManager.class).register("boss", myEntity);
+  world.getManager(GroupManager.class).add(myEntity,"enemies");
+  myEntity.addToWorld();
+```
