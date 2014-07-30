@@ -13,3 +13,16 @@ public class MySystem extends ... {
 By default, the @Wire injection does not inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=true)```. When compiling for GWT, annotation parameters are ignored and injection behavior works as if `@Wire(injectInherited=false, failOnNull=true)`
 
 By default, if @Wire fails to inject a field - typically because the requested type hasn't been added to the world instance - a `MundaneWireException` is thrown. Override this behavior via ```@Wire(failOnNull=false)```. 
+
+
+#### Q: Why do I get reflection errors when using @Wire with GWT?
+A: GWT does not support reflection out of the box. Artemis works around this by using a reflection cache. Extend the cache by adding component and system packages to your ```mygame.gwt.xml```
+```
+<extend-configuration-property name="artemis.reflect.include" value="org.mygame.component" />
+<extend-configuration-property name="artemis.reflect.include" value="org.mygame.system" />
+````
+
+#### Q: I added my classes to the reflection cache, and GWT still errors out! What gives?
+A: Artemis does not share the reflection cache with LibGDX, which has its own implementation. You can identify Artemis originating errors via the prefix  'artemis-odb'. Extend the LibGDX cache by adding component and system packages to your  ```mygame.gwt.xml```
+  
+```<extend-configuration-property name="gdx.reflect.include" value="org.mygame.mypackage" />```
