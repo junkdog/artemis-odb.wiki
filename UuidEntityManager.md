@@ -7,7 +7,7 @@ World world = new World();
 world.setManager(new UuidEntityManager());
 ```
 
-UUID:s are automatically assigned to entities upon creation, but can also be manually set:
+UUID:s are lazily assigned to entities upon first retrieval, but can also be manually set:
 
 ```java
 // setting an explicit UUID during creation
