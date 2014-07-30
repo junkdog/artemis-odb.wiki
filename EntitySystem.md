@@ -1,6 +1,6 @@
 A system is typically an implementation that iteratively operates on a group of entities that share common components (typically [[EntityProcessingSystem]]), or just general game logic (typically [[VoidEntitySystem]]).
 
-#### <a id="EntitySystemImplementations"></a>EntitySystem implementations
+#### Available systems
 
 Artemis provides several abstract classes to base your Systems on.
   * [[VoidEntitySystem]] - Game logic that does not require entity matching.
@@ -8,9 +8,24 @@ Artemis provides several abstract classes to base your Systems on.
   * [[IntervalEntityProcessingSystem]] - Process entities matching [[aspect]] at fixed ms interval.
   * [[DelayedEntityProcessingSystem]] - Process entities matching [[aspect]] at varied ms interval.
 
-#### <a id="ExecutionFlow"></a>Execution flow
+#### Initialize systems
 
-Upon calling ```world.process()```, your systems are processed in sequence. 
+```java
+world = new World();
+world.setSystem(new MyCustomSystem1());
+..
+world.setSystem(new MyCustomSystemN());
+world.initialize();
+```
+
+#### Update loop
+
+Your registered systems are called in sequence each time you run:
+
+```java
+world.setDelta(float delta)
+world.process()
+```
 
 #### <a id="InterSystemCommunication"></a>Inter-system communication
 
@@ -22,6 +37,6 @@ Manually initialize aspects of your system by overriding the Initialize method.
 
 Override ```checkProcessing``` to return false if you want to suspend system processing.
 
-#### <a id="Events"></a>Events
+#### <a id="Events"></a>Entity Notifications
 
 You can override added and removed methods in each system. There you will be notified about entities that were either added into or removed from the system.
