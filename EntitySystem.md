@@ -41,10 +41,10 @@ Systems can communicate with other systems. Retrieve other systems via [[@Wire]]
 
 Manually initialize aspects of your system by overriding the Initialize method.
 
-#### Suspending Processing
+#### Suspending processing
 
 Override ```checkProcessing``` to return false if you want to suspend system processing.
 
-#### <a id="Events"></a>Entity Notifications
+#### <a id="Events"></a>Entity notifications
 
 You can override added and removed methods in each system. There you will be notified about entities that were either added into or removed from the system.
