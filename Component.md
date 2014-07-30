@@ -18,7 +18,7 @@ Components can be [[packed|Component-Types]] into memory, or [[pooled|Component-
 All components extend the Component class, which the framework relies on to differentiate them from other classes.
 
 ```java
-public class Position extends Component {
+public class Position extends Component implements Serializable {
     public float x;
     public float y;
 
@@ -30,7 +30,7 @@ public class Position extends Component {
 ```
 
 ```java
-public class Health extends Component {
+public class Health extends Component implements Serializable {
 
     public int health;
     public int damage;
