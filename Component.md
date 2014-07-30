@@ -6,7 +6,7 @@ Components are pure data classes with optionally some helper methods.
 * Place game logic into [[entity systems|EntitySystem]] and [[managers|Manager]], never in Components.
 * Avoid referencing to assets and entities directly.
   * Entity references will go stale and cause bugs! Safely refer to entities via identifiers like [[uuid|UuidEntityManager]], [[tag|TagManager]] or [[group|GroupManager]]. 
-  * Don't refer to assets directly, but use an identifier for easy persistence. Use [[managers|Manager]] to serve assets.
+  * Don't refer to assets directly, but use an identifier for easy persistence. Use [[managers|Manager]] to serve assets to your systems.
 * Strive for 'Serializable` data. It will make a move to persistence a lot easier.
 
 ### Performant Components
