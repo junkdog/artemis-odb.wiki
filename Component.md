@@ -7,7 +7,7 @@ Components are pure data classes with optionally some helper methods.
 * Avoid referencing to assets and entities directly.
   * Entity references will go stale and cause bugs! Safely refer to entities via identifiers like [[uuid|UuidEntityManager]], [[tag|TagManager]] or [[group|GroupManager]]. 
   * Don't refer to assets directly, but use an identifier for easy persistence. Use [[managers|Manager]] to serve assets to your systems.
-* Strive for `Serializable` data. It will make a move to persistence or networking a lot easier.
+* Strive for `Serializable` components. It will make a move to persistence or networking a lot easier.
 
 ### Performant Components
 
