@@ -1,3 +1,5 @@
+Provide entities with a UUID. This manager is optional.
+
 Add the Uuid Entity manager to your world.
 
 ```java
