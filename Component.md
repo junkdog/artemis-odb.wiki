@@ -1,5 +1,46 @@
-Components are pure data classes, they do not have any logic in them other than that for setting/getting its data, and perhaps some helper methods. An example component would be Position, containing only X and Y coordinate values, and an allowed set method would be Position.setPosition(x,y), or even Position.getDistanceTo(Position).
+Components are pure data classes with optionally some helper methods. 
+
+#### Best Practices
+
+* Small and focused components are easier to reuse.
+* Place game logic into [[entity systems|EntitySystem]] and [[managers|Manager]], never in Components.
+* Avoid referencing to assets and entities directly.
+  * Entity references will go stale and cause bugs! Safely refer to entities via identifiers like [[uuid|UuidEntityManager]], [[tag|TagManager]] or [[group|GroupManager]]. 
+  * Don't refer to assets directly, but use an identifier for easy persistence. Use [[managers|Manager]] to serve assets.
+* Strive for 'Serializable` data. It will make a move to persistence a lot easier.
+
+### Performant Components
+
+Components can be [[packed|Component-Types]] into memory, or [[pooled|Component-Types]], depending on your needs.
+
+#### Code Examples
 
 All components extend the Component class, which the framework relies on to differentiate them from other classes.
 
-Version `0.5.0` introduces additional component types, see [Component-Types](Component Types) for more info.
+```java
+public class Position extends Component {
+    public float x;
+    public float y;
+
+    public Pos(float x, float y) {
+        this.x = x;
+        this.y = y;
+    }
+}
+```
+
+```java
+public class Health extends Component {
+
+    public int health;
+    public int damage;
+
+    public String[] deathSfxId;
+    public String[] damageSfxId;
+    public String woundParticle;
+
+    public Health(int health) {
+        this.health = health;
+    }
+}
+```
