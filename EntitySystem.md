@@ -10,12 +10,8 @@ Artemis provides several abstract classes to base your Systems on.
 
 #### <a id="ExecutionFlow"></a>Execution flow
 
-Upon calling ```world.process()```, your systems are processed in sequence. Override the following methods in your system to integrate your game logic.
+Upon calling ```world.process()```, your systems are processed in sequence. 
 
-* ```Initialize()``` - Manually initialize your system. (Use [[@Wire]] instead!)
-* ```Begin()``` - Called before the entities are processed.
-* ```process(Entity e)``` - Called for every [[Aspect]] matching entity.
-* ```End()``` - Called after the entities have been processed.
 #### <a id="InterSystemCommunication"></a>Inter-system communication
 
 Systems can communicate with other systems. Retrieve other systems via [[@Wire]]. You can define whatever methods you deem necessary for inter-system communication.
