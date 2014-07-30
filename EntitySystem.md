@@ -8,6 +8,14 @@ Artemis provides several abstract classes to base your Systems on.
   * [[IntervalEntityProcessingSystem]] - Process entities matching [[aspect]] at fixed ms interval.
   * [[DelayedEntityProcessingSystem]] - Process entities matching [[aspect]] at varied ms interval.
 
+#### When to use Entity Systems
+
+If you have an active process you need to model, or If you need to step over entities that match a certain [[component profile|Aspect]], implement it as an [[EntityProcessingSystem]], [[VoidEntitySystem]], or any of the other systems.
+
+If you need to serve or organize objects and assets (components, entities, fonts, graphics, sounds) for Systems, use [[managers|Manager]] instead. 
+
+Utility methods can be implemented as either managers or [[void entity systems|VoidEntitySystem]].
+
 #### Initialize systems
 
 ```java
