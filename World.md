@@ -1,9 +1,4 @@
-```World``` Provides a context to manage all your entities, systems, components and managers. Each world instance is isolated from other world instances.
-
-* [[Entity]]
-* [[Component]]
-* [[EntitySystem]]
-* [[Manager]]
+```World``` Provides a context to manage all your [[entities|Entity]], [[systems|EntitySystem]], [[components|Component]] and [[managers|Manager]]. Each world instance is isolated from other world instances.
 
 ### Initializing a World
 
