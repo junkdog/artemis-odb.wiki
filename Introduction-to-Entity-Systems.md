@@ -88,3 +88,4 @@ Some resources to get yourself familiarized with ECS:
  [Part 5](http://t-machine.org/index.php/2009/10/26/entity-systems-are-the-future-of-mmos-part-5/)
 * [Entity Systems: what makes good Components? good Entities?](http://t-machine.org/index.php/2012/03/16/entity-systems-what-makes-good-components-good-entities/)
 * [Slick forums for Artemis](http://slick.ninjacave.com/forum/viewforum.php?f=28) (not specifically artemis-odb)
+* [Role of systems in entity systems architecture](http://gamedev.stackexchange.com/questions/31473/role-of-systems-in-entity-systems-architecture/31491#31491)
