@@ -23,6 +23,7 @@ Example PlayN project with gwt support: https://github.com/DaanVanYperen/playn-a
 See below for a rough outline of the steps required for PlayN, refer to the quickstart commits for a step by step guide.
 
 Summary:
+* Add artemis to project main gwt.xml file (see above).
 * Add artemis pom dependencies + source.
 * Add pom dependency for gwt-user, identical to Artemis gwt version (currently 2.6.0)
 * Tweak maven gwt plugin to get the artemis-odb reflection helper to work:
