@@ -46,6 +46,30 @@
 </dependency>
 ```
 
+## Gradle
+
+Add to your core module:
+```
+  dependencies {
+        // Support for artemis-odb
+        compile "net.onedaybeard.artemis:artemis-odb:0.6.5"
+        compile "net.onedaybeard.artemis:artemis-odb:0.6.5:sources"
+    }
+```
+
+Add to your gwt module, if any.
+```
+  dependencies {
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.6.5"
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.6.5:sources"
+        compile "net.onedaybeard.artemis:artemis-odb:0.6.5:sources"
+}
+```
+
+## GWT
+
+Check the [[GWT]] page.
+
 ## Direct Download
 
 Jars can be downloaded manually from the maven repository:
