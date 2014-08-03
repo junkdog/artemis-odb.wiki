@@ -1,3 +1,5 @@
+### Injecting Systems, Managers, ComponentMappers
+
 The ```@Wire``` annotation will inject [[Component mappers|ComponentMapper]], [[entity systems|EntitySystem]] and [[managers|Manager]] into entity systems and managers at runtime.
 
 
@@ -14,6 +16,29 @@ By default, the @Wire injection does not inject inherited fields from superclass
 
 By default, if @Wire fails to inject a field - typically because the requested type hasn't been added to the world instance - a `MundaneWireException` is thrown. Override this behavior via ```@Wire(failOnNull=false)```. 
 
+### Injecting non-artemis dependencies
+
+Currently, DI will only inject Managers, Systems and ComponentMappers. 
+
+If you need to expose a resource to multiple systems, delegate it to a manager. For example:
+
+```java
+TextureManager extends Manager {
+        public TextureManager( TextureAtlas atlas)  { .. }
+        public TextureAtlas atlas;
+```
+
+```java
+@Wire
+MyGraphicsSystem extends EntityProcessingSystem {
+       TextureManager tm;
+
+       public void process( Entity e )
+       {
+            TextureRegion tr = tm.atlas.findRegion("bunny");
+       }   
+}
+```
 
 #### Q: Why do I get reflection errors when using @Wire with GWT?
 A: GWT does not support reflection out of the box. Artemis works around this by using a reflection cache. Extend the cache by adding component and system packages to your ```mygame.gwt.xml```
