@@ -118,12 +118,29 @@ public class ExampleComponent extends Component {
 The above class looks something like this after it's been compiled:
 
 ```java
-public class ExampleComponent extends PackedComponent {
-
+// based on artemis-odb-0.6.6-SNAPSHOT
+// previous versions didn't play nice with multiple simultaneous worlds.
+public class ExampleComponent extends PackedComponent implements DisposedWithWorld {
     private int $stride;
-    private static final int $_SIZE_OF = 8; // float + float = 8 bytes
-    private static ByteBuffer $data = ByteBuffer.allocateDirect(128 * $_SIZE_OF);
-
+    private static final int $_SIZE_OF = 8;
+    private static Map<World, Bag<ExampleComponent>> $store = new IdentityHashMap<World, Bag<ExampleComponent>>();
+    private ByteBuffer $data = null;
+    private World $world;
+    
+    public ExampleComponent(World world) {
+        this.$world = world;
+        Bag<ExampleComponent> instances = $store.get(world);
+        if (instances != null) {
+            $data = instances.get(0).$data;
+        } else {
+            $data = ByteBuffer.allocateDirect(128 * $_SIZE_OF);
+            
+            instances = new Bag<ExampleComponent>();
+            $store.put(world, instances);
+        }
+        
+        instances.add(this);
+    }
 
     @Override
     protected PackedComponent forEntity(Entity e) {
@@ -137,33 +154,42 @@ public class ExampleComponent extends PackedComponent {
         $data.putFloat($stride + 0, 0);
         $data.putFloat($stride + 4, 0);
     }
-
-    private static void $grow() {
+    
+    private void $grow()
+    {
         ByteBuffer newBuffer = ByteBuffer.allocateDirect($data.capacity() * 2);
         for (int i = 0, s = $data.capacity(); s > i; i++)
             newBuffer.put(i, $data.get(i));
         
-        $data = newBuffer;
+        for (ExampleComponent ref : $store.get($world))
+            ref.$data = newBuffer;
     }
-
+    
+    @Override
+    public void free(World world) {
+        $store.remove(world);
+    }
+    
     public float x() {
         return $data.getFloat($stride + 0);
     }
-
+    
     public float y() {
         return $data.getFloat($stride + 4);
     }
-
-    public void x(float value) {
+    
+    public ExampleComponent x(float value) {
         $data.putFloat($stride + 0, value);
+        return this;
     }
-
+    
     public void y(float value) {
         $data.putFloat($stride + 4, value);
     }
-
-    public void set(Vec2f vec) {
-        $data.putFloat($stride + 0, v.x);
+    
+    
+    public void set(Vec2f v) {
+        $data.putFloat($stride + 0, v.x());
         $data.putFloat($stride + 4, v.y);
     }
 }
