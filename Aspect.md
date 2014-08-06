@@ -14,6 +14,8 @@ public class MovementSystem extends EntityProcessingSystem {
 }
 ```
 
+Don't `static final` your aspects. There is a known issue in `<= 0.6.6` with recycling Aspects between world instances. See [[#121|https://github.com/junkdog/artemis-odb/issues/121]]
+
 #### <a id="ComplexConditions"></a>Complex conditions
 
 You can compose aspects by using three types of conditions. The first one is the default, the AND conditions, where an entity must possess all of the specified component types.
