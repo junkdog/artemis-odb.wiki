@@ -34,9 +34,9 @@
   * [[@PackedWeaver|Packed-Weaver]]
   * [[@PooledWeaver|Component Types]]
 - **Framework Support**
-  * [[GWT (HTML5)|GWT]]
-  * [[LibGDX|GWT]]
-  * [[PlayN|GWT]]
+  * [[GWT (HTML5) with LibGDX and PlayN|GWT]]
+- **Artemis Extensions and Libraries**
+  * [artemis-odb-cointrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
 - **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
 - **[[Demos]]**
