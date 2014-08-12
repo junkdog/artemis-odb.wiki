@@ -24,7 +24,7 @@ the component with `@PackedWeaver`:
 
 ```java
 @PackedWeaver
-public class ExampleComponent extends Component {
+public class PackedWeaverReference extends Component {
     public float x;
     public float y;
 
@@ -103,7 +103,7 @@ Reusing the example from the top of the page:
 
 ```java
 @PackedWeaver
-public class ExampleComponent extends Component {
+public class PackedWeaverReference extends Component {
     public float x;
     public float y;
 
