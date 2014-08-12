@@ -120,22 +120,23 @@ The above class looks something like this after it's been compiled:
 ```java
 // based on artemis-odb-0.6.6-SNAPSHOT
 // previous versions didn't play nice with multiple simultaneous worlds.
-public class ExampleComponent extends PackedComponent implements DisposedWithWorld {
+public class PackedWeaverReference extends PackedComponent implements DisposedWithWorld {
+
     private int $stride;
     private static final int $_SIZE_OF = 8;
-    private static Map<World, Bag<ExampleComponent>> $store = new IdentityHashMap<World, Bag<ExampleComponent>>();
+    private static Map<World, Bag<PackedWeaverReference>> $store = new IdentityHashMap<World, Bag<PackedWeaverReference>>();
     private ByteBuffer $data = null;
     private World $world;
     
-    public ExampleComponent(World world) {
+    public PackedWeaverReference(World world) {
         this.$world = world;
-        Bag<ExampleComponent> instances = $store.get(world);
+        Bag<PackedWeaverReference> instances = $store.get(world);
         if (instances != null) {
             $data = instances.get(0).$data;
         } else {
             $data = ByteBuffer.allocateDirect(128 * $_SIZE_OF);
             
-            instances = new Bag<ExampleComponent>();
+            instances = new Bag<PackedWeaverReference>();
             $store.put(world, instances);
         }
         
@@ -143,10 +144,8 @@ public class ExampleComponent extends PackedComponent implements DisposedWithWor
     }
 
     @Override
-    protected PackedComponent forEntity(Entity e) {
+    protected void forEntity(Entity e) {
         this.$stride = $_SIZE_OF * e.getId();
-        if (($data.capacity() - $_SIZE_OF) <= $stride) $grow();
-        return this;
     }
 
     @Override
@@ -155,13 +154,19 @@ public class ExampleComponent extends PackedComponent implements DisposedWithWor
         $data.putFloat($stride + 4, 0);
     }
     
-    private void $grow()
-    {
-        ByteBuffer newBuffer = ByteBuffer.allocateDirect($data.capacity() * 2);
+    @Override
+    protected void ensureCapacity(int id) {
+        int requested = (1 + id) * $_SIZE_OF;
+        if ($data.capacity() < requested)
+            $grow(2 * Math.max($data.capacity(), requested));
+    }
+    
+    private void $grow(int capacity) {
+        ByteBuffer newBuffer = ByteBuffer.allocateDirect(capacity);
         for (int i = 0, s = $data.capacity(); s > i; i++)
             newBuffer.put(i, $data.get(i));
         
-        for (ExampleComponent ref : $store.get($world))
+        for (PackedWeaverReference ref : $store.get($world))
             ref.$data = newBuffer;
     }
     
@@ -178,15 +183,13 @@ public class ExampleComponent extends PackedComponent implements DisposedWithWor
         return $data.getFloat($stride + 4);
     }
     
-    public ExampleComponent x(float value) {
+    public void x(float value) {
         $data.putFloat($stride + 0, value);
-        return this;
     }
     
     public void y(float value) {
         $data.putFloat($stride + 4, value);
     }
-    
     
     public void set(Vec2f v) {
         $data.putFloat($stride + 0, v.x());
