@@ -4,4 +4,4 @@ It is very costly for the JVM to call megamorphic methods like `EntityProcessing
 
 ### Background
 
-Copy @Junkdog's stuff here from #123 
+Copy @Junkdog's stuff here from https://github.com/junkdog/artemis-odb/issues/123 
