@@ -5,6 +5,7 @@ This system is optimized to sleep in between process calls.
 Your implementation is responsible for tracking the entity cooldowns. After the cooldown is reached `processExpired` method is called. See below for an example.
 
 ```java
+@Wire
 class ExampleSystem extends DelayedEntityProcessingSystem {
 
      ComponentManager<Animation> mAnim;
