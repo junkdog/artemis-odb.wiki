@@ -1,8 +1,8 @@
-This system keeps track of a cooldown per entity, processing the entity when its timer runs out. Examples would be a system for firing animations, or deleting entities after a cooldown.
+This system keeps track of a cooldown per entity, processing the entity when its timer runs out. Examples would be a system for firing animations at an interval, or deleting entities after a cooldown.
 
 This system is optimized to sleep in between process calls.
 
-Your implementation is responsible for storing and updating the entity cooldowns. After the cooldown is reached `processExpired` method is called. See below for an example.
+Your implementation is responsible for tracking the entity cooldowns. After the cooldown is reached `processExpired` method is called. See below for an example.
 
 ```java
 class ExampleSystem extends DelayedEntityProcessingSystem {
