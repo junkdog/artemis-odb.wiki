@@ -15,8 +15,9 @@
   * [[Pooling components|Component Types]]
   * [[Packing components|Component Types]]
   * [[Struct emulation|Packed-Weaver]]
-  * [[Bytecode weaving|Command-Line-Tool]]
+  * [[Optimize system tight loops|Megamorphic]]
   * [[Component Dependency Matrix|Component-Dependency-Matrix]]
+  * [[Bytecode weaving|Command-Line-Tool]]
 - **Managers**
   * [[GroupManager]]
   * [[PlayerManager]]
