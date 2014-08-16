@@ -1,5 +1,40 @@
-The purpose of this class is to allow systems to execute at varying intervals. An example system would be an ExpirationSystem, that deletes entities after a certain lifetime. Instead of running a system that decrements a timeLeft value for each entity, you can simply use this system to execute in a future at a time of the shortest lived entity, and then reset the system to run at a time in a future at a time of the shortest lived entity, etc.
+This system keeps track of a cooldown per entity, processing the entity when the timer runs out. Examples would be a system for firing animations, or deleting entities after a cooldown.
 
-Another example system would be an AnimationSystem. You know when you have to animate a certain entity, e.g. in 300 milliseconds. So you can set the system to run in 300 ms. to perform the animation. This will save CPU cycles in some scenarios.
+This system is optimized to sleep in between process calls.
 
-There are three methods you must implement, processDelta(..) means you have to decrement the delta for the specified entity, getRemainingDelay(..) must return the delay that remains for the specified entity, and processExpired(..) will be called when an specified entity expires.
+Your implementation is responsible for storing and updating the entity cooldowns. After the cooldown is reached `processExpired` method is called. See below for an example.
+
+```java
+class ExampleSystem extends DelayedEntityProcessingSystem {
+
+     ComponentManager<Animation> mAnim;
+
+     /** Decrease entity timer by accumulatedDelta. Called incidentally when the system awakens. */ 
+     @Override
+     protected void processDelta(Entity e, float accumulatedDelta)
+     {
+         Animation anim = mAnim.get(e);
+         anim.cooldown -= accumulatedDelta;
+     }
+
+     /** Returns entity timer. */ 
+     @Override
+     protected float getRemainingDelay(Entity e)
+     {
+         Animation anim = mAnim.get(e);
+         return anim.cooldown;
+     }
+
+     /** Process entity when corresponding timer <= 0. */
+     @Override
+     protected void processExpired(Entity e)
+     {
+         Animation anim = mAnim.get(e);
+         updateAnimation(anim);
+
+         // Provide new cooldown when done. Can also opt to remove.
+         anim.cooldown = 300;
+         offerDelay(anim.cooldown);
+     }
+}
+```
