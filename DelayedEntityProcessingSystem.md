@@ -1,4 +1,4 @@
-This system keeps track of a cooldown per entity, processing the entity when the timer runs out. Examples would be a system for firing animations, or deleting entities after a cooldown.
+This system keeps track of a cooldown per entity, processing the entity when its timer runs out. Examples would be a system for firing animations, or deleting entities after a cooldown.
 
 This system is optimized to sleep in between process calls.
 
