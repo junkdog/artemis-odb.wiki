@@ -11,7 +11,7 @@ Highlights:
 
 ### Quickstart
 - **[[Downloading Artemis|GettingStarted]]**
-- **[JavaDoc](http://lopho.github.io/artemis-odb/javadoc/)**
+- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.6.5/)**
 - [Google group](https://groups.google.com/forum/#!forum/artemis-odb)
 - [Changelog](https://github.com/junkdog/artemis-odb/blob/master/CHANGELOG.md)
 - [[Demos]]
