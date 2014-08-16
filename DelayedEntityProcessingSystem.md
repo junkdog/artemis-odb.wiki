@@ -9,7 +9,10 @@ class ExampleSystem extends DelayedEntityProcessingSystem {
 
      ComponentManager<Animation> mAnim;
 
-     /** Decrease entity timer by accumulatedDelta. Called incidentally when the system awakens. */ 
+     /** 
+      * Decrease entity timer by accumulatedDelta. 
+      * Called incidentally when the system awakens. 
+      */ 
      @Override
      protected void processDelta(Entity e, float accumulatedDelta)
      {
