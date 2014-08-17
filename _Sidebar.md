@@ -10,12 +10,10 @@
   * [[ComponentMapper]] 
   * [[Manager]]
   * [[Aspect]]
-- **[[Bytecode weaving]]**
   * [[Dependency Injection (DI)|@Wire]]
-  * [[Pooling components|Component Types]]
-  * [[Packing components|Component Types]]
-  * [[Struct emulation|Packed-Weaver]]
-  * [[Optimize system tight loops|Megamorphic]]
+- **[[Bytecode weaving]]**
+  * [[@PackWeaver|Packed-Weaver]] (struct emulation)
+  * [[Optimizing Entity Systems]]
   * [[Component Dependency Matrix|Component-Dependency-Matrix]]
   * [[Command Line Tool]]
 - **Managers**
