@@ -10,7 +10,7 @@
   * [[ComponentMapper]] 
   * [[Manager]]
   * [[Aspect]]
-  * [[Dependency Injection (DI)|@Wire]]
+  * Dependency Injection with [[@Wire]]
 - **[[Bytecode weaving]]**
   * [[@PackedWeaver|Packed-Weaver]] (struct emulation)
   * [[@PooledWeaver]]
@@ -29,9 +29,6 @@
   * [[EntityProcessingSystem]]
   * [[IntervalEntityProcessingS..|IntervalEntityProcessingSystem]]
   * [[DelayedEntityProcessingS..|DelayedEntityProcessingSystem]]
-- **Annotations**
-  * [[@Wire]]
-  * [[@Profile]]
 - **Framework Support**
   * [[GWT (HTML5) with LibGDX and PlayN|GWT]]
 - **Artemis Extensions and Libraries**
