@@ -10,14 +10,14 @@
   * [[ComponentMapper]] 
   * [[Manager]]
   * [[Aspect]]
-- **Advanced Topics**
+- **[[Bytecode weaving]]**
   * [[Dependency Injection (DI)|@Wire]]
   * [[Pooling components|Component Types]]
   * [[Packing components|Component Types]]
   * [[Struct emulation|Packed-Weaver]]
   * [[Optimize system tight loops|Megamorphic]]
   * [[Component Dependency Matrix|Component-Dependency-Matrix]]
-  * [[Bytecode weaving|Command-Line-Tool]]
+  * [[Command Line Tool]]
 - **Managers**
   * [[GroupManager]]
   * [[PlayerManager]]
