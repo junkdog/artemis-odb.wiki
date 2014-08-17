@@ -3,7 +3,7 @@ Artemis-odb can be augmented through bytecode instrumentation and weaving. These
 The bytecode weaving features work directly on the compiled classes, it is not (yet) possible to apply the transformations at runtime via an agent.
 
 #### Maven plugin/CLI features
-- *(not yet in any release)* Optimize entity systems, decreasing artemis' overhead by 25-30% in most scenarios.
+- *(not yet in any release)* [[Optimizing Entity Systems]], decreasing artemis' overhead by 25-30% in most scenarios.
 - Transmute vanilla component types
   - [@PackedWeaver](https://github.com/junkdog/artemis-odb/wiki/Packed-Weaver) allocates components contiguously in memory.
   - [@PooledWeaver](https://github.com/junkdog/artemis-odb/wiki/Pooled-Weaver) ensures that component instances are recycled.
