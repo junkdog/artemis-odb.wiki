@@ -12,9 +12,11 @@
   * [[Aspect]]
   * [[Dependency Injection (DI)|@Wire]]
 - **[[Bytecode weaving]]**
-  * [[@PackWeaver|Packed-Weaver]] (struct emulation)
+  * [[@PackedWeaver|Packed-Weaver]] (struct emulation)
+  * [[@PooledWeaver]]
+  * [[@Profile]]
   * [[Optimizing Entity Systems]]
-  * [[Component Dependency Matrix|Component-Dependency-Matrix]]
+  * [[Component Dependency Matrix]]
   * [[Command Line Tool]]
 - **Managers**
   * [[GroupManager]]
@@ -30,8 +32,6 @@
 - **Annotations**
   * [[@Wire]]
   * [[@Profile]]
-  * [[@PackedWeaver|Packed-Weaver]]
-  * [[@PooledWeaver|Component Types]]
 - **Framework Support**
   * [[GWT (HTML5) with LibGDX and PlayN|GWT]]
 - **Artemis Extensions and Libraries**
