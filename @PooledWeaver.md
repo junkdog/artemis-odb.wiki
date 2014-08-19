@@ -1,8 +1,6 @@
-## `Nota Bene: Implemented but not yet in any release.`
+## `Nota Bene: only in 0.6.6-SNAPSHOT.`
 
-Profile `EntitySystems` with user-specified profiler class.
-
-Injects conditional profiler call at start of `begin()` and before any exit point in `end()`.
+Automatically rewrite components so that instances are recycled.
 
 ## Prerquisities
 
