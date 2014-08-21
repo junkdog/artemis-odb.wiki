@@ -16,7 +16,15 @@ Components are pure data classes with optionally some helper methods.
 
 Components can be [[packed|Component-Types]] into memory, or [[pooled|Component-Types]], depending on your needs.
 
-#### Code Examples
+#### Updating Entities
+
+Typically after adding or removing components, a call to `Entity.changedInWorld()` is required to update all the system entity subscription lists.
+
+```java
+  entity.addComponent(new Flaming()).changedInWorld();
+```
+
+#### Example Components
 
 All components extend the Component class, which the framework relies on to differentiate them from other classes.
 
