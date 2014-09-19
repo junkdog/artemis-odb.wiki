@@ -21,7 +21,6 @@ State changes (Entity add, remove, enable, disable) aren't reflected until the n
  - `Entity#addToWorld()` -> remove, handled automatically.
  - `World#changedEntity(..)` -> internally tracked by artemis now.
  - `World#deleteEntity(..)` -> invoke `Entity#deleteFromWorld()`. `EntityEdit#deleteEntity()`
- - `@Mapper` -> use [[@Wire]] instead (valid on fields and methods).
 
 ## Entity Enable/Disable
 
@@ -40,6 +39,7 @@ Improved GWT reflection support. We now follow LibGDX naming conventions.
 
 - `@Wire` arguments will suddenly start functioning on GWT. Consider if this is appropriate in your case.
 - `before 1.0.0` Replace/remove deprecated methods:
+ - `@Mapper` -> use [[@Wire]] instead (valid on fields and methods).
  - `ClassReflection#getAnnotation`  -> `ClassReflection#getDeclaredAnnotation` This returns a cross platform Annotation class, use `Annotation#getAnnotation(..)` to unwrap it.
  - `ClassReflection#hasAnnotation`  -> `ClassReflection#isAnnotationPresent` 
  - Same goes for `Field` and `Method` wrappers.
