@@ -2,7 +2,7 @@ You can use GroupManager to group entities in your game. This manager is useful 
 
 ```java
 Entity bullet = world.createEntity();
-World.getManager(GroupManager.class).register(bullet, "MONSTERS");
+World.getManager(GroupManager.class).add(bullet, "MONSTERS");
 ```
 
 You can now retrieve an ImmutableBag of all the entities marked as "MONSTERS" using:
