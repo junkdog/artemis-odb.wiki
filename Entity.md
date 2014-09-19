@@ -19,8 +19,8 @@ Alternatively, if you need to squeeze every drop of performance out of Artemis, 
 ```java
  Entity myEntity = world.createEntity()
    .edit()
-   .add(new Pos(10,10))
-   .add(new Anim("chicken.png"))
+   .set(new Pos(10,10))
+   .set(new Anim("chicken.png"))
    .getEntity();
   world.getManager(TagManager.class).register("boss", myEntity);
   world.getManager(GroupManager.class).add(myEntity,"enemies");
@@ -31,11 +31,11 @@ Alternatively, if you need to squeeze every drop of performance out of Artemis, 
 #### Adding
 
 ```java
-  entity.edit().add(new Flaming());
+  entity.edit().set(new Flaming());
 ```
 
 #### Removing
 
 ```java
-  entity.edit().remove(Flaming.class);
+  entity.edit().clear(Flaming.class);
 ```
