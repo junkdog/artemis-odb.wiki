@@ -4,7 +4,7 @@
 
 Preparing for an API cleanup in 1.0.0, this version sees a lot of deprecated methods. You might also need to doublecheck your usages of enable/disable.
 
-In order to provide an upgrade as smooth as possible, the last feature release before 1.0.0 
+In order to provide an upgrade path as smooth as possible, the last feature release before 1.0.0 
 will be identical to 1.0.0 - except for the presence of deprecated methods and classes. 
 
 ### Entity Lifecycle Management
