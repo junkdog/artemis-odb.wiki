@@ -19,9 +19,9 @@ State changes (Entity add, remove, enable, disable) aren't reflected until the n
  - `Entity#removeComponent(..)` -> `entity.edit().remove(..)`
  - `Entity#changedInWorld()` -> remove, handled automatically.
  - `Entity#addToWorld()` -> remove, handled automatically.
- - 'World#changedEntity(..) -> internally tracked by artemis now.
- - 'World#deleteEntity(..) -> invoke {Entity#deleteFromWorld(). EntityEdit#deleteEntity()
- - '@Mapper' -> use [[@Wire]] instead (valid on fields and methods).
+ - `World#changedEntity(..)` -> internally tracked by artemis now.
+ - `World#deleteEntity(..)` -> invoke {Entity#deleteFromWorld(). EntityEdit#deleteEntity()
+ - `@Mapper` -> use [[@Wire]] instead (valid on fields and methods).
 
 ## Entity Enable/Disable
 
@@ -30,10 +30,10 @@ Due to performance improvements we will be moving away from enable/disable as a 
 - Replace/remove deprecated methods with your own component solution:
  - `Entity#isEnabled()`
  - `Entity#enabled(..)`
- - 'EntityObserver#disabled(..)`
- - 'EntityObserver#enabled(..)`
- - 'World#disable(..)`
- - 'World#enable(..)`
+ - `EntityObserver#disabled(..)`
+ - `EntityObserver#enabled(..)`
+ - `World#disable(..)`
+ - `World#enable(..)`
 
 ## Reflection changes
 Improved GWT reflection support. We now follow LibGDX naming conventions.
