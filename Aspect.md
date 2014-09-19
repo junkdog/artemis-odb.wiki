@@ -1,10 +1,8 @@
-Aspects are used by the systems as a matcher against entities and its components, to figure out if an entity should be inserted into a system. They are primarily used in the constructor of each entity system, and can be composed in a few ways.
+Aspects match Entities based on a Component pattern, defining the type of entities a system is interested in. Instead of thinking of systems processing entities, they rather process aspects of entities.
 
-They define the type of entities the system is interested in. Instead of thinking of systems processing entities, they rather process aspects of entities.
+### Usage
 
-### <a id="ComposingAnAspect"></a>Composing an Aspect
-
-When creating an entity system you'll need to pass an instance of Aspect up to the parent class. The standard way of doing this is simply:
+Create aspects using `Aspect#getAspectForAll`, `Aspect#getAspectForOne` and `Aspect#getEmpty`.
 
 ```java
 public class MovementSystem extends EntityProcessingSystem {
@@ -16,7 +14,7 @@ public class MovementSystem extends EntityProcessingSystem {
 
 Don't `static final` your aspects. There is a known issue in `<= 0.6.6` with recycling Aspects between world instances. See [[#121|https://github.com/junkdog/artemis-odb/issues/121]]
 
-#### <a id="ComplexConditions"></a>Complex conditions
+#### Complex conditions
 
 You can compose aspects by using three types of conditions. The first one is the default, the AND conditions, where an entity must possess all of the specified component types.
 
