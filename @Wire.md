@@ -60,8 +60,6 @@ public class MyManager extends Manager
 }
 ```
 
-DI will only inject Managers, Systems and ComponentMappers. 
-
 #### Q: Why do I get reflection errors when using @Wire with GWT?
 A: GWT does not support reflection out of the box. Artemis works around this by using a reflection cache. Extend the cache by adding component and system packages to your ```mygame.gwt.xml```
 ```
