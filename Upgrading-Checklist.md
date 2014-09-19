@@ -40,6 +40,6 @@ Improved GWT reflection support. We now follow LibGDX naming conventions.
 
 - `@Wire` arguments will suddenly start functioning on GWT. Consider if this is appropriate in your case.
 - `before 1.0.0` Replace/remove deprecated methods:
- - `ClassReflection#getAnnotation`  -> `ClassReflection:getDeclaredAnnotation` This returns a cross platform Annotation class, use `Annotation#getAnnotation(..)` to unwrap it.
- - `ClassReflection#hasAnnotation`  -> `ClassReflection:isAnnotationPresent` 
+ - `ClassReflection#getAnnotation`  -> `ClassReflection#getDeclaredAnnotation` This returns a cross platform Annotation class, use `Annotation#getAnnotation(..)` to unwrap it.
+ - `ClassReflection#hasAnnotation`  -> `ClassReflection#isAnnotationPresent` 
  - Same goes for `Field` and `Method` wrappers.
