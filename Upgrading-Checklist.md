@@ -10,7 +10,8 @@ will be identical to 1.0.0 - except for the presence of deprecated methods and c
 ### Entity Lifecycle Management
 
 State changes (Entity add, remove, enable, disable) aren't reflected until the next system starts processing or a new `World#process` round begins, whichever comes first. 
-- (Optional) Configure your state change mechanic using the `WorldConfiguration` class.
+- Doublecheck systems that depend on being immediately informed of entity changes. (Systems are no longer immediately informed of created, altered or removed entities. Instead the change is delayed until `World#process()` is called, or just before the next system runs).
+- (Optional) Configure preferred state change mechanic using the `WorldConfiguration` class.
 - Doublecheck if calls to `Entity#isActive`, `Entity#isEnabled` are still appropriate (Since entity state changes are delayed, so are state checks, you might get a 'false' when you are expecting a 'true').
 - Use `Entity#edit` when adding or removing components.
 - `before 1.0.0` Replace/remove deprecated methods:
