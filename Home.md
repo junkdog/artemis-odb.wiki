@@ -16,3 +16,6 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 - [Google group](https://groups.google.com/forum/#!forum/artemis-odb)
 - [Changelog](https://github.com/junkdog/artemis-odb/blob/master/CHANGELOG.md)
 - [[Demos]]
+
+## Upgrading
+- **[[0.7 upgrade checklist|Upgrading Checklist]]**
