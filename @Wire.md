@@ -12,9 +12,11 @@ public class MySystem extends ... {
     private TagManager tagManager;
 ```
 
-By default, the @Wire injection does not inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=true)```. When compiling for GWT, annotation parameters are ignored and injection behavior works as if `@Wire(injectInherited=false, failOnNull=true)`
+By default, the @Wire injection does not inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=true)```.
 
 By default, if @Wire fails to inject a field - typically because the requested type hasn't been added to the world instance - a `MundaneWireException` is thrown. Override this behavior via ```@Wire(failOnNull=false)```. 
+
+`<= 0.6.6` When compiling for GWT, annotation parameters are ignored and injection behavior works as if `@Wire(injectInherited=false, failOnNull=true)` Resolved in `0.7`.
 
 ### Injecting non-artemis dependencies
 
