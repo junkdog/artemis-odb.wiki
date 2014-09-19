@@ -7,7 +7,7 @@ Preparing for an API cleanup in 1.0.0, this version sees a lot of deprecated met
 ### Entity Lifecycle Management
 
 State changes (Entity add, remove, enable, disable) aren't reflected until the next system starts processing or a new `World#process` round begins, whichever comes first. 
-- (Optional) Configure your state change using the `WorldConfiguration` class.
+- (Optional) Configure your state change mechanic using the `WorldConfiguration` class.
 - Doublecheck if calls to `Entity#isActive`, `Entity#isEnabled` are still appropriate (Since entity state changes are delayed, so are state checks).
 - Use `Entity#edit` when adding or removing components.
 - Replace/remove deprecated methods:
