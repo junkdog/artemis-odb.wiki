@@ -32,6 +32,14 @@ public class Health extends Component {
 }
 ```
 
+### Using components
+
+see [[Entity]] how to add and remove components to entities.
+
+### Performant Components
+
+Components can be [[packed|Component-Types]] into memory, or [[pooled|Component-Types]], depending on your needs.
+
 #### Best Practices
 
 * Small and focused components are easier to reuse.
@@ -43,7 +51,3 @@ public class Health extends Component {
   * Entity references will go stale and cause bugs! Safely refer to entities via identifiers like [[uuid|UuidEntityManager]], [[tag|TagManager]] or [[group|GroupManager]]. 
   * Don't refer to assets directly, but use an identifier for easy persistence. Use [[managers|Manager]] to serve assets to your systems.
 * Strive for `Serializable` components. It will make a move to persistence or networking a lot easier.
-
-### Performant Components
-
-Components can be [[packed|Component-Types]] into memory, or [[pooled|Component-Types]], depending on your needs.
