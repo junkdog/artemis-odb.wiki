@@ -25,8 +25,9 @@ By default, if @Wire fails to inject a field - typically because the requested t
 #### by type
 
 ```java
+Sled sled = new Sled();
 world world = new World(new WorldConfiguration()
-     .register("sled"));
+     .register(sled));
 ```
 
 ```java
