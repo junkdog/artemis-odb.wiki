@@ -5,7 +5,7 @@ Components are pure data classes with optionally some helper methods.
 All components extend the Component class, which the framework relies on to differentiate them from other classes.
 
 ```java
-public class Position extends Component implements Serializable {
+public class Position extends Component {
     public float x;
     public float y;
 
@@ -17,7 +17,7 @@ public class Position extends Component implements Serializable {
 ```
 
 ```java
-public class Health extends Component implements Serializable {
+public class Health extends Component {
 
     public int health;
     public int damage;
