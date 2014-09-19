@@ -20,27 +20,46 @@ By default, if @Wire fails to inject a field - typically because the requested t
 
 ### Injecting non-artemis dependencies
 
-Currently, DI will only inject Managers, Systems and ComponentMappers. 
+`>= 0.7` supports injecting of non-artemis objects. Note that you explicitly need to annotate these injection destinations with [[@Wire]], just @Wire on the class isn't enough.
 
-If you need to expose a resource to multiple systems, delegate it to a manager. For example:
+#### by type
 
 ```java
-TextureManager extends Manager {
-        public TextureManager( TextureAtlas atlas)  { .. }
-        public TextureAtlas atlas;
+world world = new World(new WorldConfiguration()
+     .register("sled"));
 ```
 
 ```java
-@Wire
-MyGraphicsSystem extends EntityProcessingSystem {
-       TextureManager tm;
-
-       public void process( Entity e )
-       {
-            TextureRegion tr = tm.atlas.findRegion("bunny");
-       }   
+public class MyManager extends Manager
+{
+    @Wire
+    protected Sled sled;
 }
 ```
+
+#### by name 
+```java
+world world = new World(new WorldConfiguration()
+     .register("sled",myObject)
+     .register("santaName","Phillip")
+     .register("sledName","Turbo-5000"));
+```
+
+```java
+public class MyManager extends Manager
+{
+    @Wire(name="sled")
+    protected Sled sled;
+
+    @Wire(name="santaName")
+    protected String santa;
+
+    @Wire(name="sledName")
+    protected String sled;    
+}
+```
+
+DI will only inject Managers, Systems and ComponentMappers. 
 
 #### Q: Why do I get reflection errors when using @Wire with GWT?
 A: GWT does not support reflection out of the box. Artemis works around this by using a reflection cache. Extend the cache by adding component and system packages to your ```mygame.gwt.xml```
