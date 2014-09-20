@@ -6,7 +6,7 @@ You cannot customize entities directly, extend the functionality by means of cus
 
 #### Builder
 
-Artemis-odb provides an entity builder for quick and easy ```EntityBuilder``` to assemble your entities.
+Convenient.
 
 ```java
  Entity myEntity = new EntityBuilder(world)
@@ -16,19 +16,9 @@ Artemis-odb provides an entity builder for quick and easy ```EntityBuilder``` to
  .build();
 ```
 
-#### Archetype
+#### EntityEdit
 
-You can [[create entities from archetypes|Archetype]].
-
-```java
-Entity myEntity = world.createEntity(chickenArchetype);
-world.getManager(TagManager.class).register("boss", myEntity);
-world.getManager(GroupManager.class).add(myEntity,"enemies");
-```
-
-#### Manual
-
-Alternatively, if you need to squeeze every drop of performance out of Artemis, you can create entities directly:
+Bit more verbose, faster than builder.
 
 ```java
  Entity myEntity = world.createEntity()
@@ -39,6 +29,20 @@ Alternatively, if you need to squeeze every drop of performance out of Artemis, 
   world.getManager(TagManager.class).register("boss", myEntity);
   world.getManager(GroupManager.class).add(myEntity,"enemies");
 ```
+
+#### Archetype
+
+Fastest! No support for parameterized components. Use [[ComponentMapper]] to set values post creation. 
+
+```java
+Entity myEntity = world.createEntity(chickenArchetype);
+mPos.get(myEntity).set(10,10);
+mAnim.get(myEntity).animId = "Chicken";
+world.getManager(TagManager.class).register("boss", myEntity);
+world.getManager(GroupManager.class).add(myEntity,"enemies");
+```
+
+More about [[creating archetypes|Archetype]]. 
 
 ### Components post creation
 
