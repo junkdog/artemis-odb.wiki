@@ -23,8 +23,8 @@ Bit more verbose, faster than builder.
 ```java
  Entity myEntity = world.createEntity()
    .edit()
-   .set(new Pos(10,10))
-   .set(new Anim("chicken.png"))
+   .add(new Pos(10,10))
+   .add(new Anim("chicken.png"))
    .getEntity();
   world.getManager(TagManager.class).register("boss", myEntity);
   world.getManager(GroupManager.class).add(myEntity,"enemies");
