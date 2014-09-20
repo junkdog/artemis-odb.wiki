@@ -20,7 +20,7 @@ Artemis-odb provides an entity builder for quick and easy ```EntityBuilder``` to
 
 You can [[create entities from archetypes|Archetype]].
 
-```
+```java
 Entity myEntity = world.createEntity(chickenArchetype);
 world.getManager(TagManager.class).register("boss", myEntity);
 world.getManager(GroupManager.class).add(myEntity,"enemies");
