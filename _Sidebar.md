@@ -10,6 +10,7 @@
   * [[ComponentMapper]] 
   * [[Manager]]
   * [[Aspect]]
+  * [[Archetype]]
   * Dependency Injection with [[@Wire]]
 - **[[Bytecode weaving]]**
   * [[@PackedWeaver|Packed-Weaver]] (struct emulation)
