@@ -49,11 +49,17 @@ More about [[creating archetypes|Archetype]].
 #### Adding
 
 ```java
-  entity.edit().set(new Flaming());
+  entity.edit().add(new Flaming());
+```
+
+or, delegating component creation to artemis - required for PackedComponent and PooledComponent:
+
+```java
+  entity.edit().create(Flaming.class); //returns the 
 ```
 
 #### Removing
 
 ```java
-  entity.edit().clear(Flaming.class);
+  entity.edit().remove(Flaming.class);
 ```
