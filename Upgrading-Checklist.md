@@ -16,8 +16,8 @@ State changes (Entity add, remove, enable, disable) aren't reflected until the n
 - Use `Entity#edit` when adding or removing components.
 - `before 1.0.0` Replace/remove deprecated methods:
  - `Entity#createComponent(..)` -> `entity.edit().create(..)`
- - `Entity#addComponent(..)` -> `entity.edit().set(..)`
- - `Entity#removeComponent(..)` -> `entity.edit().clear(..)`
+ - `Entity#addComponent(..)` -> `entity.edit().add(..)`
+ - `Entity#removeComponent(..)` -> `entity.edit().remove(..)`
  - `Entity#changedInWorld()` -> remove, handled automatically.
  - `Entity#addToWorld()` -> remove, handled automatically.
  - `World#changedEntity(..)` -> internally tracked by artemis now.
