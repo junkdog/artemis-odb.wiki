@@ -1,6 +1,7 @@
 # Archetypes
 
-Archetypes provide a reusable blueprint for new entities. Archetypes have a performance benefit.
+Archetypes provide a reusable blueprint for new entities. 
+Archetypes have a performance benefit.
 
 Work in progress. Support pre- and post creation parameterized components, serialization and archetype composition planned for future versions. See ticket #104 for further discussion.
 
