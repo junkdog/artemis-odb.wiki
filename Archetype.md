@@ -3,7 +3,7 @@
 Archetypes provide a reusable blueprint for new entities. 
 Archetypes have a performance benefit.
 
-Work in progress. Support pre- and post creation parameterized components, serialization and archetype composition planned for future versions. See ticket #104 for further discussion.
+Work in progress. Support for pre- and post creation parameterized components, serialization and archetype composition planned for future versions. See ticket #104 for further discussion.
 
 ## Creating
 
