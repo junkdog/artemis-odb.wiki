@@ -1,6 +1,6 @@
 ### Summary
 
-It is very costly for the JVM to call megamorphic methods like `EntityProcessingSystem#process(Entity)`. By performing an extra compile step you can decrease Artemis overhead by up to 30%.
+It is very costly for the JVM to call megamorphic methods like `EntityProcessingSystem#process(Entity)`. By performing an extra compile step you can decrease Artemis overhead by 25-35%.
 
 ### Background
 
