@@ -4,6 +4,8 @@ You cannot customize entities directly, extend the functionality by means of cus
 
 ### Creating
 
+#### Builder
+
 Artemis-odb provides an entity builder for quick and easy ```EntityBuilder``` to assemble your entities.
 
 ```java
@@ -13,6 +15,18 @@ Artemis-odb provides an entity builder for quick and easy ```EntityBuilder``` to
  .group("enemies")
  .build();
 ```
+
+#### Archetype
+
+You can [[create entities from archetypes|Archetype]].
+
+```
+Entity myEntity = world.createEntity(chickenArchetype);
+world.getManager(TagManager.class).register("boss", myEntity);
+world.getManager(GroupManager.class).add(myEntity,"enemies");
+```
+
+#### Manual
 
 Alternatively, if you need to squeeze every drop of performance out of Artemis, you can create entities directly:
 
