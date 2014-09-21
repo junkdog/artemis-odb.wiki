@@ -1,8 +1,8 @@
 Stand-alone executable jar for weaving components and generating the component dependency matrix.
 
 ```
-$ java -jar artemis-odb-cli-0.6.6-SNAPSHOT.jar 
-Usage: artemis-odb-cli-0.6.6-SNAPSHOT.jar [options] [command] [command options]
+$ java -jar artemis-odb-cli-0.7.0.jar 
+Usage: artemis-odb-cli-0.7.0.jar [options] [command] [command options]
   Options:
     -h, --help
        Displays this help message.
@@ -28,6 +28,15 @@ Usage: artemis-odb-cli-0.6.6-SNAPSHOT.jar [options] [command] [command options]
           -p, --disable-pooled
              Disable weaving of pooled components
              Default: false
+          -v, --verbose
+             Print summary of all transformed components
+             Default: false
+
+    optimize      Optimize systems extending EntityProcessingSystem
+      Usage: optimize [options]
+        Options:
+        * -c, --class-folder
+             Root class folder
           -v, --verbose
              Print summary of all transformed components
              Default: false
