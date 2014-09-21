@@ -3,7 +3,7 @@
 ### Embracing Artemis
 ```xml
 	<properties>
-		<artemis.version>0.6.5</artemis.version>
+		<artemis.version>0.7.0</artemis.version>
 	</properties>
 	
 	<dependencies>
@@ -42,7 +42,7 @@
 <dependency>
 	<groupId>net.onedaybeard.artemis</groupId>
 	<artifactId>artemis-odb</artifactId>
-	<version>0.6.5</version>
+	<version>0.7.0</version>
 </dependency>
 ```
 
@@ -52,17 +52,17 @@ Add to your core module:
 ```
   dependencies {
         // Support for artemis-odb
-        compile "net.onedaybeard.artemis:artemis-odb:0.6.5"
-        compile "net.onedaybeard.artemis:artemis-odb:0.6.5:sources"
+        compile "net.onedaybeard.artemis:artemis-odb:0.7.0"
+        compile "net.onedaybeard.artemis:artemis-odb:0.7.0:sources"
     }
 ```
 
 Add to your gwt module, if any.
 ```
   dependencies {
-        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.6.5"
-        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.6.5:sources"
-        compile "net.onedaybeard.artemis:artemis-odb:0.6.5:sources"
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.7.0"
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.7.0:sources"
+        compile "net.onedaybeard.artemis:artemis-odb:0.7.0:sources"
 }
 ```
 
@@ -73,5 +73,5 @@ Check the [[GWT]] page.
 ## Direct Download
 
 Jars can be downloaded manually from the maven repository:
- - **Main library:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb/0.6.5/
- - **[Command-line tool][cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/0.6.5/
+ - **Main library:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb/0.7.0/
+ - **[Command-line tool][cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/0.7.0/

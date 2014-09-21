@@ -39,7 +39,7 @@ world.process()
 
 Systems are never immediately informed of created, altered or removed entities. Instead the change is delayed until `World#process()` is called, or just before the next system runs. This behavior can be configured with `WorldConfiguration#alwaysUpdateEntityStates`.
 
-`0.6.5` a call to `Entity#changedInWorld()` is required to update all the system entity subscription lists.
+`0.7.0` a call to `Entity#changedInWorld()` is required to update all the system entity subscription lists.
 
 #### <a id="InterSystemCommunication"></a>Inter-system communication
 

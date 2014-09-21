@@ -34,7 +34,7 @@
   * [[GWT (HTML5) with LibGDX and PlayN|GWT]]
 - **Artemis Extensions and Libraries**
   * [artemis-odb-contrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
-- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.6.5/)**
+- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.7.0/)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
 - **[[Demos]]**
 - **[[Tips and Tricks]]**

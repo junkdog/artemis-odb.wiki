@@ -12,7 +12,7 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 
 ### Quickstart
 - **[[Downloading Artemis|GettingStarted]]**
-- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.6.5/)**
+- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.7.0/)**
 - [Google group](https://groups.google.com/forum/#!forum/artemis-odb)
 - [Changelog](https://github.com/junkdog/artemis-odb/blob/master/CHANGELOG.md)
 - [[Demos]]
