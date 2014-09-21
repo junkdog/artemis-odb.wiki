@@ -11,7 +11,6 @@ will be identical to 1.0.0 - except for the presence of deprecated methods and c
 
 State changes (Entity add, remove, enable, disable) aren't reflected until the next system starts processing or a new `World#process` round begins, whichever comes first. 
 - Doublecheck systems that depend on being immediately informed of entity changes. (Systems are no longer immediately informed of created, altered or removed entities. Instead the change is delayed until `World#process()` is called, or just before the next system runs).
-- (Optional) Configure preferred state change mechanic using the `WorldConfiguration` class.
 - Doublecheck if calls to `Entity#isActive`, `Entity#isEnabled` are still appropriate (Since entity state changes are delayed, so are state checks, you might get a 'false' when you are expecting a 'true').
 - Use `Entity#edit` when adding or removing components.
 - `before 1.0.0` Replace/remove deprecated methods:
@@ -25,7 +24,7 @@ State changes (Entity add, remove, enable, disable) aren't reflected until the n
 
 ## Entity Enable/Disable
 
-Due to performance improvements we will be moving away from enable/disable as a separate mechanic. Instead, create a component to track enable/disable state. 
+Due to performance improvements there is no longer a need to have a built in enable/disable mechanic. Instead, create a component to track enable/disable state. 
 
 - `before 1.0.0` Replace/remove deprecated methods with your own component solution:
  - `Entity#isEnabled()`
