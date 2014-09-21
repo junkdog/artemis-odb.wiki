@@ -37,9 +37,9 @@ world.process()
 
 #### Entity events
 
-Systems are never immediately informed of created, altered or removed entities. Instead the change is delayed until `World#process()` is called, or just before the next system runs. This behavior can be configured with `WorldConfiguration#alwaysUpdateEntityStates`.
+Systems are never immediately informed of created, altered or removed entities. Instead the change is delayed until `World#process()` is called, or just before the next system runs. Entity state changed performed inside `EntitySystem#begin` won't be reflect in the current system until the next time it's processed.
 
-`0.7.0` a call to `Entity#changedInWorld()` is required to update all the system entity subscription lists.
+Prior to `0.7.0`, a call to `Entity#changedInWorld()` or `Entity#addToWorld()` is required to update all the system entity subscription lists. In `0.7.0`, calling `Entity#edit()` schedules this update automatically.
 
 #### <a id="InterSystemCommunication"></a>Inter-system communication
 
