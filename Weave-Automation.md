@@ -68,7 +68,8 @@ Make a profile to enable/disable system optimizations for debugging.
 </build>
 ```
 
-## Gradle
+## Gradle 
+`1.7.1+`
 
 ### Basics
 
