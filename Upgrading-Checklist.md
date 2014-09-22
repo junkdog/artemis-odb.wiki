@@ -1,7 +1,5 @@
 ## Upgrading to 0.7, preparing for 1.0.0
 
-**WIP, 0.7 has not been released yet.**
-
 Preparing for an API cleanup in 1.0.0, this version sees a lot of deprecated methods. You might also need to doublecheck your usages of enable/disable.
 
 In order to provide an upgrade path as smooth as possible, the last feature release before 1.0.0 
