@@ -93,7 +93,7 @@ weave {
 
 ### LibGDX 1.3 project
 
-Weaving before `gradlew desktop:dist` target:
+Make weaving part of the `gradlew desktop:dist` target:
 
 #### Alter /build.gradle
 
