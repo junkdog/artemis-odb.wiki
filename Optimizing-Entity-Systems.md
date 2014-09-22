@@ -1,8 +1,6 @@
 ### Summary
 
-It is very costly for the JVM to call megamorphic methods like `EntityProcessingSystem#process(Entity)`. By performing an extra compile-time/post-compile step you can decrease Artemis overhead by 25-35%.
-
-### Background
+It is very costly for the JVM to call megamorphic methods like `EntityProcessingSystem#process(Entity)`. By performing an extra compile-time/post-compile step you can decrease Artemis overhead by 25-35%. Full benchmarks can be found at [junkdog/entity-system-benchmarks](https://github.com/junkdog/entity-system-benchmarks).
 
 #### Some background
 
@@ -40,27 +38,3 @@ Compatible, though I haven't tested it. Not sure how aggressively dalvik JITs st
 > - Any other weaving goodness currently not advertised?
 
 Nope, apart from making this work with GWT too, but it's further down the line. `@PackedWeaver` can likely be optimized without relying on bytecode manipulation.
-
-### Benchmark results
-
-Test: [NormalSpeedBenchmark](https://github.com/junkdog/entity-system-benchmarks/blob/7af841d1ab9a275a3b34788258ac40997e995b29/artemis-odb-exp/src/main/java/com/artemis/NormalSpeedBenchmark.java) (nvm the name)
-
-**Score** = average execution time invoking `world.process()`, measured in microseconds.
-
-#### without optimizeEntitySystems
-```
-Benchmark                               (entityCount)  Mode  Samples     Score  Score error  Units
-c.a.NormalSpeedBenchmark.plain_world             1024  avgt        3    30.368        4.751  us/op
-c.a.NormalSpeedBenchmark.plain_world             4096  avgt        3   135.582       97.552  us/op
-c.a.NormalSpeedBenchmark.plain_world            16384  avgt        3   506.352      168.231  us/op
-c.a.NormalSpeedBenchmark.plain_world            65536  avgt        3  3840.948      179.433  us/op
-```
-
-#### with optimizeEntitySystems
-```
-Benchmark                               (entityCount)  Mode  Samples     Score  Score error  Units
-c.a.NormalSpeedBenchmark.plain_world             1024  avgt        3    20.099        1.553  us/op
-c.a.NormalSpeedBenchmark.plain_world             4096  avgt        3   105.755       62.644  us/op
-c.a.NormalSpeedBenchmark.plain_world            16384  avgt        3   391.068       37.549  us/op
-c.a.NormalSpeedBenchmark.plain_world            65536  avgt        3  3444.936      165.864  us/op
-```
