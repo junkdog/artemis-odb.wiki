@@ -4,6 +4,8 @@
 
 ### Basics
 
+Optimization is automatically applied when running with the maven plugin.
+
 ```xml
 <properties>
     <artemis.version>0.7.1</artemis.version>
@@ -28,7 +30,7 @@
 
 ### Advanced
 
-Optimization is automatically applied when running with the maven plugin, optionally one can explicitly enable/disable entity system optimizations:
+Make a profile to enable/disable system optimizations for debugging.
 
 ```xml
     <properties>
