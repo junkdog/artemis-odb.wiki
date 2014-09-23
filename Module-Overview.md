@@ -1,5 +1,3 @@
-## Module overview
-
 The artemis core module is required.
 
 | Module | Provides|
