@@ -1,43 +1,7 @@
+# Getting started
+
 ## Maven
 
-### Embracing Artemis
-```xml
-	<properties>
-		<artemis.version>0.7.0</artemis.version>
-	</properties>
-	
-	<dependencies>
-		<!-- base library -->
-		<dependency>
-			<groupId>net.onedaybeard.artemis</groupId>
-			<artifactId>artemis-odb</artifactId>
-			<version>${artemis.version}</version>
-		</dependency>
-	</dependencies>
-
-	<build>
-		<plugins>
-			<plugin>
-				<groupId>net.onedaybeard.artemis</groupId>
-				<artifactId>artemis-odb-maven-plugin</artifactId>
-				<version>${artemis.version}</version>
-				<executions>
-					<execution>
-						<goals>
-							<!-- enables @PooledWeaver and @PackedWeaver -->
-							<goal>artemis</goal>
-							
-							<!-- generates the component dependency matrix report -->
-							<goal>matrix</goal>
-						</goals>
-					</execution>
-				</executions>
-			</plugin>
-		</plugins>
-	</build>
-```
-
-### Minimal (no weaving/compile-time transformations)
 ```xml
 <dependency>
 	<groupId>net.onedaybeard.artemis</groupId>
@@ -46,6 +10,9 @@
 </dependency>
 ```
 
+See [[weave automation with maven|Weave-Automation]] for more advanced configurations!
+
+
 ## Gradle
 
 Add to your core module:
@@ -53,18 +20,10 @@ Add to your core module:
   dependencies {
         // Support for artemis-odb
         compile "net.onedaybeard.artemis:artemis-odb:0.7.0"
-        compile "net.onedaybeard.artemis:artemis-odb:0.7.0:sources"
     }
 ```
 
-Add to your gwt module, if any.
-```
-  dependencies {
-        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.7.0"
-        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.7.0:sources"
-        compile "net.onedaybeard.artemis:artemis-odb:0.7.0:sources"
-}
-```
+See [[weave automation with gradle|Weave-Automation]] for more advanced configurations!
 
 ## GWT
 
