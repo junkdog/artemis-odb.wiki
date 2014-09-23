@@ -7,7 +7,7 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 ### Highlights
 - Full GWT support.
 - High performance, GC-friendly, [[less boilerplate|@Wire]]!
-- New component types: [[packed|Packed-Weaver]] and [[pooled|@PooledWeaver]], leveraged by [[bytecode injection|Bytecode weaving]].
+- [[packed|Packed-Weaver]] and [[pooled|@PooledWeaver]] components, leveraged by [[bytecode injection|Bytecode weaving]].
 - Generate [[Component Dependency Matrices|Component Dependency Matrix]] from existing classes.
 
 ### Quickstart
