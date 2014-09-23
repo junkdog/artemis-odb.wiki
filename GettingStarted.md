@@ -1,6 +1,6 @@
-# Getting started
+## Getting started
 
-## Maven
+### Maven
 
 ```xml
 <dependency>
@@ -13,7 +13,7 @@
 See [[weave automation with maven|Weave-Automation]] for more advanced configurations!
 
 
-## Gradle
+### Gradle
 
 Add to your core module:
 ```groovy
@@ -25,12 +25,12 @@ Add to your core module:
 
 See [[weave automation with gradle|Weave-Automation]] for more advanced configurations!
 
-## GWT
+### GWT
 
 Check the [[GWT]] page.
 
-## Direct Download
+### Direct Download
 
 Jars can be downloaded manually from the maven repository:
  - **Main library:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb/0.7.0/
- - **[Command-line tool][cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/0.7.0/
+ - **Command-line tool [cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/0.7.0/
