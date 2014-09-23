@@ -8,7 +8,7 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 - Full GWT support.
 - High performance, GC-friendly, [[less boilerplate|@Wire]]!
 - [[packed|Packed-Weaver]] and [[pooled|@PooledWeaver]] components, leveraged by [[bytecode injection|Bytecode weaving]].
-- Generate [[Component Dependency Matrices|Component Dependency Matrix]] from existing classes.
+- Convenient [[dependency matrices|Component Dependency Matrix]] for your components and systems.
 
 ### Quickstart
 - **[[Downloading Artemis|GettingStarted]]**
