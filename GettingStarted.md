@@ -16,7 +16,7 @@ See [[weave automation with maven|Weave-Automation]] for more advanced configura
 ## Gradle
 
 Add to your core module:
-```
+```groovy
   dependencies {
         // Support for artemis-odb
         compile "net.onedaybeard.artemis:artemis-odb:0.7.0"
