@@ -4,6 +4,16 @@
 
 Typical artemis/gwt integration consists of adding [[library dependencies|GettingStarted]] including source jars, and adding some configuration to your projects main gwt.xml file. 
 
+Add Artemis to your GWT module build process.
+
+```
+  dependencies {
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.7.0"
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:0.7.0:sources"
+        compile "net.onedaybeard.artemis:artemis-odb:0.7.0:sources"
+}
+```
+
 Add Artemis to Mygame.gwt.xml
 * ```<inherits name='com.artemis.backends.artemis_backends_gwt' />```
 * add ```<extend-configuration-property name="artemis.reflect.include" value="my.game.components" />``` for each package with components and systems (needed for ```@Wire```)
