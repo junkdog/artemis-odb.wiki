@@ -5,6 +5,7 @@
 - **The Basics**
   * [[World]]
   * [[Entity]]
+    * [[EntityFactory]]
   * [[Component]]
   * [[EntitySystem]]
   * [[ComponentMapper]] 
