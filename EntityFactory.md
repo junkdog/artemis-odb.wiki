@@ -1,9 +1,11 @@
-Entity factories offer a simple, but efficient method of creating entities of predefined component composititons. 
+Entity factories offer a simple, but efficient method of creating entities of predefined component composititons. Each factory is backed by an Archetype instance, ensuring fast insertion into Entity Systems.
 
-A simple entity factory looks something like:
+An entity factory looks something like:
 ```java
 import com.artemis.EntityFactory;
 
+// bound components are always added to created entities,
+// even if they aren't associated with a method.
 @Bind({Sprite.class, Cullible.class, Position.class,
 	Velocity.class, Asset.class, Size.class, HitPoints.class})
 public interface Grunt extends EntityFactory<Grunt> {
@@ -25,9 +27,10 @@ public interface Grunt extends EntityFactory<Grunt> {
 	// setter injection - invokes Bind#setPath(String)
 	@Bind(Asset.class) @UseSetter("setPath") Grunt path(String uri);
 }
-
 ```
 
-#### configuring the AP: IDE:s and build tools.
+Entity factories are [wirable](https://github.com/junkdog/artemis-odb/wiki/%40Wire). Alternatively,
+they can be explicitly retrieved via `World#createFactory(Class<EntityFactory>)`.
 
-#### usage/overview
+#### Configuring the Annotation Processor
+
