@@ -29,7 +29,7 @@ Generates an html report describing the relationship between systems, managers a
 ### From the command line
 
 ```
-$ java -jar artemis-odb-cli-0.7.0.jar matrix \
+$ java -jar artemis-odb-cli-0.8.0.jar matrix \
     -l "Naturally Selected 2D" \
     -c ~/opt/dev/git/naturally-selected-2d/core/build/classes/ \
     -o ~/opt/dev/git/junkdog.github.io/matrix-ns2d.html 

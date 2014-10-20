@@ -37,7 +37,8 @@
 - **Artemis Extensions and Libraries**
   * [[Module overview|Module-Overview]]
   * [artemis-odb-contrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
-- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.7.0/)**
+- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.8.0/)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
 - **[[Demos]]**
 - **[[Tips and Tricks]]**
+
