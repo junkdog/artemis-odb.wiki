@@ -32,5 +32,20 @@ public interface Grunt extends EntityFactory<Grunt> {
 Entity factories are [wirable](https://github.com/junkdog/artemis-odb/wiki/%40Wire). Alternatively,
 they can be explicitly retrieved via `World#createFactory(Class<EntityFactory>)`.
 
-#### Configuring the Annotation Processor
+## Configuring the Annotation Processor
 
+#### Maven
+
+#### Gradle
+
+#### IDEA
+
+#### Eclipse
+
+- Download the [annotation processor](http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-processor/0.8.0/artemis-odb-processor-0.8.0.jar).
+- Optionally copy the jar to someplace convenient
+- In the project containing components + entity factories
+  - `Java compiler > Annotation Processing`, enable `Enable annotation processing`
+  ![annotation processing](http://junkdog.github.io/images/artemis/anno-proc.png)
+  - `Java compiler > Annotation Processing > Factory Path`, add the artemis processor jar
+  ![annotation factory](http://junkdog.github.io/images/artemis/anno-proc2.png)
