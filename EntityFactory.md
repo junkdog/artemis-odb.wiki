@@ -15,7 +15,7 @@ public interface Grunt extends EntityFactory<Grunt> {
 	Grunt velocity(float x, float y);
 	
 	// Stickied methods can only be invoked before the first
-	// entity has been created.St 
+	// entity has been created
 	@Sticky Grunt size(float width, float height);
 	
 	// When explicitly binding a components, method name aren't important
