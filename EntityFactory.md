@@ -36,6 +36,18 @@ they can be explicitly retrieved via `World#createFactory(Class<EntityFactory>)`
 
 #### Maven
 
+Note that Eclipse doesn't automatically pick up annotation processors from
+maven POM:s - they must be added manually. For maven projects in other IDE:s, adding the annotation processor dependency to maven should suffice.
+
+```xml
+<dependency>
+	<groupId>net.onedaybeard.artemis</groupId>
+	<artifactId>artemis-odb-processor</artifactId>
+	<version>0.8.0</version>
+	<scope>provided</scope>
+</dependency>
+```
+
 #### Gradle
 
 #### IDEA
