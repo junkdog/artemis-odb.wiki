@@ -7,7 +7,7 @@ The ```@Wire``` annotation injects entity systems and managers during initializa
 - [[Entity systems|EntitySystem]]
 - [[Managers|Manager]]
 - [[Entity factories|EntityFactory]]
-- Or, register [any object](#injecting-non-artemis-dependencies) for injection
+- Or just register [any object](#injecting-non-artemis-dependencies) for injection
 
 
 ```java
