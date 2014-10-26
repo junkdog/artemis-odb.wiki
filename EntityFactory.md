@@ -1,4 +1,4 @@
-Entity factories offer a simple, but efficient method of creating entities of predefined component composititons. Each factory is backed by an Archetype instance, ensuring fast insertion into Entity Systems.
+Entity factories offer a simple, but efficient method for creating entities of predefined component composititons. Each factory is backed by an Archetype instance, ensuring fast insertion into Entity Systems.
 
 An entity factory looks something like:
 ```java
