@@ -1,6 +1,13 @@
 ### Injecting Systems, Managers, ComponentMappers
 
-The ```@Wire``` annotation will inject [[Component mappers|ComponentMapper]], [[entity systems|EntitySystem]] and [[managers|Manager]] into entity systems and managers at runtime.
+The ```@Wire``` annotation injects entity systems and managers during initialization.
+
+#### Eligible injection types
+- [[Component mappers|ComponentMapper]]
+- [[Entity systems|EntitySystem]]
+- [[Managers|Manager]]
+- [[Entity factories|EntityFactory]]
+- Or, register [any object](#Injecting non-artemis dependencies) for injection
 
 
 ```java
