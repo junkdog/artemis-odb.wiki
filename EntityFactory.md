@@ -18,10 +18,11 @@ public interface Grunt extends EntityFactory<Grunt> {
 	// entity has been created
 	@Sticky Grunt size(float width, float height);
 	
-	// When explicitly binding a components, method name aren't important
+	// When explicitly binding a component, method name is not important
 	@Bind(HitPoints.class) Grunt hp(int current);
 	
 	// setter injection - invokes Bind#path(String)
+        // note that method-level @Bind is required for setter injection
 	@Bind(Asset.class) @UseSetter Grunt path(String uri);
 	
 	// setter injection - invokes Bind#setPath(String)
