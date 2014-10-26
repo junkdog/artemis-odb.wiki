@@ -22,7 +22,7 @@ public interface Grunt extends EntityFactory<Grunt> {
 	@Bind(HitPoints.class) Grunt hp(int current);
 	
 	// setter injection - invokes Bind#path(String)
-        // note that method-level @Bind is required for setter injection
+	// note that method-level @Bind is required for setter injection
 	@Bind(Asset.class) @UseSetter Grunt path(String uri);
 	
 	// setter injection - invokes Bind#setPath(String)
