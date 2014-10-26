@@ -1,5 +1,3 @@
-## `Nota Bene: only in 0.6.6-SNAPSHOT.`
-
 Automatically rewrite components so that instances are recycled.
 
 ## Prerquisities
@@ -13,6 +11,7 @@ Processing of `@PooledWeaver` annotated components is done by the [maven plugin]
 public class ExampleComponent extends Component {
     public float x;
     public float y;
+    public String someObject;
 }
 ```
 ###What the JVM gets:
@@ -20,10 +19,13 @@ public class ExampleComponent extends Component {
 public class ExampleComponent extends PooledComponent {
     public float x;
     public float y;
+    public String someObject;
     
     protected void reset() {
         x = 0;
         y = 0;
+        // non-primitive types are left intact (someObject)
     }
 }
 ```
+
