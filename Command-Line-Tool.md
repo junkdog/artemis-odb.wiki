@@ -1,8 +1,8 @@
 Stand-alone executable jar for weaving components and generating the component dependency matrix.
 
 ```
-$ java -jar artemis-odb-cli-0.8.0.jar 
-Usage: artemis-odb-cli-0.8.0.jar [options] [command] [command options]
+$ java -jar artemis-odb-cli-0.8.1.jar 
+Usage: artemis-odb-cli-0.8.1.jar [options] [command] [command options]
   Options:
     -h, --help
        Displays this help message.
@@ -40,4 +40,17 @@ Usage: artemis-odb-cli-0.8.0.jar [options] [command] [command options]
           -v, --verbose
              Print summary of all transformed components
              Default: false
+
+    eclipse-ap      Configures EntityFactory Annotation Processor with Eclipse project
+      Usage: eclipse-ap [options]
+        Options:
+          -s, --ap-src-folder
+             Source folder for generated files
+             Default: src-generated
+          -o, --jar-folder
+             Save location for annotation processor jar
+             Default: .
+        * -p, --project-folder
+             Root project folder
+
 ```
