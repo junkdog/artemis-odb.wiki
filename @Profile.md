@@ -9,7 +9,7 @@ Processing of `@Profile` annotated classes is done by the [maven plugin](https:/
 ## Minimal example
 ###What you type:
 ```java
-@Profile(using=Profiler.class, enabled=true)
+@Profile(using=MyProfiler.class, enabled=true)
 public class VoidSystem extends VoidEntitySystem {
     public VoidSystem() {
         super();
@@ -24,7 +24,7 @@ public class VoidSystem extends VoidEntitySystem {
 ###What the JVM gets:
 ```java
 public class VoidSystem extends VoidEntitySystem {
-    private Profiler $profiler;
+    private MyProfiler $profiler;
     
     public VoidSystem() {
         super();
@@ -32,7 +32,7 @@ public class VoidSystem extends VoidEntitySystem {
     
     @Override
     protected void initialize() {
-        $profiler = new Profiler();
+        $profiler = new MyProfiler();
         $profiler.initialize(this, world);
     }
     
