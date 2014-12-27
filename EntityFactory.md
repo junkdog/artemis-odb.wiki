@@ -45,7 +45,7 @@ maven POM:s - they must be added manually. For maven projects in other IDE:s, ad
 <dependency>
 	<groupId>net.onedaybeard.artemis</groupId>
 	<artifactId>artemis-odb-processor</artifactId>
-	<version>0.8.0</version>
+	<version>0.8.1</version>
 	<scope>provided</scope>
 </dependency>
 ```
@@ -56,7 +56,7 @@ maven POM:s - they must be added manually. For maven projects in other IDE:s, ad
 
 #### Eclipse
 
-- Download the [annotation processor](http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-processor/0.8.0/artemis-odb-processor-0.8.0.jar).
+- Download the [annotation processor](http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-processor/0.8.1/artemis-odb-processor-0.8.1.jar).
 - Optionally copy the jar to someplace convenient
 - In the project containing components + entity factories
   - `Java compiler > Annotation Processing`, enable `Enable annotation processing`
