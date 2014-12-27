@@ -3,7 +3,7 @@ Automatically rewrite components so that instances are recycled.
 
 This feature helps mitigate garbage collection related freezes and stuttering on the Android platform.
 
-## Prerquisities
+## Prerequisites
 
 Processing of `@PooledWeaver` annotated components is done by the [maven plugin](https://github.com/junkdog/artemis-odb#embracing-artemis) or by running the [[Command Line Tool]].
 
