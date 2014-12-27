@@ -17,26 +17,28 @@ Only the artemis core module is required.
 
 |                 |  ver  | j/a | gwt | ios |
 |-----------------|-------|-----|-----|-----|
-| `@Profile`      | 0.7.0 |  &#2714;  |  -  |  ?  |
-| `@PooledWeaver` | 0.5.0 |  v  |  -  |  ?  |
-| `@PackedWeaver` | 0.6.0 |  v  |  -  |  ?  |
-| Optimized ES    | 0.7.0 |  v  |  -  |  ?  |
-| EntityFactory   | 0.8.0 |  v  |  v  |  ?  |
-| CDM             | 0.6.0 |  v  |  v  |  v  |
-| Multi-World     | 0.6.5 |  v  |  ?  |  ?  |
+| `@Profile`      | 0.7.0 |  ✓  |  -  |  ?  |
+| `@PooledWeaver` | 0.5.0 |  ✓  |  -  |  ?  |
+| `@PackedWeaver` | 0.6.0 |  ✓ |  -  |  ?  |
+| Optimized ES    | 0.7.0 |  ✓  |  -  |  ?  |
+| EntityFactory   | 0.8.0 |  ✓  |  ✓  |  ?  |
+| CDM             | 0.6.0 |  ✓  |  ✓  |  ✓  |
+| Multi-World     | 0.6.5 |  ✓  |  ?  |  ?  |
 
-? = unknown, v = supported, 
+? unknown, ✓ supported, - not supported
 
 ### Feature vs Build Method
 
 |                 |  ver  | cli | gradle | maven |
 |-----------------|-------|-----|--------|-------|
-| `@Profile`      | 0.7.0 |  v  |   ?    |   v   |
-| `@PooledWeaver` | 0.5.0 |  v  |   v    |   v   |
-| `@PackedWeaver` | 0.6.0 |  v  |   v    |   v   |
-| Optimized ES    | 0.7.0 |  v  |   v    |   v   |
-| EntityFactory   | 0.8.0 | N/A |   v    |   v   |
-| CDM             | 0.6.0 |  v  |   v    |   v   |
+| `@Profile`      | 0.7.0 |  ✓  |   ?    |   ✓   |
+| `@PooledWeaver` | 0.5.0 |  ✓  |   ✓    |   ✓   |
+| `@PackedWeaver` | 0.6.0 |  ✓  |   ✓    |   ✓   |
+| Optimized ES    | 0.7.0 |  ✓  |   ✓    |   ✓   |
+| EntityFactory   | 0.8.0 | N/A |   ✓    |   ✓   |
+| CDM             | 0.6.0 |  ✓  |   ✓    |   ✓   |
+
+? unknown, ✓ supported, - not supported
 
 **Note:** CLI tool only handles bytecode, the entity factories are created during
 compilation.
