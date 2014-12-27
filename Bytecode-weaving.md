@@ -6,6 +6,6 @@ The bytecode weaving features work directly on the compiled classes, it is not (
 - [[Optimizing Entity Systems]], decreasing artemis' overhead by 25-30% in most scenarios.
 - Transmute vanilla component types
   - [@PackedWeaver](https://github.com/junkdog/artemis-odb/wiki/Packed-Weaver) allocates components contiguously in memory.
-  - [@PooledWeaver](https://github.com/junkdog/artemis-odb/wiki/Pooled-Weaver) ensures that component instances are recycled.
+  - [@PooledWeaver](https://github.com/junkdog/artemis-odb/wiki/Pooled-Weaver) recycle object instances to mitigate garbage collection stutter.
 - Generate a project overview with the [[Component Dependency Matrix]].
 - Inject custom logging classes into entity systems with [[@Profile]].
