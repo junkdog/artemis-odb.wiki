@@ -8,7 +8,7 @@ Optimization is automatically applied when running with the maven plugin.
 
 ```xml
 <properties>
-    <artemis.version>0.8.0</artemis.version>
+    <artemis.version>0.8.1</artemis.version>
 </properties>
 
 <plugin>
@@ -34,7 +34,7 @@ Make a profile to enable/disable system optimizations for debugging.
 
 ```xml
 <properties>
-    <artemis.version>0.8.0</artemis.version>
+    <artemis.version>0.8.1</artemis.version>
     <optimizeSystems>false</optimizeSystems>
 </properties>
 
@@ -103,7 +103,7 @@ Add artemis-odb gradle plugin to buildscript dependencies.
 ```groovy
 buildscript {
     dependencies {
-        classpath "net.onedaybeard.artemis:artemis-odb-gradle-plugin:0.8.0"
+        classpath "net.onedaybeard.artemis:artemis-odb-gradle-plugin:0.8.1"
     }
 }
 ```
