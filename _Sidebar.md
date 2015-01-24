@@ -16,10 +16,10 @@
 - **Bytecode weaving**
   * [[Introduction to weaving|Bytecode-weaving]]
   * [[Getting started with weaving|Weave Automation]]
-  * [[@PackedWeaver|Packed-Weaver]] (struct emulation)
-  * [[@PooledWeaver]]
-  * [[@Profile]]
   * [[Hotspot Optimization]]
+  * [[Struct Emulation|Packed-Weaver]]
+  * [[Entity Pooling|@PooledWeaver]]
+  * [[System Profiling|@Profile]]
   * [[Component Dependency Matrix]]
   * [[Command Line Tool]]
 - **Managers**
