@@ -22,13 +22,8 @@ alternatively:
 #### Adding
 
 ```java
-  entity.edit().add(new Flaming());
-```
-
-or, delegating component creation to artemis - required for PackedComponent and PooledComponent:
-
-```java
-  entity.edit().create(Flaming.class); //returns the 
+  Flaming flaming = entity.edit().create(Flaming.class); //returns the component
+  flaming.strength = 500;
 ```
 
 #### Removing
