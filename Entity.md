@@ -26,6 +26,8 @@ alternatively:
   flaming.strength = 500;
 ```
 
+User managed components are possible but discouraged: ```entity.edit().add(new Flaming(500))```
+
 #### Removing
 
 ```java
