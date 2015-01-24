@@ -38,32 +38,17 @@ public class PackedWeaverReference extends Component {
 }
 ```
 
-#### Referencing several components of the same type at once
+#### ComponentMapper
 
-Each `ComponentMapper` has its own instance of the `PackedComponent` which it is acting on. This can be problematic when two simultaneous references are required inside the same scope. To overcome this either create a 2nd mapper of the same type or tuck away an extra instance of the component type with `ComponentMapper#get(entity, forceNewInstance)`
+For packed components each instance of `ComponentMapper#get` reuses a flyweight component. To reference more than one component of the same type at the same time create multiple component mappers.
 
-#### Internal representation reference
+Alternatively, tuck away an extra instance of the component type with `ComponentMapper#get(entity, forceNewInstance)`
 
-Reusing the example from the top of the page:
-
-```java
-@PackedWeaver
-public class PackedWeaverReference extends Component {
-    public float x;
-    public float y;
-
-    public void set(Vec2f vec) {
-        this.x,= vec.x;
-        this.y = vec.y;
-    }
-}
-```
+#### Internal representation
 
 The above class looks something like this after it's been compiled:
 
 ```java
-// based on artemis-odb-0.6.6-SNAPSHOT
-// previous versions didn't play nice with multiple simultaneous worlds.
 public class PackedWeaverReference extends PackedComponent implements DisposedWithWorld {
 
     private int $stride;
