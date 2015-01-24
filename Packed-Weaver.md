@@ -4,11 +4,14 @@ Packed components offer a way to lay out components contiguously in memory. This
 
 `@PackedWeaver` offers a simple way of achieving a more memory-friendly layout without introducing any of the boilerplate usually associated with these kind of optimizations.
 
+### When to use this
+
+Even in current day hardware, fetching data from RAM is slow. By using packed components, preemptive caching becomes more efficient, which in theory improves Artemis performance.
+
 #### At a glance
-- Structs for artemis.
+- Structs for Artemis.
 - Completely transparent. No extra code required.
 - Works with android too.
-
 
 #### Component requirements
 
