@@ -1,6 +1,6 @@
 #### Internal representation
 
-The above class looks something like this after it's been compiled:
+A packed component looks something like this after it's been compiled:
 
 ```java
 public class PackedWeaverReference extends PackedComponent implements DisposedWithWorld {
