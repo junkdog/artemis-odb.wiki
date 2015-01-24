@@ -5,11 +5,11 @@ Enable optional performance boost by [[expanding your build process|Weave-Automa
 Most of these features are minimally invasive and can be enabled/disabled with a toggle.
 
 #### Performance
-- [[Hotspot Optimization]], decreasing Artemis' overhead by 25-30% in most scenarios.
+- [[Hotspot Optimization]]: decrease Artemis' overhead by 25-30% in most scenarios.
 - Transmute vanilla component types
-  - [@PackedWeaver](https://github.com/junkdog/artemis-odb/wiki/Packed-Weaver) allocates components contiguously in memory.
-  - [@PooledWeaver](https://github.com/junkdog/artemis-odb/wiki/Pooled-Weaver) recycle object instances to mitigate garbage collection stutter.
+  - [Struct Emulation](https://github.com/junkdog/artemis-odb/wiki/Packed-Weaver): Allocate components contiguously in memory with `@PackedWeaver`.
+  - [Entity Pooling](https://github.com/junkdog/artemis-odb/wiki/Pooled-Weaver): recycle object instances to mitigate garbage collection stutter with `@PooledWeaver`.
 
 #### Other
-- [[@Profile]] injects custom logging classes into your entity systems.
-- [[Component Dependency Matrix]] generates a convenient project overview.
+- [[System Profiling|@Profile]]: inject custom logging classes into your entity systems with `@Profile`.
+- [[Component Dependency Matrix]]: generate a convenient project overview.
