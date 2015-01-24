@@ -14,7 +14,7 @@
   * [[Archetype]]
   * Dependency Injection with [[@Wire]]
 - **[[Bytecode weaving]]**
-  * [[Configuring Gradle/Maven|Weave Automation]]
+  * [[Getting started with weaving|Weave Automation]]
   * [[@PackedWeaver|Packed-Weaver]] (struct emulation)
   * [[@PooledWeaver]]
   * [[@Profile]]
