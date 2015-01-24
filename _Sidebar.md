@@ -32,8 +32,8 @@
 - **Systems**
   * [[VoidEntitySystem]]
   * [[EntityProcessingSystem]]
-  * [[IntervalEntityProcessingS..|IntervalEntityProcessingSystem]]
-  * [[DelayedEntityProcessingS..|DelayedEntityProcessingSystem]]
+  * [[IntervalEntityProcS..|IntervalEntityProcessingSystem]]
+  * [[DelayedEntityProcS..|DelayedEntityProcessingSystem]]
 - **Framework Support**
   * [[GWT HTML5 with LibGDX and PlayN|GWT]]
 - **Artemis Extensions and Libraries**
