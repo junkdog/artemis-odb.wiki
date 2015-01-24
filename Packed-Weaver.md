@@ -8,8 +8,6 @@ Packed components offer a way to lay out components contiguously in memory. This
 
 Even in current day hardware, fetching data from RAM is slow. By using packed components, preemptive caching becomes more efficient, which in theory improves Artemis performance.
 
-see [[Getting started with weaving|Weave-Automation]].
-
 #### At a glance
 - Structs for Artemis.
 - Completely transparent. No extra code required.
@@ -21,11 +19,9 @@ see [[Getting started with weaving|Weave-Automation]].
 - Zero-argument/default constructor.
 - Must be added to entities with `Entity#createComponent(Class<Component>)`.
 
-#### Begin weaving
+#### Using @PackedWeaver
 
-Assuming `artemis-odb-maven-plugin` is properly configured, simply annotate
-the component with `@PackedWeaver`:
-
+Assuming `artemis-odb-maven-plugin` [[is properly configured|Weave-Automation]], simply annotate the component with `@PackedWeaver`:
 
 ```java
 @PackedWeaver
@@ -40,16 +36,17 @@ public class PackedWeaverReference extends Component {
 }
 ```
 
-Direct field access is permitted - even encouraged. By not using getters/setters for
+### Getters/Setters
+
+Direct field access is encouraged. By not using getters/setters for
 accessing component values, one can write `exampleComponent.x += 4` instead of 
 `exampleComponent.setX(exampleComponent.getX() + 4)`.
 
-During compilation (post-compile), each class accessing woven components are rewritten to act on the
+Post compile classes accessing woven components are rewritten to act on the
 generated methods. Ergo, getters/setters are still invoked, it's just happening behind
 the scenes.
 
-
-#### Playing nice with IDE:s
+#### IDE Support
 
 Most IDE editors are tightly coupled with the compiler. Eclipse tends to bail out 
 once it notices that fields have gone missing, but still thinks that
