@@ -1,6 +1,6 @@
 ### Bytecode weaving
 
-Enable optional performance increasing features by [[expanding your build process|Weave-Automation]].
+Enable optional performance boost by [[expanding your build process|Weave-Automation]] with weaving functionality.
 
 Most of these features are minimally invasive and can be enabled/disabled with a toggle.
 
