@@ -1,3 +1,5 @@
+After setting up the [[Annotation Processor]] in your ide, you can start using Entity Factories.
+
 Entity factories offer a simple, but efficient method for creating entities of predefined component composititons. Each factory is backed by an Archetype instance, ensuring fast insertion into Entity Systems.
 
 An entity factory looks something like:
