@@ -26,19 +26,21 @@ Optimization is automatically applied when running with the maven plugin.
 
 ### Advanced
 
-Make a profile to enable/disable system optimizations for debugging.
+Example profile to enable/disable optimizations for debugging.
 
 ```xml
 <properties>
     <artemis.version>0.8.1</artemis.version>
-    <optimizeSystems>false</optimizeSystems>
+    <artemis.optimizeSystems>false</artemis.optimizeSystems>
+    <artemis.enableArtemisPlugin>false</artemis.enableArtemisPlugin>
 </properties>
 
 <profiles>
 <profile>
     <id>fast</id>
     <properties>
-        <optimizeSystems>true</optimizeSystems>
+        <artemis.optimizeSystems>true</artemis.optimizeSystems>
+        <artemis.enableArtemisPlugin>true</artemis.enableArtemisPlugin>
     </properties>
 </profile>
 </profiles>
@@ -55,7 +57,8 @@ Make a profile to enable/disable system optimizations for debugging.
                     <goal>artemis</goal>
                 </goals>
                 <configuration>
-                    <optimizeEntitySystems>${optimizeSystems}</optimizeEntitySystems>
+                    <optimizeEntitySystems>${artemis.optimizeSystems}</optimizeEntitySystems>
+                    <enableArtemisPlugin>${artemis.enableArtemisPlugin}</enableArtemisPlugin>
                 </configuration>
             </execution>
         </executions>
