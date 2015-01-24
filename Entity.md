@@ -15,7 +15,7 @@ You cannot customize entities directly, extend the functionality by means of cus
 alternatively:
 - Call `world.createEntity()`
 - use [[EntityFactory]] - Fast, clean and convenient. Requires some setup.
-- use [[Archetypes]] - Fastest, low level, no support for parameterized components. 
+- use [[Archetype]] - Fastest, low level, no support for parameterized components. 
 
 ### Components post creation
 
