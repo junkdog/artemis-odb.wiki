@@ -13,7 +13,8 @@
   * [[Aspect]]
   * [[Archetype]]
   * Dependency Injection with [[@Wire]]
-- **[[Bytecode weaving]]**
+- **Bytecode weaving**
+  * [[Introduction to weaving|Bytecode-weaving]]
   * [[Getting started with weaving|Weave Automation]]
   * [[@PackedWeaver|Packed-Weaver]] (struct emulation)
   * [[@PooledWeaver]]
