@@ -1,8 +1,10 @@
+### What is it?
+
+This non invasive compile time operation optimizes away some costly hotspots in system invocation, decreasing Artemis overhead by up to 35%. 
+
 ### Summary
 
 It is very costly for the JVM to call megamorphic methods like `EntityProcessingSystem#process(Entity)`. By performing an extra compile-time/post-compile step you can decrease Artemis overhead by 25-35%. Full benchmarks can be found at [junkdog/entity-system-benchmarks](https://github.com/junkdog/entity-system-benchmarks).
-
-#### Some background
 
 Normally, when invoking `World#process`, an `EntityProcessingSystem` is invoked as follows:
  1. `EntitySystem#process`: method is declared final so only one implementation - cheap for the JVM to call
