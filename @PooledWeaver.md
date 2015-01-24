@@ -1,5 +1,5 @@
 Automatically rewrite components so that instances are recycled. 
-### When to use this
+### Application
 
 This feature helps mitigate garbage collection related freezes and stuttering on the Android platform.
 
