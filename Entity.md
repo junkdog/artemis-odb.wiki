@@ -29,6 +29,11 @@ Bit more verbose, faster than builder.
   world.getManager(TagManager.class).register("boss", myEntity);
   world.getManager(GroupManager.class).add(myEntity,"enemies");
 ```
+#### EntityFactory
+
+Fast and convenient. Support for parameterized components.
+
+More about [[creating entity factories|EntityFactory]]
 
 #### Archetype
 
