@@ -1,5 +1,9 @@
 ## Weaving off-heap faux structs with `@PackedWeaver`
 
+*Note that the current implementation doesn't offer any noteworthy performance gains over
+plain or pooled components - optimized packed components is scheduled for a post 0.9.0 release.*
+
+
 #### At a glance
 
 `@PackedWeaver` achieves a more memory-friendly layout without introducing any of the boilerplate usually associated with these kind of optimizations.
