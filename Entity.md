@@ -22,7 +22,7 @@ alternatively:
 #### Adding
 
 ```java
-  Flaming flaming = entity.edit().create(Flaming.class); //returns the component
+  Flaming flaming = entity.edit().create(Flaming.class);
   flaming.strength = 500;
 ```
 
