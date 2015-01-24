@@ -5,7 +5,7 @@ These facilities are provided via the maven plugin, gradle plugin and the [[Comm
 The bytecode weaving features are applied at compilation time. Runtime transformations are not supported.
 
 #### Performance
-- [[Optimizing Entity Systems]], decreasing Artemis' overhead by 25-30% in most scenarios.
+- [[Hotspot Optimization]], decreasing Artemis' overhead by 25-30% in most scenarios.
 - Transmute vanilla component types
   - [@PackedWeaver](https://github.com/junkdog/artemis-odb/wiki/Packed-Weaver) allocates components contiguously in memory.
   - [@PooledWeaver](https://github.com/junkdog/artemis-odb/wiki/Pooled-Weaver) recycle object instances to mitigate garbage collection stutter.
