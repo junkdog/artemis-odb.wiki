@@ -8,6 +8,8 @@ Packed components offer a way to lay out components contiguously in memory. This
 
 Even in current day hardware, fetching data from RAM is slow. By using packed components, preemptive caching becomes more efficient, which in theory improves Artemis performance.
 
+see [[Getting started with weaving|Weave-Automation]].
+
 #### At a glance
 - Structs for Artemis.
 - Completely transparent. No extra code required.
