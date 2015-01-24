@@ -18,7 +18,7 @@
   * [[@PackedWeaver|Packed-Weaver]] (struct emulation)
   * [[@PooledWeaver]]
   * [[@Profile]]
-  * [[Optimizing Entity Systems]]
+  * [[Hotspot Optimization]]
   * [[Component Dependency Matrix]]
   * [[Command Line Tool]]
 - **Managers**
