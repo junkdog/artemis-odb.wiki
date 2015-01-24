@@ -8,35 +8,20 @@ After setting up the [[Annotation Processor]] in your ide, you can add Entity Fa
 
 The annotation processor will implement your entity factories interfaces automatically. [Wire](https://github.com/junkdog/artemis-odb/wiki/%40Wire) your entity factories, or retrieve them via `World#createFactory(Class<EntityFactory>)`.
 
-#### Example
+#### Basic Example
 
 ```java
 import com.artemis.EntityFactory;
 
-// bound components are always added to created entities,
-// even if they aren't associated with a method.
 @Bind({Sprite.class, Cullible.class, Position.class,
 	Velocity.class, Asset.class, Size.class, HitPoints.class})
 public interface Grunt extends EntityFactory<Grunt> {
-	// method name maps Position
+
+	// By convention, method name is mapped to class with same name.
 	Grunt position(float x, float y);
-	// parameter names must match field or setter name
+
+	// By convention, Parameters are mapped to class fields.
 	Grunt velocity(float x, float y);
-	
-	// Stickied methods can only be invoked before the first
-	// entity has been created. Stickied values are set on
-	// all created entities
-	@Sticky Grunt size(float width, float height);
-	
-	// When explicitly binding a component, method name is not important
-	@Bind(HitPoints.class) Grunt hp(int current);
-	
-	// setter injection - invokes Bind#path(String)
-	// note that method-level @Bind is required for setter injection
-	@Bind(Asset.class) @UseSetter Grunt path(String uri);
-	
-	// setter injection - invokes Bind#setPath(String)
-	@Bind(Asset.class) @UseSetter("setPath") Grunt path(String uri);
 }
 ```
 
@@ -55,7 +40,62 @@ public class ExampleSystem extends VoidEntitySystem {
      {
         Entity grunt1 = grunt.position(10,10).create();
         Entity grunt2 = grunt.create();
-        Entity grunt3 = grunt.position(20,20).hp(10).create();
+        Entity grunt3 = grunt.position(20,20).velocity(10,10).create();
      }
+}
+```
+
+### Advanced
+
+#### Entity Composition
+
+Specifies what components make up the created entity. Matching methods are not required.
+
+```java
+@Bind({Sprite.class, Cullible.class, Position.class,
+	Velocity.class, Asset.class, Size.class, HitPoints.class})
+public interface Grunt extends EntityFactory<Grunt> {
+```
+
+#### Optional Components
+
+Factories currently do not support optional components. see https://github.com/junkdog/artemis-odb/issues/228
+
+#### Pervasive properties (@Sticky)
+
+Stickied methods are meant for pervasive component properties that apply for all entities. They can only be called before the first call to `EntityFactory#create`.
+	
+```
+public interface Grunt extends EntityFactory<Grunt> {
+	@Sticky Grunt size(float width, float height);
+}
+```
+
+To update the sticky methods in an entity factory, create a new instance with `EntityFactory#copy()`.
+
+#### Exposing component methods on factory (@UseSetter)
+
+```java
+public interface Grunt extends EntityFactory<Grunt> {
+        @Bind(Asset.class) @UseSetter Grunt path(String uri);
+}
+```
+Invokes `Bind#path(String)`. Method-level @Bind is required for setter injection.
+
+#### Custom factory method names
+
+Use `@Bind` on methods directly to use different method names.
+
+```java
+public interface Grunt extends EntityFactory<Grunt> {
+	@Bind(HitPoints.class) Grunt hp(int current);
+}
+```
+
+Or, to customize setter calls.
+
+```java
+public interface Grunt extends EntityFactory<Grunt> {
+        @Bind(Asset.class) @UseSetter("setPath") Grunt path(String uri);
 }
 ```
