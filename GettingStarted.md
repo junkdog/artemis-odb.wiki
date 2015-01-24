@@ -10,7 +10,7 @@
 </dependency>
 ```
 
-See [[weave automation with maven|Weave-Automation]] and [[annotation processing|Annotation-Processor]] to enable more advanced features!
+See [[weave automation with maven|Weave-Automation]] and [[annotation processing|Annotation-Processor]] to enable optional advanced features!
 
 
 ### Gradle
@@ -23,7 +23,7 @@ Add to your core module:
     }
 ```
 
-See [[weave automation with gradle|Weave-Automation]] and [[annotation processing|Annotation-Processor]]  to enable more advanced features!
+See [[weave automation with gradle|Weave-Automation]] and [[annotation processing|Annotation-Processor]]  to enable optional advanced features!
 
 ### GWT
 
