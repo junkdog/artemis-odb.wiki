@@ -1,6 +1,21 @@
 #### Internal representation
 
-A packed component looks something like this after it's been compiled:
+Reference component:
+
+```java
+@PackedWeaver
+public class PackedWeaverReference extends Component {
+    public float x;
+    public float y;
+
+    public void set(Vec2f vec) {
+        this.x = vec.x;
+        this.y = vec.y;
+    }
+}
+```
+
+The packed component looks something like this after it's been compiled:
 
 ```java
 public class PackedWeaverReference extends PackedComponent implements DisposedWithWorld {
