@@ -4,10 +4,6 @@ You cannot customize entities directly, extend the functionality by means of cus
 
 ### Creating
 
-#### Builder
-
-Convenient.
-
 ```java
  Entity myEntity = new EntityBuilder(world)
  .with(new Pos(10,10), new Anim("Chicken"))
@@ -16,38 +12,10 @@ Convenient.
  .build();
 ```
 
-#### EntityEdit
-
-Bit more verbose, faster than builder.
-
-```java
- Entity myEntity = world.createEntity()
-   .edit()
-   .add(new Pos(10,10))
-   .add(new Anim("chicken.png"))
-   .getEntity();
-  world.getManager(TagManager.class).register("boss", myEntity);
-  world.getManager(GroupManager.class).add(myEntity,"enemies");
-```
-#### EntityFactory
-
-Fast and convenient. Support for parameterized components.
-
-More about [[creating entity factories|EntityFactory]]
-
-#### Archetype
-
-Fastest! No support for parameterized components. Use [[ComponentMapper]] to set values post creation. 
-
-```java
-Entity myEntity = world.createEntity(chickenArchetype);
-mPos.get(myEntity).set(10,10);
-mAnim.get(myEntity).animId = "Chicken";
-world.getManager(TagManager.class).register("boss", myEntity);
-world.getManager(GroupManager.class).add(myEntity,"enemies");
-```
-
-More about [[creating archetypes|Archetype]]. 
+alternatively:
+- Call `world.createEntity()`
+- use [[EntityFactory]] - Fast, clean and convenient. Requires some setup.
+- use [[Archetypes]] - Fastest, low level, no support for parameterized components. 
 
 ### Components post creation
 
