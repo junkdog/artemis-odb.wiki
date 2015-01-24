@@ -1,25 +1,27 @@
 ## Weaving off-heap faux structs with `@PackedWeaver`
 
-Packed components offer a way to lay out components contiguously in memory. This oftentimes involves a lot of boilerplate and inconvenient obfuscation from too many getters/setters/mutator methods.
+#### At a glance
 
-`@PackedWeaver` offers a simple way of achieving a more memory-friendly layout without introducing any of the boilerplate usually associated with these kind of optimizations.
+`@PackedWeaver` achieves a more memory-friendly layout without introducing any of the boilerplate usually associated with these kind of optimizations.
+
+- Structs, contiguously in memory.
+- No extra code. Completely transparent.
+- Android support
 
 ### When to use this
 
 Even in current day hardware, fetching data from RAM is slow. By using packed components, preemptive caching becomes more efficient, which in theory improves Artemis performance.
 
-#### At a glance
-- Structs for Artemis.
-- Completely transparent. No extra code required.
-- Works with android too.
+### Using @PackedWeaver
 
 #### Component requirements
 
-- Only primitive types are permitted for fields. Objects aren't welcome.
+- Only primitive types are permitted for fields. No Objects.
 - Zero-argument/default constructor.
-- Must be added to entities with `Entity#createComponent(Class<Component>)`.
+- Must be added to entities `Entity#createComponent(Class<Component>)`, Archetypes or via EntityFactory.
+- Getters/Setters are allowed, but not required.
 
-#### Using @PackedWeaver
+#### Your first packed component
 
 Assuming `artemis-odb-maven-plugin` [[is properly configured|Weave-Automation]], simply annotate the component with `@PackedWeaver`:
 
@@ -35,16 +37,6 @@ public class PackedWeaverReference extends Component {
     }
 }
 ```
-
-### Getters/Setters
-
-Direct field access is encouraged. By not using getters/setters for
-accessing component values, one can write `exampleComponent.x += 4` instead of 
-`exampleComponent.setX(exampleComponent.getX() + 4)`.
-
-Post compile classes accessing woven components are rewritten to act on the
-generated methods. Ergo, getters/setters are still invoked, it's just happening behind
-the scenes.
 
 #### Referencing several components of the same type at once
 
