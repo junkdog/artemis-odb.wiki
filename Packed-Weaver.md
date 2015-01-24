@@ -46,58 +46,9 @@ Post compile classes accessing woven components are rewritten to act on the
 generated methods. Ergo, getters/setters are still invoked, it's just happening behind
 the scenes.
 
-#### IDE Support
-
-Most IDE editors are tightly coupled with the compiler. Eclipse tends to bail out 
-once it notices that fields have gone missing, but still thinks that
-classes are trying to invoke those.
-
-At the moment, it is recommended to only perform weaving when building the full project
-(ie, building from CLI or similar). Add the following to the `pom.xml`:
-
-```xml
-<properties>
-    <artemis.enableArtemisPlugin>true</artemis.enableArtemisPlugin>
-</properties>
-
-<profiles>
-    <profile>
-        <id>ide</id>
-        <properties>
-            <artemis.enableArtemisPlugin>false</artemis.enableArtemisPlugin>
-        </properties>
-    </profile>
-</profiles>
-
-<build>
-    <plugins>
-        <plugin>
-            <groupId>net.onedaybeard.artemis</groupId>
-            <artifactId>artemis-odb-maven-plugin</artifactId>
-            <version>0.6.0</version>
-            <executions>
-                <execution>
-                    <goals>
-                        <goal>artemis</goal> <!-- weaving -->
-                        <goal>matrix</goal> <!-- CDM report -->
-                    </goals>
-                    <configuration>
-                        <enableArtemisPlugin>${artemis.enablePlugin}</enableArtemisPlugin>
-                    </configuration>
-                </execution>
-            </executions>
-        </plugin>
-    </plugins>
-</build>
-```
-
-Then configure the IDE to always run with the `ide` profile. In eclipse, it's under `project properties -> Maven -> Active Maven Profiles (comma separated)`.
-
-
 #### Referencing several components of the same type at once
 
 Each `ComponentMapper` has its own instance of the `PackedComponent` which it is acting on. This can be problematic when two simultaneous references are required inside the same scope. To overcome this either create a 2nd mapper of the same type or tuck away an extra instance of the component type with `ComponentMapper#get(entity, forceNewInstance)`
-
 
 #### Internal representation reference
 
@@ -115,7 +66,6 @@ public class PackedWeaverReference extends Component {
     }
 }
 ```
-
 
 The above class looks something like this after it's been compiled:
 
