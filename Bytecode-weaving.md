@@ -12,4 +12,3 @@ Most of these features are minimally invasive and can be enabled/disabled with a
 
 #### Other
 - [[System Profiling|@Profile]]: inject custom logging classes into your entity systems with `@Profile`.
-- [[Component Dependency Matrix]]: generate a convenient project overview.
