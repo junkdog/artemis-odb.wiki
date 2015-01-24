@@ -5,14 +5,14 @@
 - **The Basics**
   * [[World]]
   * [[Entity]]
+    * [[Component]]
     * [[EntityFactory]]
-  * [[Component]]
+    * [[Archetype]]
   * [[EntitySystem]]
-  * [[ComponentMapper]] 
+    * [[Aspect]]
+    * [[ComponentMapper]] 
+    * [[Dependency Injection|@Wire]]
   * [[Manager]]
-  * [[Aspect]]
-  * [[Archetype]]
-  * Dependency Injection with [[@Wire]]
 - **Bytecode weaving**
   * [[Introduction to weaving|Bytecode-weaving]]
   * [[Getting started with weaving|Weave Automation]]
@@ -35,7 +35,7 @@
   * [[IntervalEntityProcessingS..|IntervalEntityProcessingSystem]]
   * [[DelayedEntityProcessingS..|DelayedEntityProcessingSystem]]
 - **Framework Support**
-  * [[GWT (HTML5) with LibGDX and PlayN|GWT]]
+  * [[GWT HTML5 with LibGDX and PlayN|GWT]]
 - **Artemis Extensions and Libraries**
   * [[Module overview|Module-Overview]]
   * [artemis-odb-contrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
