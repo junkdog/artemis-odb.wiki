@@ -1,8 +1,15 @@
-After setting up the [[Annotation Processor]] in your ide, you can start using Entity Factories.
+### Summary
 
 Entity factories offer a simple, but efficient method for creating entities of predefined component composititons. Each factory is backed by an Archetype instance, ensuring fast insertion into Entity Systems.
 
-An entity factory looks something like:
+#### Using
+
+After setting up the [[Annotation Processor]] in your ide, you can add Entity Factories. 
+
+The annotation processor will implement your entity factories interfaces automatically. [Wire](https://github.com/junkdog/artemis-odb/wiki/%40Wire) your entity factories, or retrieve them via `World#createFactory(Class<EntityFactory>)`.
+
+#### Example
+
 ```java
 import com.artemis.EntityFactory;
 
@@ -33,5 +40,22 @@ public interface Grunt extends EntityFactory<Grunt> {
 }
 ```
 
-Entity factories are [wirable](https://github.com/junkdog/artemis-odb/wiki/%40Wire). Alternatively,
-they can be explicitly retrieved via `World#createFactory(Class<EntityFactory>)`.
+#### Usage
+
+Make sure [[Annotation-Processor]] has been set up.
+
+```java
+@Wire
+public class ExampleSystem extends VoidEntitySystem {
+
+     private Grunt grunt;
+
+     @Override
+     public void initialize() 
+     {
+        Entity grunt1 = grunt.position(10,10).create();
+        Entity grunt2 = grunt.create();
+        Entity grunt3 = grunt.position(20,20).hp(10).create();
+     }
+}
+```
