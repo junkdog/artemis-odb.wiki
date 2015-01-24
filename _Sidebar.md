@@ -18,7 +18,7 @@
   * [[Getting started with weaving|Weave Automation]]
   * [[Hotspot Optimization]]
   * [[Struct Emulation|Packed-Weaver]]
-  * [[Entity Pooling|@PooledWeaver]]
+  * [[Component Pooling|@PooledWeaver]]
   * [[System Profiling|@Profile]]
   * [[Component Dependency Matrix]]
   * [[Command Line Tool]]
