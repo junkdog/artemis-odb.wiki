@@ -7,7 +7,7 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 ### Highlights
 - Full GWT support.
 - High performance, GC-friendly, [[less boilerplate|@Wire]]!
-- [[struct emulation|Packed-Weaver]] and [[pooled|@PooledWeaver]] components, leveraged by [[bytecode weaving|Bytecode weaving]].
+- Optional [[struct emulation|Packed-Weaver]] and [[pooled|@PooledWeaver]] components, leveraged by [[bytecode weaving|Bytecode weaving]].
 - Convenient [[dependency matrices|Component Dependency Matrix]] for your components and systems.
 
 ### Quickstart
