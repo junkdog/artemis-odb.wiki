@@ -80,3 +80,9 @@ A: Artemis does not share the reflection cache with LibGDX, which has its own im
 ```xml
 <extend-configuration-property name="gdx.reflect.include" value="org.mygame.mypackage" />
 ```
+
+#### Q: I added my classes to gdx.reflect.include, why are they still missing from reflection cache?
+
+This can happen when GWT is missing source files, causing all dependencies of those source files to become invisible to the reflection cache generator. With LibGDX gradle projects running `gradlew html:dist` will reveal the missing classes.
+
+
