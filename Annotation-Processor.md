@@ -55,3 +55,11 @@ Eclipse doesn't automatically pick up annotation processors from maven POM:s - t
   ![annotation processing](http://junkdog.github.io/images/artemis/anno-proc.png)
   - `Java compiler > Annotation Processing > Factory Path`, add the artemis processor jar
   ![annotation factory](http://junkdog.github.io/images/artemis/anno-proc2.png)
+
+#### IntellIJ IDEA 14
+
+- `File` > `Settings` (CTRL-ALT-S)
+- `Build Execution, Development` -> `Compiler` -> `Annotation Processors`
+- Check `Enable Annotation Processing`
+
+At least required when using Gradle in combination with IntellIJ.
