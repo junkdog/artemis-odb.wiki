@@ -35,7 +35,7 @@
   * [[IntervalEntityProcS..|IntervalEntityProcessingSystem]]
   * [[DelayedEntityProcS..|DelayedEntityProcessingSystem]]
 - **Framework Support**
-  * [[GWT HTML5 with LibGDX and PlayN|GWT]]
+  * [[GWT HTML5 with LibGDX or PlayN|GWT]]
 - **Artemis Extensions and Libraries**
   * [[Module overview|Module-Overview]]
   * [artemis-odb-contrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
