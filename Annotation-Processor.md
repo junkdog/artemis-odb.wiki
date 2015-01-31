@@ -1,6 +1,7 @@
 ## Configuring the Annotation Processor
 
 #### Maven 
+`+gwt, +desktop, +android`
 
 Add the following to enable annotation processing in maven. This should be sufficient for most IDE:s.
 
@@ -12,6 +13,36 @@ Add the following to enable annotation processing in maven. This should be suffi
 	<scope>provided</scope>
 </dependency>
 ```
+
+#### Gradle 
+`+gwt, +desktop`
+
+Add to your build script dependencies:
+
+```groovy
+buildscript {
+    dependencies {
+        // introduces support for provided scope.
+        classpath 'com.netflix.nebula:gradle-extra-configurations-plugin:1.12.+'
+    }
+}
+```
+
+Add to your project dependencies:
+
+```groovy
+project(":core") {
+    apply plugin: 'provided-base'
+
+    dependencies {
+        provided "net.onedaybeard.artemis:artemis-odb-processor:0.8.1"
+    }
+}
+```
+
+see https://github.com/DaanVanYperen/libgdx-artemis-quickstart for a running example.
+
+For android, see http://stackoverflow.com/questions/25649442/how-do-i-use-custom-java-annotation-processor-in-gradle
 
 #### Eclipse
 
