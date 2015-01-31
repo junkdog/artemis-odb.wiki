@@ -58,6 +58,8 @@ Eclipse doesn't automatically pick up annotation processors from maven POM:s - t
 
 #### IntellIJ IDEA 14
 
+Make sure the annotation processors are on your classpath.
+
 - `File` > `Settings` (CTRL-ALT-S)
 - `Build Execution, Development` -> `Compiler` -> `Annotation Processors`
 - Check `Enable Annotation Processing`
