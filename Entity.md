@@ -50,5 +50,5 @@ this.transmuter = new EntityTransmuterFactory(world)
 			.build();
 
 // apply transformation to entity
-this.transmuter.transmute(entity)
+this.transmuter.transmute(entity);
 ```
