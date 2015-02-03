@@ -25,6 +25,12 @@ Usage: artemis-odb-cli-0.9.0.jar [options] [command] [command options]
         Options:
         * -c, --class-folder
              Root class folder
+          -e, --disable-es-optimization
+             Disable callsite devirtualization
+             Default: false
+          -P, --disable-packed
+             Disable weaving of pooled components
+             Default: false
           -p, --disable-pooled
              Disable weaving of pooled components
              Default: false
