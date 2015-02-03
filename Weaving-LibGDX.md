@@ -9,7 +9,7 @@ Add artemis-odb gradle plugin to buildscript dependencies.
 ```groovy
 buildscript {
     dependencies {
-        classpath "net.onedaybeard.artemis:artemis-odb-gradle-plugin:0.8.1"
+        classpath "net.onedaybeard.artemis:artemis-odb-gradle-plugin:0.9.0"
     }
 }
 ```

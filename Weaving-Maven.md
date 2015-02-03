@@ -4,7 +4,7 @@ Optimization is automatically applied when running with the maven plugin.
 
 ```xml
 <properties>
-    <artemis.version>0.8.1</artemis.version>
+    <artemis.version>0.9.0</artemis.version>
 </properties>
 
 <plugin>
@@ -30,7 +30,7 @@ Example profile to enable/disable optimizations for debugging.
 
 ```xml
 <properties>
-    <artemis.version>0.8.1</artemis.version>
+    <artemis.version>0.9.0</artemis.version>
     <artemis.optimizeSystems>false</artemis.optimizeSystems>
     <artemis.enableArtemisPlugin>false</artemis.enableArtemisPlugin>
 </properties>
