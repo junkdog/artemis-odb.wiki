@@ -33,3 +33,7 @@ User managed components are possible but discouraged: ```entity.edit().add(new F
 ```java
   entity.edit().remove(Flaming.class);
 ```
+
+#### Transmuters
+
+(pending)
