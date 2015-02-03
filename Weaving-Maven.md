@@ -17,6 +17,8 @@ Optimization is automatically applied when running with the maven plugin.
                 <goal>artemis</goal>
             </goals>
             <configuration>
+                <!-- configuration section can be omitted,  -->
+                <!-- optimizeEntitySystems defaults to true -->
                 <optimizeEntitySystems>true</optimizeEntitySystems>
             </configuration>
         </execution>
