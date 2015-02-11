@@ -21,3 +21,5 @@ weave {
     optimizeEntitySystems = true
 }
 ```
+
+See https://github.com/DaanVanYperen/libgdx-artemis-quickstart for an example.
