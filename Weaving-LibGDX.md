@@ -1,4 +1,4 @@
-### LibGDX 1.3 project
+### LibGDX 1.5 project
 
 Make weaving part of the `gradlew desktop:dist` target:
 
