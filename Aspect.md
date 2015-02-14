@@ -14,6 +14,19 @@ public class MovementSystem extends EntityProcessingSystem {
 
 Don't `static final` your aspects. There is a known issue in `<= 0.6.6` with recycling Aspects between world instances. See [[#121|https://github.com/junkdog/artemis-odb/issues/121]]
 
+#### Usage in > 0.9.0
+
+The current development branch borrows some ideas from [Ashley's](https://github.com/libgdx/ashley)
+`Family.Builder` approach, simplifying Aspect's static methods to match the existing instance methods.
+
+```java
+public class MovementSystem extends EntityProcessingSystem {
+	public MoveEntitiesSystem() {
+		super(Aspect.all(Position.class, Velocity.class));
+	}
+}
+```
+
 #### Complex conditions
 
 You can compose aspects by using three types of conditions. The first one is the default, the AND conditions, where an entity must possess all of the specified component types.
