@@ -17,10 +17,10 @@ Only the artemis core module is required.
 
 |                 |  ver  | j/a | gwt | ios |
 |-----------------|-------|-----|-----|-----|
-| `@Profile`      | 0.7.0 |  ✓  |  -  |  ?  |
-| `@PooledWeaver` | 0.5.0 |  ✓  |  -  |  ?  |
-| `@PackedWeaver` | 0.6.0 |  ✓ |  -  |  ?  |
-| Optimized ES    | 0.7.0 |  ✓  |  -  |  ?  |
+| `@Profile`      | 0.7.0 |  ✓  |  -  |  ✓  |
+| `@PooledWeaver` | 0.5.0 |  ✓  |  -  |  ✓  |
+| `@PackedWeaver` | 0.6.0 |  ✓ |  -  |  ✓  |
+| Optimized ES    | 0.7.0 |  ✓  |  -  |  ✓  |
 | EntityFactory   | 0.8.0 |  ✓  |  ✓  |  ?  |
 | CDM             | 0.6.0 |  ✓  |  ✓  |  ✓  |
 | Multi-World     | 0.6.5 |  ✓  |  ?  |  ?  |
