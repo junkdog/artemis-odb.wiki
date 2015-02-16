@@ -48,7 +48,7 @@ For android, see http://stackoverflow.com/questions/25649442/how-do-i-use-custom
 
 The command line tool's *eclipse-ap* command can configure existing eclipse projects.
 ```
-`java -jar /path/to/artemis-odb-cli-0.9.0.jar eclipse-ap -p /path/to/eclipse/project`
+java -jar /path/to/artemis-odb-cli-0.9.0.jar eclipse-ap -p /path/to/eclipse/project
 ```
 
 It is recommended to close the project in Eclipse before running the command. A project refresh (`F5`) may be required before Eclipse picks up the new project configuration.
