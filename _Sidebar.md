@@ -11,8 +11,8 @@
   * [[EntitySystem]]
     * [[Aspect]]
     * [[ComponentMapper]] 
-    * [[Dependency Injection|@Wire]]
   * [[Manager]]
+  * [[Dependency Injection|@Wire]]
 - **Bytecode weaving**
   * [[Introduction to weaving|Bytecode-weaving]]
   * [[Getting started with weaving|Weave Automation]]
