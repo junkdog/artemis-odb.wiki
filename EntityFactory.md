@@ -66,7 +66,7 @@ Factories currently do not support optional components. see https://github.com/j
 
 Stickied methods are meant for pervasive component properties that apply for all entities. They can only be called before the first call to `EntityFactory#create`.
 	
-```
+```java
 public interface Grunt extends EntityFactory<Grunt> {
 	@Sticky Grunt size(float width, float height);
 }
