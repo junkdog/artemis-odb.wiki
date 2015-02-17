@@ -1,13 +1,18 @@
-## Games using this library
-### Open source
+#### Commercial games
+
+- [Dog Sled Saga](http://www.dogsledsaga.com/) ([Steam page](http://store.steampowered.com/app/286240/)), "desktop and mobile racing game with a saga of rank climbing, reputation building, team management, and pet loving".
+  - [Polygon piece on Dog Sled Saga](http://www.polygon.com/2013/5/22/4344100/dog-sled-saga).
+  
+#### Open source games
 | game                          | source/binaries                      | [matrix][cdm]     | author                         |
 |-------------------------------|--------------------------------------|-------------------|--------------------------------|
-| [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          
+| [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          |
 | [Sine][sine]                  | [source][sine-src]                   | [cdm][sine-cdm]   | [@timtipgames][sine-auth]      |
 | Spaceship Warrior Redux       | [source][sw-src] [play][sw-play]     | [cdm][sw-cdm]     | updated by [@Flet][flet]       |
 | [Ned et les Maki][ned]        | [source][ned-src]                    | N/A               | [Geeky Gobling Prod][ned-auth] |
 | [Naturally Selected 2D][ns2d] | [source][ns2d-src] [play][ns2d-play] | [cdm][ns2d-cdm]   | [@DaanVanYperen][dvy]          |
 | [The Underkeep][tu]           | [source][tu-src] [play][tu-play]     | [cdm][tu-cdm]     | [@DaanVanYperen][dvy]          |
+| [Tox][tox]                    | [source][tox-src] [play][tox-play]   | N/A               | [@DaanVanYperen][dvy]          |
 
  [ark]: http://www.ludumdare.com/compo/ludum-dare-30/?action=preview&uid=22396
  [ark-src]: https://github.com/DaanVanYperen/arktrail
@@ -29,6 +34,9 @@
  [tu-src]: https://github.com/DaanVanYperen/underkeep
  [tu-play]: http://www.mostlyoriginal.net/play-underkeep/
  [tu-cdm]: http://junkdog.github.io/matrix-tu.html
+ [tox]: http://7drl.org/2014/03/17/tox-puzzle-roguelike-dont-do-drugs-kids/
+ [tox-src]: https://github.com/DaanVanYperen/tox/
+ [tox-play]: http://ludum.mostlyoriginal.net/game/tox/
  [dvy]: https://github.com/DaanVanYperen
  [sw-src]: https://github.com/Flet/spasceship-warrior-gradle
  [sw-play]: http://flet.github.io/spaceship-warrior-redux/
