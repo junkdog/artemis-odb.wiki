@@ -1,7 +1,7 @@
 ## Configuring the Annotation Processor
 
 #### Maven 
-`+gwt, +desktop, +android`
+`+gwt, +desktop, +android, +ios`
 
 Add the following to enable annotation processing in maven. This should be sufficient for most IDE:s.
 
@@ -15,7 +15,7 @@ Add the following to enable annotation processing in maven. This should be suffi
 ```
 
 #### Gradle 
-`+gwt, +desktop`
+`+gwt, +desktop, +android, +ios`
 
 Add to your build script dependencies:
 
