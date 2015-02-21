@@ -4,7 +4,7 @@ Entity factories offer a simple, but efficient method for creating entities with
 
 #### Using
 
-After [[setting up the annotation processor|Annotation Processor]] in your IDE, you can add Entity Factories. 
+After [[enabling the annotation processor|Annotation Processor]], you can use Entity Factories. 
 
 The annotation processor will implement your entity factories interfaces automatically. [Wire](https://github.com/junkdog/artemis-odb/wiki/%40Wire) your entity factories, or retrieve them via `World#createFactory(Class<EntityFactory>)`.
 
