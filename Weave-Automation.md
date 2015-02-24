@@ -3,7 +3,7 @@
 Pick your project build automation tool:
 - [[Maven|Weaving-Maven]]
 - [[Gradle|Weaving-Gradle]]
-- [[Command Line Tool]]
+- [[Other / Command Line Tool|Command Line Tool]]
 - [[LibGDX example|Weaving-LibGDX]]
 
 #### IDE Support
