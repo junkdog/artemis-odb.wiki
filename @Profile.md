@@ -2,9 +2,9 @@ Profile `EntitySystems` with user-specified profiler class.
 
 Injects conditional profiler call at start of `begin()` and before any exit point in `end()`.
 
-## Prerquisities
+## Prerequisites
 
-Processing of `@Profile` annotated classes is done by the [maven plugin](https://github.com/junkdog/artemis-odb#embracing-artemis) or by running the [[Command Line Tool]].
+See [[Weave Automation]].
 
 ## Minimal example
 ###What you type:
