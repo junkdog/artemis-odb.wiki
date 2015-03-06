@@ -23,11 +23,10 @@ By default, the @Wire injection does not inject inherited fields from superclass
 
 By default, if @Wire fails to inject a field - typically because the requested type hasn't been added to the world instance - a `MundaneWireException` is thrown. Override this behavior via ```@Wire(failOnNull=false)```. 
 
-`<= 0.6.6` When compiling for GWT, annotation parameters are ignored and injection behavior works as if `@Wire(injectInherited=false, failOnNull=true)` Resolved in `0.7`.
+When compiling for GWT, annotation parameters are ignored and injection behavior works as if `@Wire(injectInherited=false, failOnNull=true)` Resolved in `0.7`.
 
 ### Injecting non-artemis dependencies
-
-`>= 0.7` supports injecting of non-artemis objects. Note that you explicitly need to annotate these injection destinations with [[@Wire]], just @Wire on the class isn't enough.
+`@Wire` also supports injecting of non-artemis objects. Note that you explicitly need to annotate these injection destinations with [[@Wire]], just `@Wire` on the class isn't enough.
 
 #### by type
 
