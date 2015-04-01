@@ -1,15 +1,15 @@
 # What is an Entity System?
 
-An entity system (also known as a Component System) consists of three primary items:
+An entity system (also known as a Entity System) consists of three primary items:
 
 * Components
+  - A component simply holds a piece of data and does not contain any game logic.
+    Your typical component will contain data objects, setters, and getters.
 * Entities
+  - An entity is a collection of components.
 * Systems
-
-A component simply holds a piece of data and does not contain any game logic.  Your
-typical component will contain data objects, setters, and getters.  An entity
-is a collection of components.  A system is typically an implementation that iteratively 
-operates on a group of entities that share common components.
+  - A system is typically an implementation that iteratively operates on a group
+    of entities that share a specific set of components.
 
 ##  Can you give me an example?
 
