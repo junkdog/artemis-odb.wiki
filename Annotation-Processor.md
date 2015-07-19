@@ -9,7 +9,7 @@ Add the following to enable annotation processing in maven. This should be suffi
 <dependency>
 	<groupId>net.onedaybeard.artemis</groupId>
 	<artifactId>artemis-odb-processor</artifactId>
-	<version>0.9.0</version>
+	<version>0.10.0</version>
 	<scope>provided</scope>
 </dependency>
 ```
@@ -35,7 +35,7 @@ project(":core") {
     apply plugin: 'provided-base'
 
     dependencies {
-        provided "net.onedaybeard.artemis:artemis-odb-processor:0.9.0"
+        provided "net.onedaybeard.artemis:artemis-odb-processor:0.10.0"
     }
 }
 ```
@@ -48,7 +48,7 @@ For android, see http://stackoverflow.com/questions/25649442/how-do-i-use-custom
 
 The command line tool's *eclipse-ap* command can configure existing eclipse projects.
 ```
-$ java -jar /path/to/artemis-odb-cli-0.9.0.jar \
+$ java -jar /path/to/artemis-odb-cli-0.10.0.jar \
 > eclipse-ap -p /path/to/eclipse/project
 ```
 
@@ -59,7 +59,7 @@ It is recommended to close the project in Eclipse before running the command. A 
 
 Eclipse doesn't automatically pick up annotation processors from maven POM:s - they must be added manually. 
 
-- Download the [annotation processor](http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-processor/0.9.0/artemis-odb-processor-0.9.0.jar).
+- Download the [annotation processor](http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-processor/0.10.0/artemis-odb-processor-0.10.0.jar).
 - Optionally copy the jar to someplace convenient
 - In the project containing components + entity factories
   - `Java compiler > Annotation Processing`, enable `Enable annotation processing`

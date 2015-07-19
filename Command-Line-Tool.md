@@ -1,10 +1,10 @@
 Stand-alone executable jar for weaving components and generating the component dependency matrix.
 
-It can be manually downloaded from: http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/0.9.0/
+It can be manually downloaded from: http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/0.10.0/
 
 ```
-$ java -jar artemis-odb-cli-0.9.0.jar 
-Usage: artemis-odb-cli-0.9.0.jar [options] [command] [command options]
+$ java -jar artemis-odb-cli-0.10.0.jar 
+Usage: artemis-odb-cli-0.10.0.jar [options] [command] [command options]
   Options:
     -h, --help
        Displays this help message.
