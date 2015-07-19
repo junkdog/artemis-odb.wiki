@@ -2,24 +2,24 @@
 
 ### Initializing a World
 
-Typically you start your game by instancing a world, add any [[managers|Manager]] and [[entity systems|EntitySystem]] your game needs, and finally tell the world to initialize the systems and begin [[Dependency Injection|@Wire]]. You can init parts of the game here, but typically you delegate instancing entities and loading assets to your systems and managers.
+Typically you start your game by instancing a world and a WorldConfiguration. The world configuration is used for registering objects for dependency injection, configuration parameters, and configures any [[managers|Manager]] and [[entity systems|EntitySystem]] your game needs. Upon world instantiation, all systems and managers are initialized and have [[Dependency Injection|@Wire:d]] resources injected. Instancing entities and loading assets are typically delegated to your systems and managers.
 
 ```java
-World world = new World();
-
-world.setManager(new GroupManager());
-world.setManager(new TagManager());
-world.setManager(new MyCustomManager());
-world.setSystem(new MyCustomSystem1());
+World world = new World(new WorldConfiguration(
+		// class references are valid as long as the
+		// system or manager provides a no-arg constructor.
+		.setManager(GroupManager.class)
+		.setManager(agManager.class)
+		.setManager(new MyCustomManager())
+		.setSystem(new MyCustomSystem1())
 ..
-world.setSystem(new MyCustomSystemN());
-world.initialize();
+		.setSystem(new MyCustomSystemN()));
 ```
 
 ### Processing a world
 
 For a typical game, you will call the following piece of code each update tick.
-
+:
 ```java
 world.setDelta(delta);
 world.process();

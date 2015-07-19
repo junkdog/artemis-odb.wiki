@@ -138,8 +138,8 @@ You can create your own managers, that extend the Manager class, and add to the 
 Here's an example of the GroupManager being added into the world:
 
 ```java
-World world = new World();
-world.setManager(new GroupManager());
+World world = new World(new WorldConfiguration()
+		.setManager(new GroupManager()));
 ```
 
 You can look it up anywhere by doing:

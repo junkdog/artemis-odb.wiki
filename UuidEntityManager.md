@@ -3,8 +3,8 @@ Provide entities with a UUID. This manager is optional.
 Add the Uuid Entity manager to your world.
 
 ```java
-World world = new World();
-world.setManager(new UuidEntityManager());
+World world = new World(new WorldConfiguration(
+		.setManager(new UuidEntityManager()));
 ```
 
 UUID:s are lazily assigned to entities upon first retrieval, but can also be manually set:

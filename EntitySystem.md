@@ -19,11 +19,10 @@ Utility methods can be implemented as either managers or [[void entity systems|V
 #### Initialize systems
 
 ```java
-world = new World();
-world.setSystem(new MyCustomSystem1());
+world = new World(new WorldConfiguration()
+		.setSystem(new MyCustomSystem1())
 ..
-world.setSystem(new MyCustomSystemN());
-world.initialize();
+		.setSystem(new MyCustomSystemN()));
 ```
 
 #### Update loop
