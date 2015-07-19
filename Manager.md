@@ -1,6 +1,10 @@
 Managers sit on the sidelines and help you manage and organize your entities.
 
 Artemis-odb provides optional managers that can be added into your world instance to provide extra functionality.
+
+ * [[ComponentManager]]: Component lifecycle manager.
+ * [[EntityManager]]: Entitiy lifecycle, and calculates compositionId:s from entity component anatomy.
+ * [[AspectSubscriptionManager]]: On-demand active lists holding all entities matching an [[Aspect]]. Internally used by all EntitySystems.
  * [[GroupManager]] - Assign entities to one or more groups.
  * [[TagManager]] - Uniquely identify entities with via distinct string tags.
  * [[TeamManager]] - Assign players to teams. 

@@ -24,6 +24,9 @@
   * [[Component Dependency Matrix]]
   * [[Command Line Tool]]
 - **Managers**
+  * [[ComponentManager]]
+  * [[EntityManager]]
+  * [[AspectSubscriptionManager]]
   * [[GroupManager]]
   * [[PlayerManager]]
   * [[TagManager]]
