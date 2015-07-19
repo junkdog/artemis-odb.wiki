@@ -2,7 +2,7 @@
 
 ### Initializing a World
 
-Typically you start your game by instancing a world and a WorldConfiguration. The world configuration is used for registering objects for dependency injection, configuration parameters, and configures any [[managers|Manager]] and [[entity systems|EntitySystem]] your game needs. Upon world instantiation, all systems and managers are initialized and have [[Dependency Injection|@Wire:d]] resources injected. Instancing entities and loading assets are typically delegated to your systems and managers.
+Typically you start your game by instancing a world and a WorldConfiguration. The world configuration is used for registering objects for dependency injection, configuration parameters, and configures any [[managers|Manager]] and [[entity systems|EntitySystem]] your game needs. Upon world instantiation, all systems and managers are initialized and have [[@Wire:d|@Wire]] resources injected. Instancing entities and loading assets are typically delegated to your systems and managers.
 
 ```java
 World world = new World(new WorldConfiguration(
