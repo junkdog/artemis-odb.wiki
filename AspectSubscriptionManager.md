@@ -1,8 +1,11 @@
 
 ## Retrieving all entities
 ```java
-AspectSubscriptionManager asm = world.getManager(AspectSubscriptionManager.class);
-EntitySubscription subscription = asm.get(Aspect.all(ComponentY.class));
+AspectSubscriptionManager asm = 
+        world.getManager(AspectSubscriptionManager.class);
+EntitySubscription subscription =
+        asm.get(Aspect.all(ComponentY.class));
+
 // don't hold onto the IntBag
 IntBag entityIds = subscription.getEntities();
 ```
