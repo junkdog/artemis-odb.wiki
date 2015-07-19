@@ -20,8 +20,10 @@ EntitySubscriptions synchronize the active entity id:s on demand; this synchroni
 - Fetch the subscription and add the listener:
 
 ```java
-AspectSubscriptionManager asm = world.getManager(AspectSubscriptionManager.class);
-EntitySubscription subscription = asm.get(Aspect.all(ComponentY.class));
+AspectSubscriptionManager asm =
+        world.getManager(AspectSubscriptionManager.class);
+EntitySubscription subscription =
+        asm.get(Aspect.all(ComponentY.class));
 subscription.addSubscriptionListener(new EntitySubscription.SubscriptionListener() {
     @Override
     public void inserted(ImmutableBag<Entity> entities) {
