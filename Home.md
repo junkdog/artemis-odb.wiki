@@ -18,4 +18,5 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 - [[Demos]]
 
 ## Upgrading
-- **[[0.7 upgrade checklist|Upgrading Checklist]]**
+- **[[0.10 upgrade instructions|Upgrading Checklist 0.10]]**
+- **[[0.7 upgrade instructions|Upgrading Checklist]]**
