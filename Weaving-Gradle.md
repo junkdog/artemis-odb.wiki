@@ -5,7 +5,7 @@
 
 Gradle is a bit more involved. It operates in place on .class files, you will have to hook the `weave` task somewhere in your build process. See next chapter for a concrete example.
 
-1. Add plugin dependency to your build script `classpath "net.onedaybeard.artemis:artemis-odb-gradle-plugin:0.10.1"`.
+1. Add plugin dependency to your build script `classpath "net.onedaybeard.artemis:artemis-odb-gradle-plugin:0.10.2"`.
 2. Add repository `jcenter()`, which contains dependencies for the artemis gradle plugin.
 3. Apply the plugin `apply plugin: "artemis"`
 4. Specify classes folder with `Weave.classesDir`

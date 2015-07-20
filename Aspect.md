@@ -14,7 +14,7 @@ public class MovementSystem extends EntityProcessingSystem {
 
 Don't `static final` your aspects. There is a known issue in `<= 0.6.6` with recycling Aspects between world instances. See [[#121|https://github.com/junkdog/artemis-odb/issues/121]]
 
-#### Usage in > 0.10.1
+#### Usage in > 0.10.2
 
 The current development branch borrows some ideas from [Ashley's](https://github.com/libgdx/ashley)
 `Family.Builder` approach, simplifying Aspect's static methods to match the existing instance methods.
