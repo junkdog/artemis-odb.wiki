@@ -8,7 +8,7 @@
 |------|-------------------------|--------------------------------------|-------------------|--------------------------------|
 | ![](http://ludumdare.com/compo/wp-content/compo2//375043/22396-shot2.png-eq-900-500.jpg) | [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          |
 | ![](http://ludumdare.com/compo/wp-content/compo2//273708/15341-shot2.png-eq-900-500.jpg) | [Sine][sine]                  | [source][sine-src]                   | [cdm][sine-cdm]   | [@timtipgames][sine-auth]      |
-| | Spaceship Warrior Redux       | [source][sw-src] [play][sw-play]     | [cdm][sw-cdm]     | updated by [@Flet][flet]       |
+| ![](http://i.imgur.com/1Pt1rFM.png) | Spaceship Warrior Redux       | [source][sw-src] [play][sw-play]     | [cdm][sw-cdm]     | updated by [@Flet][flet]       |
 | ![](http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png) | [Ned et les Maki][ned]        | [source][ned-src]                    | N/A               | [Geeky Gobling Prod][ned-auth] |
 | ![](http://ludumdare.com/compo/wp-content/compo2//333314/22396-shot1.png-eq-900-500.jpg) | [Naturally Selected 2D][ns2d] | [source][ns2d-src] [play][ns2d-play] | [cdm][ns2d-cdm]   | [@DaanVanYperen][dvy]          |
 | ![](http://ludumdare.com/compo/wp-content/compo2/342546/22396-shot1.png) | [The Underkeep][tu]           | [source][tu-src] [play][tu-play]     | [cdm][tu-cdm]     | [@DaanVanYperen][dvy]          |
