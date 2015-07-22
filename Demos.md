@@ -6,7 +6,7 @@
 #### Artemis-odb games
 | screenshot | game                          | source/binaries                      | [matrix][cdm]     | author                         |
 |------|-------------------------|--------------------------------------|-------------------|--------------------------------|
-| | [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          |
+| ![](http://ludumdare.com/compo/wp-content/compo2//375043/22396-shot2.png-eq-900-500.jpg) | [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          |
 | ![](http://ludumdare.com/compo/wp-content/compo2//273708/15341-shot2.png-eq-900-500.jpg) | [Sine][sine]                  | [source][sine-src]                   | [cdm][sine-cdm]   | [@timtipgames][sine-auth]      |
 | | Spaceship Warrior Redux       | [source][sw-src] [play][sw-play]     | [cdm][sw-cdm]     | updated by [@Flet][flet]       |
 | ![](http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png) | [Ned et les Maki][ned]        | [source][ned-src]                    | N/A               | [Geeky Gobling Prod][ned-auth] |
