@@ -6,17 +6,17 @@
 #### Artemis-odb games
 | screenshot | game                          | source/binaries                      | [matrix][cdm]     | author                         |
 |------|-------------------------|--------------------------------------|-------------------|--------------------------------|
-| ![](http://ludumdare.com/compo/wp-content/compo2//375043/22396-shot2.png-eq-900-500.jpg) | [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          |
-| ![](http://ludumdare.com/compo/wp-content/compo2//273708/15341-shot2.png-eq-900-500.jpg) | [Sine][sine]                  | [source][sine-src]                   | [cdm][sine-cdm]   | [@timtipgames][sine-auth]      |
-| ![](http://i.imgur.com/1Pt1rFM.png) | Spaceship Warrior Redux       | [source][sw-src] [play][sw-play]     | [cdm][sw-cdm]     | updated by [@Flet][flet]       |
-| ![](http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png) | [Ned et les Maki][ned]        | [source][ned-src]                    | N/A               | [Geeky Gobling Prod][ned-auth] |
-| ![](http://ludumdare.com/compo/wp-content/compo2//333314/22396-shot1.png-eq-900-500.jpg) | [Naturally Selected 2D][ns2d] | [source][ns2d-src] [play][ns2d-play] | [cdm][ns2d-cdm]   | [@DaanVanYperen][dvy]          |
-| ![](http://ludumdare.com/compo/wp-content/compo2/342546/22396-shot1.png) | [The Underkeep][tu]           | [source][tu-src] [play][tu-play]     | [cdm][tu-cdm]     | [@DaanVanYperen][dvy]          |
-| ![](http://7drl.org/wp-content/uploads/2014/03/featured_tox-479x270.png) | [Tox][tox]                    | [source][tox-src] [play][tox-play]   | N/A               | [@DaanVanYperen][dvy]          |
-| ![](https://github.com/DaanVanYperen/artemis-odb-zombie-copter/raw/master/ScreenShots/screenShot1.png?raw=true) | [Zombie Copter][zc-src]       | [source][zc-src] (ported from Ashley)                    | N/A               | [@Deftwun][dw]                 |
-| ![](http://ludumdare.com/compo/wp-content/compo2//308734/22396-shot2.png-eq-900-500.jpg) | Super Christmas Teeth Basher 5000 | [source](http://ludum.mostlyoriginal.net/game/teeth/teeth-ld28-src.zip) [site](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=22396) | N/A | [@DaanVanYperen][dvy] |
-| ![](http://ludumdare.com/compo/wp-content/compo2//342546/15341-shot0.png-eq-900-500.jpg) | Heavy Man | [site+source](http://ludumdare.com/compo/ludum-dare-29/?action=preview&uid=15341) | N/A | [@timtipgames][sine-auth]
-| ![](http://ludumdare.com/compo/wp-content/compo2//308734/15341-shot2.png-eq-900-500.jpg) | Gods of Baloo | [site+source](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=15341) | N/A | [@timtipgames][sine-auth] 
+| [[http://ludumdare.com/compo/wp-content/compo2//375043/22396-shot2.png-eq-900-500.jpg|width=400px]] | [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          |
+| [[http://ludumdare.com/compo/wp-content/compo2//273708/15341-shot2.png-eq-900-500.jpg|width=400px]] | [Sine][sine]                  | [source][sine-src]                   | [cdm][sine-cdm]   | [@timtipgames][sine-auth]      |
+| [[http://i.imgur.com/1Pt1rFM.png|width=400px]] | Spaceship Warrior Redux       | [source][sw-src] [play][sw-play]     | [cdm][sw-cdm]     | updated by [@Flet][flet]       |
+| [[http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png|width=400px]] | [Ned et les Maki][ned]        | [source][ned-src]                    | N/A               | [Geeky Gobling Prod][ned-auth] |
+| [[http://ludumdare.com/compo/wp-content/compo2//333314/22396-shot1.png-eq-900-500.jpg|width=400px]] | [Naturally Selected 2D][ns2d] | [source][ns2d-src] [play][ns2d-play] | [cdm][ns2d-cdm]   | [@DaanVanYperen][dvy]          |
+| [[http://ludumdare.com/compo/wp-content/compo2/342546/22396-shot1.png|width=400px]] | [The Underkeep][tu]           | [source][tu-src] [play][tu-play]     | [cdm][tu-cdm]     | [@DaanVanYperen][dvy]          |
+| [[http://7drl.org/wp-content/uploads/2014/03/featured_tox-479x270.png|width=400px]] | [Tox][tox]                    | [source][tox-src] [play][tox-play]   | N/A               | [@DaanVanYperen][dvy]          |
+| [[https://github.com/DaanVanYperen/artemis-odb-zombie-copter/raw/master/ScreenShots/screenShot1.png?raw=true|width=400px]] | [Zombie Copter][zc-src]       | [source][zc-src] (ported from Ashley)                    | N/A               | [@Deftwun][dw]                 |
+| [[http://ludumdare.com/compo/wp-content/compo2//308734/22396-shot2.png-eq-900-500.jpg|width=400px]] | Super Christmas Teeth Basher 5000 | [source](http://ludum.mostlyoriginal.net/game/teeth/teeth-ld28-src.zip) [site](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=22396) | N/A | [@DaanVanYperen][dvy] |
+| [[http://ludumdare.com/compo/wp-content/compo2//342546/15341-shot0.png-eq-900-500.jpg|width=400px]] | Heavy Man | [site+source](http://ludumdare.com/compo/ludum-dare-29/?action=preview&uid=15341) | N/A | [@timtipgames][sine-auth]
+| [[http://ludumdare.com/compo/wp-content/compo2//308734/15341-shot2.png-eq-900-500.jpg|width=400px]] | Gods of Baloo | [site+source](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=15341) | N/A | [@timtipgames][sine-auth] 
 
  [ark]: http://www.ludumdare.com/compo/ludum-dare-30/?action=preview&uid=22396
  [ark-src]: https://github.com/DaanVanYperen/arktrail
@@ -54,10 +54,10 @@
 
 | screenshot | game | details | home/source/binaries | 
 | --- | --- | --- | --- |
-| ![](http://i.imgur.com/2AP6msh.png) | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
-| ![](http://i.imgur.com/fDEuorD.png) | Spike Quest | "Spike Quest" Ludum Dare entry | [github](https://github.com/chrizel/ld30) | 
-| ![](http://i.imgur.com/bX07N0F.png) | What To Do in a Desert | Desert escape game for GGJ 2015 | [github](https://github.com/SpaceManiac/GGJ)
-| ![](http://i.imgur.com/GbFzhTP.jpg) | Hit and Slide (LD31) | Online-Multiplayer (no source) | [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
+| [[http://i.imgur.com/2AP6msh.png|width=400px]] | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
+| [[http://i.imgur.com/fDEuorD.png|width=400px]] | Spike Quest | "Spike Quest" Ludum Dare entry | [github](https://github.com/chrizel/ld30) | 
+| [[http://i.imgur.com/bX07N0F.png|width=400px]] | What To Do in a Desert | Desert escape game for GGJ 2015 | [github](https://github.com/SpaceManiac/GGJ)
+| [[http://i.imgur.com/GbFzhTP.jpg|width=400px]] | Hit and Slide (LD31) | Online-Multiplayer (no source) | [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
 | | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
 | | java-ai-experiments | | [github](https://github.com/Xesenix/java-ai-experiments) |
 | | console blackjack |  java console blackjack game | [github](https://github.com/pakoito/ludumdare31)
@@ -67,21 +67,21 @@
 | | Judged | Work in progress LibGDX game. | [github](https://github.com/tcamara/Judged/) |
 | | flappy-ninja | Flappy bird clone | [github](https://github.com/Eptwalabha/flappy-ninja)
 | | hidden-dungeons | game prototype [wip] | [github](https://github.com/Namek/hidden-dungeons)
-| ![](http://ludumdare.com/compo/wp-content/compo2//444368/15341-shot0-1429579155.png-eq-900-500.jpg) | Bango | | [ludum dare](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=15341) |
-| ![](http://tikotepadventure.com/files/tikotep/201507/monolith.gif) | Tikotep Adventure | Madness has contaminated the forest and the animals living in. Tikotep will leave his village to find out what happends. He is not prepared to see what he will find. | [forum](http://forums.tigsource.com/index.php?topic=46496.0)
+| [[http://ludumdare.com/compo/wp-content/compo2//444368/15341-shot0-1429579155.png-eq-900-500.jpg|width=400px]] | Bango | | [ludum dare](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=15341) |
+| [[http://tikotepadventure.com/files/tikotep/201507/monolith.gif) | Tikotep Adventure | Madness has contaminated the forest and the animals living in. Tikotep will leave his village to find out what happends. He is not prepared to see what he will find. | [forum](http://forums.tigsource.com/index.php?topic=46496.0)
 
 #### Frameworks and tools with Artemis-odb
 
 | screenshot | project | description | home/source/binaries | 
 | --- | --- | --- | --- |
 | **Frameworks** | | | |
-| ![](http://img.youtube.com/vi/8ep3P-z82zQ/0.jpg) | HelixEngine | 3D RPG engine inspired by early NDS Pokemon games. Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. Work in progress. | [github](https://github.com/fauu/HelixEngine) [youtube](https://www.youtube.com/watch?v=8ep3P-z82zQ)  |
+| [[http://img.youtube.com/vi/8ep3P-z82zQ/0.jpg|width=400px]] | HelixEngine | 3D RPG engine inspired by early NDS Pokemon games. Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. Work in progress. | [github](https://github.com/fauu/HelixEngine) [youtube](https://www.youtube.com/watch?v=8ep3P-z82zQ)  |
 | | jnuit | Simple gui toolkit for lwjgl or playn videogames, with artemis-odb support | [github](https://github.com/devnewton/jnuit) |
 | | CardGameFramework | Prototype framework to create card games on the fly. | [github](https://github.com/pakoito/CardGameFramework)
 | | Radial | 2D game framework | [github](https://github.com/jwang47/radial)
 | | piotr-j's libgdxplayground| Simple project for testing things in libgdx | [github](https://github.com/piotr-j/libgdxplayground) | 
 | **Tools** | | | |
-| ![](https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png?raw=true) | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
+| [[https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png?raw=true|width=400px]] | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
 
 ##### TODO
 
