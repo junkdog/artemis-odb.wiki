@@ -13,7 +13,7 @@
 | [[http://ludumdare.com/compo/wp-content/compo2//333314/22396-shot1.png-eq-900-500.jpg|width=400px]] | [Naturally Selected 2D][ns2d] | [source][ns2d-src] [play][ns2d-play] | [cdm][ns2d-cdm]   | [@DaanVanYperen][dvy]          |
 | [[http://ludumdare.com/compo/wp-content/compo2/342546/22396-shot1.png|width=400px]] | [The Underkeep][tu]           | [source][tu-src] [play][tu-play]     | [cdm][tu-cdm]     | [@DaanVanYperen][dvy]          |
 | [[http://7drl.org/wp-content/uploads/2014/03/featured_tox-479x270.png|width=400px]] | [Tox][tox]                    | [source][tox-src] [play][tox-play]   | N/A               | [@DaanVanYperen][dvy]          |
-| [[https://github.com/DaanVanYperen/artemis-odb-zombie-copter/raw/master/ScreenShots/screenShot1.png?raw=true|width=400px]] | [Zombie Copter][zc-src]       | [source][zc-src] (ported from Ashley)                    | N/A               | [@Deftwun][dw]                 |
+| [[https://github.com/DaanVanYperen/artemis-odb-zombie-copter/raw/master/ScreenShots/screenShot1.png|width=400px]] | [Zombie Copter][zc-src]       | [source][zc-src] (ported from Ashley)                    | N/A               | [@Deftwun][dw]                 |
 | [[http://ludumdare.com/compo/wp-content/compo2//308734/22396-shot2.png-eq-900-500.jpg|width=400px]] | Super Christmas Teeth Basher 5000 | [source](http://ludum.mostlyoriginal.net/game/teeth/teeth-ld28-src.zip) [site](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=22396) | N/A | [@DaanVanYperen][dvy] |
 | [[http://ludumdare.com/compo/wp-content/compo2//342546/15341-shot0.png-eq-900-500.jpg|width=400px]] | Heavy Man | [site+source](http://ludumdare.com/compo/ludum-dare-29/?action=preview&uid=15341) | N/A | [@timtipgames][sine-auth]
 | [[http://ludumdare.com/compo/wp-content/compo2//308734/15341-shot2.png-eq-900-500.jpg|width=400px]] | Gods of Baloo | [site+source](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=15341) | N/A | [@timtipgames][sine-auth] 
@@ -81,7 +81,7 @@
 | | Radial | 2D game framework | [github](https://github.com/jwang47/radial)
 | | piotr-j's libgdxplayground| Simple project for testing things in libgdx | [github](https://github.com/piotr-j/libgdxplayground) | 
 | **Tools** | | | |
-| [[https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png?raw=true|width=400px]] | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
+| [[https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png|width=400px]] | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
 
 ##### TODO
 
