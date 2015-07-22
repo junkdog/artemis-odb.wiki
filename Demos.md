@@ -3,7 +3,7 @@
 - [Dog Sled Saga](http://www.dogsledsaga.com/) ([Steam page](http://store.steampowered.com/app/286240/)), "desktop and mobile racing game with a saga of rank climbing, reputation building, team management, and pet loving".
   - [Polygon piece on Dog Sled Saga](http://www.polygon.com/2013/5/22/4344100/dog-sled-saga).
   
-#### Open source games
+#### Artemis-odb games
 | image | game                          | source/binaries                      | [matrix][cdm]     | author                         |
 |------|-------------------------|--------------------------------------|-------------------|--------------------------------|
 | | [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          |
