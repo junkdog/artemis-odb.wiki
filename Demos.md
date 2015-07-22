@@ -60,6 +60,7 @@
 | ![](http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png) | Ned Et Les Maki | opensource puzzle game with isometric 3d graphics inspired by Sokoban | [github](https://github.com/devnewton/nedetlesmaki)
 | ![](http://i.imgur.com/2AP6msh.png) | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
 | ![](http://i.imgur.com/fDEuorD.png) | Spike Quest | "Spike Quest" Ludum Dare entry | [github](https://github.com/chrizel/ld30) | 
+| ![](http://i.imgur.com/bX07N0F.png) | What To Do in a Desert | Desert escape game for GGJ 2015 | [github](https://github.com/SpaceManiac/GGJ)
 
 ##### Untested
 
@@ -79,6 +80,8 @@ Please compile and add screenshots to wiki! Remove any broken or non functional 
 | | Mach Cycles | Light cycles, but fast! | [github](https://github.com/JesseTG/MachCycles)
 | | Judged | Work in progress LibGDX game. | [github](https://github.com/tcamara/Judged/) |
 | | flappy-ninja | Flappy bird clone | [github](https://github.com/Eptwalabha/flappy-ninja)
+| | hidden-dungeons | game prototype [wip] | [github](https://github.com/Namek/hidden-dungeons)
+
 ##### TODO
 
 Check out Jam sites.
