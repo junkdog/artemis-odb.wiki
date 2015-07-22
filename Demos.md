@@ -4,7 +4,7 @@
   - [Polygon piece on Dog Sled Saga](http://www.polygon.com/2013/5/22/4344100/dog-sled-saga).
   
 #### Artemis-odb games
-| image | game                          | source/binaries                      | [matrix][cdm]     | author                         |
+| screenshot | game                          | source/binaries                      | [matrix][cdm]     | author                         |
 |------|-------------------------|--------------------------------------|-------------------|--------------------------------|
 | | [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          |
 | ![](http://ludumdare.com/compo/wp-content/compo2//273708/15341-shot2.png-eq-900-500.jpg) | [Sine][sine]                  | [source][sine-src]                   | [cdm][sine-cdm]   | [@timtipgames][sine-auth]      |
@@ -50,24 +50,9 @@
  [zc-src]: https://github.com/DaanVanYperen/artemis-odb-zombie-copter
  [dw]: https://github.com/Deftwun
 
-#### Frameworks and tools with Artemis-odb
+ Please compile and add screenshots to wiki! Remove any broken or non functional projects.
 
-| Art | Project | Details | Links | 
-| --- | --- | --- | --- |
-| **Frameworks** | | | |
-| ![](http://img.youtube.com/vi/8ep3P-z82zQ/0.jpg) | HelixEngine | 3D RPG engine inspired by early NDS Pokemon games. Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. Work in progress. | [github](https://github.com/fauu/HelixEngine) [youtube](https://www.youtube.com/watch?v=8ep3P-z82zQ)  |
-| | jnuit | Simple gui toolkit for lwjgl or playn videogames, with artemis-odb support | [github](https://github.com/devnewton/jnuit) |
-| | CardGameFramework | Prototype framework to create card games on the fly. | [github](https://github.com/pakoito/CardGameFramework)
-| | Radial | 2D game framework | [github](https://github.com/jwang47/radial)
-| | piotr-j's libgdxplayground| Simple project for testing things in libgdx | [github](https://github.com/piotr-j/libgdxplayground) | 
-| **Tools** | | | |
-| ![](https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png?raw=true) | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
-
-#### Games with Artemis-odb
-
-Please compile and add screenshots to wiki! Remove any broken or non functional projects.
-
-| Art | Project | Details | Links | 
+| screenshot | game | details | home/source/binaries | 
 | --- | --- | --- | --- |
 | ![](http://i.imgur.com/2AP6msh.png) | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
 | ![](http://i.imgur.com/fDEuorD.png) | Spike Quest | "Spike Quest" Ludum Dare entry | [github](https://github.com/chrizel/ld30) | 
@@ -83,6 +68,19 @@ Please compile and add screenshots to wiki! Remove any broken or non functional 
 | | flappy-ninja | Flappy bird clone | [github](https://github.com/Eptwalabha/flappy-ninja)
 | | hidden-dungeons | game prototype [wip] | [github](https://github.com/Namek/hidden-dungeons)
 | ![](http://ludumdare.com/compo/wp-content/compo2//444368/15341-shot0-1429579155.png-eq-900-500.jpg) | Bango | | [ludum dare](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=15341) |
+
+#### Frameworks and tools with Artemis-odb
+
+| screenshot | project | description | home/source/binaries | 
+| --- | --- | --- | --- |
+| **Frameworks** | | | |
+| ![](http://img.youtube.com/vi/8ep3P-z82zQ/0.jpg) | HelixEngine | 3D RPG engine inspired by early NDS Pokemon games. Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. Work in progress. | [github](https://github.com/fauu/HelixEngine) [youtube](https://www.youtube.com/watch?v=8ep3P-z82zQ)  |
+| | jnuit | Simple gui toolkit for lwjgl or playn videogames, with artemis-odb support | [github](https://github.com/devnewton/jnuit) |
+| | CardGameFramework | Prototype framework to create card games on the fly. | [github](https://github.com/pakoito/CardGameFramework)
+| | Radial | 2D game framework | [github](https://github.com/jwang47/radial)
+| | piotr-j's libgdxplayground| Simple project for testing things in libgdx | [github](https://github.com/piotr-j/libgdxplayground) | 
+| **Tools** | | | |
+| ![](https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png?raw=true) | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
 
 ##### TODO
 
