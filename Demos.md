@@ -55,3 +55,11 @@
 | ![](http://img.youtube.com/vi/8ep3P-z82zQ/0.jpg) | HelixEngine | 3D RPG engine inspired by early NDS Pokemon games. Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. Work in progress. | [github](https://github.com/fauu/HelixEngine) [youtube](https://www.youtube.com/watch?v=8ep3P-z82zQ)  |
 | **Tools** | | | |
 | ![](https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png?raw=true) | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
+| **Games** | | | |
+
+Unsorted
+
+| Art | Project | Details | Links | 
+| --- | --- | --- | --- |
+| **Games** | | | |
+| | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
