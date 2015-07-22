@@ -14,6 +14,7 @@
 | ![](http://ludumdare.com/compo/wp-content/compo2/342546/22396-shot1.png) | [The Underkeep][tu]           | [source][tu-src] [play][tu-play]     | [cdm][tu-cdm]     | [@DaanVanYperen][dvy]          |
 | | [Tox][tox]                    | [source][tox-src] [play][tox-play]   | N/A               | [@DaanVanYperen][dvy]          |
 | | [Zombie Copter][zc-src]       | [source][zc-src] (ported from Ashley)                    | N/A               | [@Deftwun][dw]                 |
+| ![](http://ludumdare.com/compo/wp-content/compo2//308734/22396-shot2.png-eq-900-500.jpg) | Super Christmas Teeth Basher 5000 | [source](http://ludum.mostlyoriginal.net/game/teeth/teeth-ld28-src.zip) [site](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=22396) | N/A | [@DaanVanYperen][dvy] |
 
  [ark]: http://www.ludumdare.com/compo/ludum-dare-30/?action=preview&uid=22396
  [ark-src]: https://github.com/DaanVanYperen/arktrail
