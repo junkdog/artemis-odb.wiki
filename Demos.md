@@ -78,7 +78,7 @@ Please compile and add screenshots to wiki! Remove any broken or non functional 
 | | Strategize | A turn based strategy rpg with tanks. Grid based movements. Procedural generation. | [github](https://github.com/begedin/Strategize)
 | | Mach Cycles | Light cycles, but fast! | [github](https://github.com/JesseTG/MachCycles)
 | | Judged | Work in progress LibGDX game. | [github](https://github.com/tcamara/Judged/) |
-
+| | flappy-ninja | Flappy bird clone | [github](https://github.com/Eptwalabha/flappy-ninja)
 ##### TODO
 
 Check out Jam sites.
