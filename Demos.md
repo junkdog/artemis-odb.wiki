@@ -63,7 +63,7 @@
 
 ##### Untested
 
-Please compile and add screenshots to wiki!
+Please compile and add screenshots to wiki! Remove any broken or non functional projects.
 
 | Art | Project | Details | Links | 
 | --- | --- | --- | --- |
@@ -76,6 +76,8 @@ Please compile and add screenshots to wiki!
 | | console blackjack |  java console blackjack game | [github](https://github.com/pakoito/ludumdare31)
 | | acceptable losses  | asteroid colonization! | [github](https://github.com/stewsters/acceptableLosses) [ludum dare page](http://ludumdare.com/compo/ludum-dare-30/comment-page-1/?action=preview&uid=39613)
 | | Strategize | A turn based strategy rpg with tanks. Grid based movements. Procedural generation. | [github](https://github.com/begedin/Strategize)
+| | Mach Cycles | Light cycles, but fast! | [github](https://github.com/JesseTG/MachCycles)
+
 ##### TODO
 
 Check out Jam sites.
