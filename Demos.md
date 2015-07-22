@@ -59,6 +59,7 @@
 | **Games** | | | |
 | ![](http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png) | Ned Et Les Maki | opensource puzzle game with isometric 3d graphics inspired by Sokoban | [github](https://github.com/devnewton/nedetlesmaki)
 | ![](http://i.imgur.com/2AP6msh.png) | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
+| ![](http://i.imgur.com/fDEuorD.png) | Spike Quest | "Spike Quest" Ludum Dare entry | [github](https://github.com/chrizel/ld30) | 
 
 ##### Untested
 
@@ -71,4 +72,4 @@
 | | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
 | | java-ai-experiments | | [github](https://github.com/Xesenix/java-ai-experiments) |
 | | console blackjack |  java console blackjack game | [github](https://github.com/pakoito/ludumdare31)
-| | acceptable losses  | asteroid colonization! | [github](https://github.com/stewsters/acceptableLosses)
+| | acceptable losses  | asteroid colonization! | [github](https://github.com/stewsters/acceptableLosses) [ludum dare page](http://ludumdare.com/compo/ludum-dare-30/comment-page-1/?action=preview&uid=39613)
