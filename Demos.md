@@ -61,5 +61,7 @@ Unsorted
 
 | Art | Project | Details | Links | 
 | --- | --- | --- | --- |
+| **Frameworks** | | | |
+| | CardGameFramework | Prototype framework to create card games on the fly. | [github](https://github.com/pakoito/CardGameFramework)
 | **Games** | | | |
 | | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
