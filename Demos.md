@@ -47,33 +47,30 @@
  [zc-src]: https://github.com/DaanVanYperen/artemis-odb-zombie-copter
  [dw]: https://github.com/Deftwun
 
-#### Artemis-odb projects on github
+#### Frameworks and tools with Artemis-odb
 
 | Art | Project | Details | Links | 
 | --- | --- | --- | --- |
 | **Frameworks** | | | |
 | ![](http://img.youtube.com/vi/8ep3P-z82zQ/0.jpg) | HelixEngine | 3D RPG engine inspired by early NDS Pokemon games. Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. Work in progress. | [github](https://github.com/fauu/HelixEngine) [youtube](https://www.youtube.com/watch?v=8ep3P-z82zQ)  |
 | | jnuit | Simple gui toolkit for lwjgl or playn videogames, with artemis-odb support | [github](https://github.com/devnewton/jnuit) |
+| | CardGameFramework | Prototype framework to create card games on the fly. | [github](https://github.com/pakoito/CardGameFramework)
+| | Radial | 2D game framework | [github](https://github.com/jwang47/radial)
+| | piotr-j's libgdxplayground| Simple project for testing things in libgdx | [github](https://github.com/piotr-j/libgdxplayground) | 
 | **Tools** | | | |
 | ![](https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png?raw=true) | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
-| **Games** | | | |
-| ![](http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png) | Ned Et Les Maki | opensource puzzle game with isometric 3d graphics inspired by Sokoban | [github](https://github.com/devnewton/nedetlesmaki)
-| ![](http://i.imgur.com/2AP6msh.png) | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
-| ![](http://i.imgur.com/fDEuorD.png) | Spike Quest | "Spike Quest" Ludum Dare entry | [github](https://github.com/chrizel/ld30) | 
-| ![](http://i.imgur.com/bX07N0F.png) | What To Do in a Desert | Desert escape game for GGJ 2015 | [github](https://github.com/SpaceManiac/GGJ)
-| ![](http://i.imgur.com/GbFzhTP.jpg) | Hit and Slide (LD31) | Online-Multiplayer (no source) | [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
 
-##### Untested
+#### Games with Artemis-odb
 
 Please compile and add screenshots to wiki! Remove any broken or non functional projects.
 
 | Art | Project | Details | Links | 
 | --- | --- | --- | --- |
-| **Frameworks** | | | |
-| | CardGameFramework | Prototype framework to create card games on the fly. | [github](https://github.com/pakoito/CardGameFramework)
-| | Radial | 2D game framework | [github](https://github.com/jwang47/radial)
-| | piotr-j's libgdxplayground| Simple project for testing things in libgdx | [github](https://github.com/piotr-j/libgdxplayground) | 
-| **Games** | | | |
+| ![](http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png) | Ned Et Les Maki | opensource puzzle game with isometric 3d graphics inspired by Sokoban | [github](https://github.com/devnewton/nedetlesmaki)
+| ![](http://i.imgur.com/2AP6msh.png) | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
+| ![](http://i.imgur.com/fDEuorD.png) | Spike Quest | "Spike Quest" Ludum Dare entry | [github](https://github.com/chrizel/ld30) | 
+| ![](http://i.imgur.com/bX07N0F.png) | What To Do in a Desert | Desert escape game for GGJ 2015 | [github](https://github.com/SpaceManiac/GGJ)
+| ![](http://i.imgur.com/GbFzhTP.jpg) | Hit and Slide (LD31) | Online-Multiplayer (no source) | [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
 | | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
 | | java-ai-experiments | | [github](https://github.com/Xesenix/java-ai-experiments) |
 | | console blackjack |  java console blackjack game | [github](https://github.com/pakoito/ludumdare31)
