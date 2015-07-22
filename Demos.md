@@ -15,6 +15,7 @@
 | | [Tox][tox]                    | [source][tox-src] [play][tox-play]   | N/A               | [@DaanVanYperen][dvy]          |
 | | [Zombie Copter][zc-src]       | [source][zc-src] (ported from Ashley)                    | N/A               | [@Deftwun][dw]                 |
 | ![](http://ludumdare.com/compo/wp-content/compo2//308734/22396-shot2.png-eq-900-500.jpg) | Super Christmas Teeth Basher 5000 | [source](http://ludum.mostlyoriginal.net/game/teeth/teeth-ld28-src.zip) [site](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=22396) | N/A | [@DaanVanYperen][dvy] |
+| ![](http://ludumdare.com/compo/wp-content/compo2//342546/15341-shot0.png-eq-900-500.jpg) | Heavy Man | [source](http://ludumdare.com/compo/ludum-dare-29/?action=preview&uid=15341) | N/A | [@timtipgames][sine-auth]
 
  [ark]: http://www.ludumdare.com/compo/ludum-dare-30/?action=preview&uid=22396
  [ark-src]: https://github.com/DaanVanYperen/arktrail
