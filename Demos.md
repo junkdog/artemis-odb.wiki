@@ -71,3 +71,4 @@
 | | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
 | | java-ai-experiments | | [github](https://github.com/Xesenix/java-ai-experiments) |
 | | console blackjack |  java console blackjack game | [github](https://github.com/pakoito/ludumdare31)
+| | acceptable losses  | asteroid colonization! | [github](https://github.com/stewsters/acceptableLosses)
