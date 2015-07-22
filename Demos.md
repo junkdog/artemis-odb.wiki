@@ -71,6 +71,7 @@ Please compile and add screenshots to wiki! Remove any broken or non functional 
 | **Frameworks** | | | |
 | | CardGameFramework | Prototype framework to create card games on the fly. | [github](https://github.com/pakoito/CardGameFramework)
 | | Radial | 2D game framework | [github](https://github.com/jwang47/radial)
+| | piotr-j's libgdxplayground| Simple project for testing things in libgdx | [github](https://github.com/piotr-j/libgdxplayground) | 
 | **Games** | | | |
 | | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
 | | java-ai-experiments | | [github](https://github.com/Xesenix/java-ai-experiments) |
