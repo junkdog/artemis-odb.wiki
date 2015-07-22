@@ -69,6 +69,7 @@
 | | hidden-dungeons | game prototype [wip] | [github](https://github.com/Namek/hidden-dungeons)
 | [[http://ludumdare.com/compo/wp-content/compo2//444368/15341-shot0-1429579155.png-eq-900-500.jpg|width=450px]] | Bango | | [ludum dare](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=15341) |
 | [[http://tikotepadventure.com/files/tikotep/201507/monolith.gif|width=450px]] | Tikotep Adventure | Madness has contaminated the forest and the animals living in. Tikotep will leave his village to find out what happends. He is not prepared to see what he will find. | [forum](http://forums.tigsource.com/index.php?topic=46496.0)
+| [[http://i.imgur.com/fDPPRB1.png|width=450px]] | Tikotep Adventure | Madness has contaminated the forest and the animals living in. Tikotep will leave his village to find out what happends. He is not prepared to see what he will find. | [forum](http://forums.tigsource.com/index.php?topic=46496.0)
 
 #### Frameworks and tools with Artemis-odb
 
