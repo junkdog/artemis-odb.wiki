@@ -61,6 +61,7 @@
 | ![](http://i.imgur.com/2AP6msh.png) | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
 | ![](http://i.imgur.com/fDEuorD.png) | Spike Quest | "Spike Quest" Ludum Dare entry | [github](https://github.com/chrizel/ld30) | 
 | ![](http://i.imgur.com/bX07N0F.png) | What To Do in a Desert | Desert escape game for GGJ 2015 | [github](https://github.com/SpaceManiac/GGJ)
+| ![](http://i.imgur.com/GbFzhTP.jpg) | Hit and Slide (LD31) | Online-Multiplayer (no source) | [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
 
 ##### Untested
 
