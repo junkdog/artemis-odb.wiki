@@ -77,6 +77,7 @@ Please compile and add screenshots to wiki! Remove any broken or non functional 
 | | acceptable losses  | asteroid colonization! | [github](https://github.com/stewsters/acceptableLosses) [ludum dare page](http://ludumdare.com/compo/ludum-dare-30/comment-page-1/?action=preview&uid=39613)
 | | Strategize | A turn based strategy rpg with tanks. Grid based movements. Procedural generation. | [github](https://github.com/begedin/Strategize)
 | | Mach Cycles | Light cycles, but fast! | [github](https://github.com/JesseTG/MachCycles)
+| | Judged | Work in progress LibGDX game. | [github](https://github.com/tcamara/Judged/) |
 
 ##### TODO
 
