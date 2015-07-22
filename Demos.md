@@ -59,7 +59,7 @@
 | **Games** | | | |
 | ![](http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png) | Ned Et Les Maki | opensource puzzle game with isometric 3d graphics inspired by Sokoban | [github](https://github.com/devnewton/nedetlesmaki)
 
-##### Need further testing
+##### Untested
 
 | Art | Project | Details | Links | 
 | --- | --- | --- | --- |
@@ -69,3 +69,4 @@
 | **Games** | | | |
 | | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
 | | java-ai-experiments | | [github](https://github.com/Xesenix/java-ai-experiments) |
+| | console blackjack |  java console blackjack game | [github](https://github.com/pakoito/ludumdare31)
