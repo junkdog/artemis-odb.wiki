@@ -58,6 +58,7 @@
 | ![](https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png?raw=true) | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
 | **Games** | | | |
 | ![](http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png) | Ned Et Les Maki | opensource puzzle game with isometric 3d graphics inspired by Sokoban | [github](https://github.com/devnewton/nedetlesmaki)
+| ![](http://i.imgur.com/2AP6msh.png) | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
 
 ##### Untested
 
