@@ -66,3 +66,4 @@
 | | Radial | 2D game framework | [github](https://github.com/jwang47/radial)
 | **Games** | | | |
 | | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
+| | java-ai-experiments | | [github](https://github.com/Xesenix/java-ai-experiments) |
