@@ -1,22 +1,69 @@
-#### Commercial games
+## Commercial games
 
 - [Dog Sled Saga](http://www.dogsledsaga.com/) ([Steam page](http://store.steampowered.com/app/286240/)), "desktop and mobile racing game with a saga of rank climbing, reputation building, team management, and pet loving".
   - [Polygon piece on Dog Sled Saga](http://www.polygon.com/2013/5/22/4344100/dog-sled-saga).
   
-#### Artemis-odb games
-| screenshot | game                          | source/binaries                      | [matrix][cdm]     | author                         |
-|------|-------------------------|--------------------------------------|-------------------|--------------------------------|
-| [[http://ludumdare.com/compo/wp-content/compo2//375043/22396-shot2.png-eq-900-500.jpg|width=450px]] | [Arktrail][ark]               | [source][ark-src] [play][ark-play]   | N/A               | [@DaanVanYperen][dvy]          |
-| [[http://ludumdare.com/compo/wp-content/compo2//273708/15341-shot2.png-eq-900-500.jpg|width=450px]] | [Sine][sine]                  | [source][sine-src]                   | [cdm][sine-cdm]   | [@timtipgames][sine-auth]      |
-| [[http://i.imgur.com/1Pt1rFM.png|width=450px]] | Spaceship Warrior Redux       | [source][sw-src] [play][sw-play]     | [cdm][sw-cdm]     | updated by [@Flet][flet]       |
-| [[http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png|width=450px]] | [Ned et les Maki][ned]        | [source][ned-src]                    | N/A               | [Geeky Gobling Prod][ned-auth] |
-| [[http://ludumdare.com/compo/wp-content/compo2//333314/22396-shot1.png-eq-900-500.jpg|width=450px]] | [Naturally Selected 2D][ns2d] | [source][ns2d-src] [play][ns2d-play] | [cdm][ns2d-cdm]   | [@DaanVanYperen][dvy]          |
-| [[http://ludumdare.com/compo/wp-content/compo2/342546/22396-shot1.png|width=450px]] | [The Underkeep][tu]           | [source][tu-src] [play][tu-play]     | [cdm][tu-cdm]     | [@DaanVanYperen][dvy]          |
-| [[http://7drl.org/wp-content/uploads/2014/03/featured_tox-479x270.png|width=450px]] | [Tox][tox]                    | [source][tox-src] [play][tox-play]   | N/A               | [@DaanVanYperen][dvy]          |
-| [[https://github.com/DaanVanYperen/artemis-odb-zombie-copter/raw/master/ScreenShots/screenShot1.png|width=450px]] | [Zombie Copter][zc-src]       | [source][zc-src] (ported from Ashley)                    | N/A               | [@Deftwun][dw]                 |
-| [[http://ludumdare.com/compo/wp-content/compo2//308734/22396-shot2.png-eq-900-500.jpg|width=450px]] | Super Christmas Teeth Basher 5000 | [source](http://ludum.mostlyoriginal.net/game/teeth/teeth-ld28-src.zip) [site](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=22396) | N/A | [@DaanVanYperen][dvy] |
-| [[http://ludumdare.com/compo/wp-content/compo2//342546/15341-shot0.png-eq-900-500.jpg|width=450px]] | Heavy Man | [site+source](http://ludumdare.com/compo/ludum-dare-29/?action=preview&uid=15341) | N/A | [@timtipgames][sine-auth]
-| [[http://ludumdare.com/compo/wp-content/compo2//308734/15341-shot2.png-eq-900-500.jpg|width=450px]] | Gods of Baloo | [site+source](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=15341) | N/A | [@timtipgames][sine-auth] 
+## Artemis-odb games
+#### [Arktrail][ark] by [@DaanVanYperen][dvy]
+[[http://ludumdare.com/compo/wp-content/compo2//375043/22396-shot2.png-eq-900-500.jpg|width=450px]]
+
+- [ludum dare][ark]
+- [source][ark-src]
+- [play][ark-play]
+
+#### Spaceship Warrior Redux updated by [@Flet][flet] 
+[[http://i.imgur.com/1Pt1rFM.png|width=450px]] 
+
+- [source][sw-src]
+- [play][sw-play] 
+
+#### [Ned et les Maki][ned] by [Geeky Gobling Prod][ned-auth]
+[[http://static.geekygoblin.org/ned-et-les-maki/propaganda/tatami.png|width=450px]]
+
+- [source][ned-src] 
+
+#### [Naturally Selected 2D][ns2d] by [@DaanVanYperen][dvy]
+[[http://ludumdare.com/compo/wp-content/compo2//333314/22396-shot1.png-eq-900-500.jpg|width=450px]]
+
+- [source][ns2d-src]
+- [play][ns2d-play]
+- [component matrix][ns2d-cdm]
+
+
+#### [The Underkeep][tu] by [@DaanVanYperen][dvy]
+[[http://ludumdare.com/compo/wp-content/compo2/342546/22396-shot1.png|width=450px]]
+
+- [source][tu-src]
+- [play][tu-play] 
+- [component matrix][tu-cdm]
+
+#### [Tox][tox] by [@DaanVanYperen][dvy]
+[[http://7drl.org/wp-content/uploads/2014/03/featured_tox-479x270.png|width=450px]]
+
+- [source][tox-src]
+- [play][tox-play]
+
+#### [Zombie Copter][zc-src] by [@Deftwun][dw], ported by [@DaanVanYperen][dvy]
+[[https://github.com/DaanVanYperen/artemis-odb-zombie-copter/raw/master/ScreenShots/screenShot1.png|width=450px]]
+
+- [source][zc-src] (ported from Ashley)
+
+#### [Super Christmas Teeth Basher 5000][sctb5k] by [@DaanVanYperen][dvy]
+[[http://ludumdare.com/compo/wp-content/compo2//308734/22396-shot2.png-eq-900-500.jpg|width=450px]]
+
+- [source](http://ludum.mostlyoriginal.net/game/teeth/teeth-ld28-src.zip)
+- [ludum dare][sctb5k]
+
+#### [Heavy Man](http://ludumdare.com/compo/ludum-dare-29/?action=preview&uid=15341) by [@timtipgames][sine-auth]
+[[http://ludumdare.com/compo/wp-content/compo2//342546/15341-shot0.png-eq-900-500.jpg|width=450px]]
+
+- [ludum dare](http://ludumdare.com/compo/ludum-dare-29/?action=preview&uid=15341)
+
+#### [Gods of Baloo](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=15341)
+[[http://ludumdare.com/compo/wp-content/compo2//308734/15341-shot2.png-eq-900-500.jpg|width=450px]]
+
+- [ludum dare](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=15341)
+
 
  [ark]: http://www.ludumdare.com/compo/ludum-dare-30/?action=preview&uid=22396
  [ark-src]: https://github.com/DaanVanYperen/arktrail
@@ -34,6 +81,7 @@
  [ns2d-src]: https://github.com/DaanVanYperen/naturally-selected-2d
  [ns2d-play]: http://ludum.mostlyoriginal.net/game/ns2d/
  [ns2d-cdm]: http://junkdog.github.io/matrix-ns2d.html
+ [sctb5k]: http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=22396
  [tu]: http://www.ludumdare.com/compo/ludum-dare-29/?action=preview&uid=22396
  [tu-src]: https://github.com/DaanVanYperen/underkeep
  [tu-play]: http://www.mostlyoriginal.net/play-underkeep/
