@@ -189,6 +189,7 @@ Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. <br
 
 #### artemis-odb-entity-tracker
 [[https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png|width=450px]]
+
 Visual Entity Tracker for artemis-odb.
 - [github](https://github.com/Namek/artemis-odb-entity-tracker) |
 
