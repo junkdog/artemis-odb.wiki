@@ -4,6 +4,15 @@
   - [Polygon piece on Dog Sled Saga](http://www.polygon.com/2013/5/22/4344100/dog-sled-saga).
   
 ## Artemis-odb games
+
+#### Tikotep Adventure
+[[http://tikotepadventure.com/files/tikotep/201507/monolith.gif|width=450px]] 
+
+Madness has contaminated the forest and the animals living in.  <br/>
+Tikotep will leave his village to find out what happens.  <br/>
+He is not prepared to see what he will find. <br/>
+- [forum](http://forums.tigsource.com/index.php?topic=46496.0)
+
 #### [Arktrail][ark] by [@DaanVanYperen][dvy]
 [[http://ludumdare.com/compo/wp-content/compo2//375043/22396-shot2.png-eq-900-500.jpg|width=450px]]
 
@@ -64,7 +73,6 @@
 
 - [ludum dare](http://ludumdare.com/compo/ludum-dare-28/?action=preview&uid=15341)
 
-
  [ark]: http://www.ludumdare.com/compo/ludum-dare-30/?action=preview&uid=22396
  [ark-src]: https://github.com/DaanVanYperen/arktrail
  [ark-play]: http://www.mostlyoriginal.net/play-arktrail/
@@ -98,40 +106,103 @@
  [zc-src]: https://github.com/DaanVanYperen/artemis-odb-zombie-copter
  [dw]: https://github.com/Deftwun
 
- Please compile and add screenshots to wiki! Remove any broken or non functional projects.
 
-| screenshot | game | details | home/source/binaries | 
-| --- | --- | --- | --- |
-| [[http://i.imgur.com/2AP6msh.png|width=450px]] | Shape Of Things That Were | Influence strategy game | [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere) |
-| [[http://i.imgur.com/fDEuorD.png|width=450px]] | Spike Quest | "Spike Quest" Ludum Dare entry | [github](https://github.com/chrizel/ld30) | 
-| [[http://i.imgur.com/bX07N0F.png|width=450px]] | What To Do in a Desert | Desert escape game for GGJ 2015 | [github](https://github.com/SpaceManiac/GGJ)
-| [[http://i.imgur.com/GbFzhTP.jpg|width=450px]] | Hit and Slide (LD31) | Online-Multiplayer (no source) | [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
-| | Shmup | Slick2D | [github](https://github.com/Eptwalabha/shmup)
-| | java-ai-experiments | | [github](https://github.com/Xesenix/java-ai-experiments) |
-| | console blackjack |  java console blackjack game | [github](https://github.com/pakoito/ludumdare31)
-| | acceptable losses  | asteroid colonization! | [github](https://github.com/stewsters/acceptableLosses) [ludum dare](http://ludumdare.com/compo/ludum-dare-30/comment-page-1/?action=preview&uid=39613)
-| | Strategize | A turn based strategy rpg with tanks. Grid based movements. Procedural generation. | [github](https://github.com/begedin/Strategize)
-| | Mach Cycles | Light cycles, but fast! | [github](https://github.com/JesseTG/MachCycles)
-| | Judged | Work in progress LibGDX game. | [github](https://github.com/tcamara/Judged/) |
-| | flappy-ninja | Flappy bird clone | [github](https://github.com/Eptwalabha/flappy-ninja)
-| | hidden-dungeons | game prototype [wip] | [github](https://github.com/Namek/hidden-dungeons)
-| [[http://ludumdare.com/compo/wp-content/compo2//444368/15341-shot0-1429579155.png-eq-900-500.jpg|width=450px]] | Bango | | [ludum dare](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=15341) |
-| [[http://tikotepadventure.com/files/tikotep/201507/monolith.gif|width=450px]] | Tikotep Adventure | Madness has contaminated the forest and the animals living in. Tikotep will leave his village to find out what happends. He is not prepared to see what he will find. | [forum](http://forums.tigsource.com/index.php?topic=46496.0)
-| [[http://i.imgur.com/fDPPRB1.png|width=450px]] | Shooter Reloaded | | [site](http://pewn.de/game/8568-Shooter-Reloaded/)
+#### Shape Of Things That Were by @guillaume-alvarez
 
-#### Frameworks and tools with Artemis-odb
+[[http://i.imgur.com/2AP6msh.png|width=450px]] 
 
-| screenshot | project | description | home/source/binaries | 
-| --- | --- | --- | --- |
-| **Frameworks** | | | |
-| [[http://img.youtube.com/vi/8ep3P-z82zQ/0.jpg|width=450px]] | HelixEngine | 3D RPG engine inspired by early NDS Pokemon games. Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. Work in progress. | [github](https://github.com/fauu/HelixEngine) [youtube](https://www.youtube.com/watch?v=8ep3P-z82zQ)  |
-| | jnuit | Simple gui toolkit for lwjgl or playn videogames, with artemis-odb support | [github](https://github.com/devnewton/jnuit) |
-| | CardGameFramework | Prototype framework to create card games on the fly. | [github](https://github.com/pakoito/CardGameFramework)
-| | Radial | 2D game framework | [github](https://github.com/jwang47/radial)
-| | piotr-j's libgdxplayground| Simple project for testing things in libgdx | [github](https://github.com/piotr-j/libgdxplayground) | 
-| **Tools** | | | |
-| [[https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png|width=450px]] | artemis-odb-entity-tracker | Visual Entity Tracker for artemis-odb | [github](https://github.com/Namek/artemis-odb-entity-tracker) |
+Influence strategy game.
+- [github](https://github.com//ShapeOfThingsThatWere)
 
-##### TODO
+#### Spike Quest by @chrizel
+[[http://i.imgur.com/fDEuorD.png|width=450px]]
 
-Check out Jam sites.
+Ludum Dare entry.
+- [github](https://github.com/chrizel/ld30)
+
+#### What To Do in a Desert by @SpaceManiac
+[[http://i.imgur.com/bX07N0F.png|width=450px]] 
+
+Desert escape game for GGJ 2015 
+- [github](https://github.com/SpaceManiac/GGJ)
+
+#### Hit and Slide (LD31) 
+[[http://i.imgur.com/GbFzhTP.jpg|width=450px]] 
+
+#### Bango
+[[http://ludumdare.com/compo/wp-content/compo2//444368/15341-shot0-1429579155.png-eq-900-500.jpg|width=450px]] 
+
+- [ludum dare](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=15341)
+
+#### Shooter Reloaded 
+[[http://i.imgur.com/fDPPRB1.png|width=450px]]
+
+- [site](http://pewn.de/game/8568-Shooter-Reloaded/)
+
+Online-Multiplayer (no source)
+- [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
+
+#### Shmup by @Eptwalabha
+Slick2D.
+- [github](https://github.com/Eptwalabha/shmup)
+
+#### java-ai-experiments by @Xesenix
+- [github](https://github.com/Xesenix/java-ai-experiments) |
+
+#### console blackjack by @pakoito
+- [github](https://github.com/pakoito/ludumdare31)
+
+#### acceptable losses by @stewsters
+asteroid colonization! 
+- [github](https://github.com/stewsters/acceptableLosses) 
+- [ludum dare](http://ludumdare.com/compo/ludum-dare-30/comment-page-1/?action=preview&uid=39613)
+
+#### Strategize by @begedin
+A turn based strategy rpg with tanks.<br/>
+Grid based movements. Procedural generation.
+- [github](https://github.com/begedin/Strategize)
+
+#### Mach Cycles by @JesseTG
+Light cycles, but fast!
+- [github](https://github.com/JesseTG/MachCycles)
+
+#### Judged by @tcamara
+Work in progress LibGDX game. 
+- [github](https://github.com/tcamara/Judged/) |
+
+#### flappy-ninja by @Eptwalbha
+Flappy bird clone.
+- [github](https://github.com/Eptwalabha/flappy-ninja)
+
+#### hidden-dungeons by Namek
+game prototype [wip].
+- [github](https://github.com/Namek/hidden-dungeons)
+
+### Frameworks and tools with Artemis-odb
+
+#### HelixEngine 
+[[http://img.youtube.com/vi/8ep3P-z82zQ/0.jpg|width=450px]]
+
+3D RPG engine inspired by early NDS Pokemon games. <br/>
+Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. <br/>
+- [github](https://github.com/fauu/HelixEngine) [youtube](https://www.youtube.com/watch?v=8ep3P-z82zQ)  |
+
+#### artemis-odb-entity-tracker
+[[https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png|width=450px]]
+Visual Entity Tracker for artemis-odb.
+- [github](https://github.com/Namek/artemis-odb-entity-tracker) |
+
+#### jnuit 
+Simple gui toolkit for lwjgl or playn videogames, with artemis-odb support 
+- [github](https://github.com/devnewton/jnuit) |
+
+#### CardGameFramework 
+Prototype framework to create card games on the fly.
+- [github](https://github.com/pakoito/CardGameFramework)
+
+#### Radial | 2D game framework 
+- [github](https://github.com/jwang47/radial)
+
+#### piotr-j's libgdxplayground
+Simple project for testing things in libgdx
+- [github](https://github.com/piotr-j/libgdxplayground) | 
