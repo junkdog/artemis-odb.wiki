@@ -15,7 +15,7 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 - **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.7.0/)**
 - [Google group](https://groups.google.com/forum/#!forum/artemis-odb)
 - [Changelog](https://github.com/junkdog/artemis-odb/blob/master/CHANGELOG.md)
-- [[Demos]]
+- [[Game Gallery]]
 
 ## Upgrading
 - **[[0.10 upgrade instructions|Upgrading Checklist 0.10]]**
