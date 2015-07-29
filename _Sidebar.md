@@ -45,6 +45,6 @@
   * [artemis-odb-contrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
 - **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.10.1/)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
-- **[[Demos]]**
+- **[[Game Gallery]]**
 - **[[Tips and Tricks]]**
 
