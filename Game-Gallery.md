@@ -176,7 +176,7 @@ Work in progress LibGDX game.
 Flappy bird clone.
 - [github](https://github.com/Eptwalabha/flappy-ninja)
 
-#### hidden-dungeons by Namek
+#### hidden-dungeons by @Namek
 game prototype [wip].
 - [github](https://github.com/Namek/hidden-dungeons)
 
@@ -194,6 +194,13 @@ Built with libGDX, artemis-odb, and Scene2d.ui with VisUI for the editor UI. <br
 
 Visual Entity Tracker for artemis-odb.
 - [github](https://github.com/Namek/artemis-odb-entity-tracker) |
+
+#### VisEditor
+[[http://img.youtube.com/vi/5NfgmLn7_k8/0.jpg|width=450px]]
+
+Open source 2D game level editor
+- [video](https://www.youtube.com/watch?v=5NfgmLn7_k8)
+
 
 #### jnuit 
 Simple gui toolkit for lwjgl or playn videogames, with artemis-odb support 
