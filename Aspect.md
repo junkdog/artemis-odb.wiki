@@ -5,7 +5,7 @@ Aspects match Entities based on a Component pattern, defining the type of entiti
 Create aspects using `Aspect#getAspectForAll`, `Aspect#getAspectForOne` and `Aspect#getEmpty`.
 
 ```java
-public class MovementSystem extends EntityProcessingSystem {
+public class MoveEntitiesSystem extends EntityProcessingSystem {
 	public MoveEntitiesSystem() {
 		super(Aspect.getAspectForAll(Position.class, Velocity.class));
 	}
@@ -20,7 +20,7 @@ The current development branch borrows some ideas from [Ashley's](https://github
 `Family.Builder` approach, simplifying Aspect's static methods to match the existing instance methods.
 
 ```java
-public class MovementSystem extends EntityProcessingSystem {
+public class MoveEntitiesSystem extends EntityProcessingSystem {
 	public MoveEntitiesSystem() {
 		super(Aspect.all(Position.class, Velocity.class));
 	}
