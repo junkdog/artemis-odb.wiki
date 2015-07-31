@@ -19,4 +19,4 @@ Force link your factories in `robovm.xml`
 Setting up iOS build process is involved.
 For a working example, see libgdx-artemis-quickstart.
 
-https://github.com/DaanVanYperen/libgdx-artemis-quickstart/tree/develop
+https://github.com/DaanVanYperen/libgdx-artemis-quickstart/
