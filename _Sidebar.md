@@ -4,6 +4,7 @@
   * [[Getting started with artemis-odb|GettingStarted]]
 - **The Basics**
   * [[World]]
+    *[[Customized injection]]
   * [[Entity]]
     * [[Component]]
     * [[EntityFactory]]
