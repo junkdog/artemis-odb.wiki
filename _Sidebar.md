@@ -4,7 +4,6 @@
   * [[Getting started with artemis-odb|GettingStarted]]
 - **The Basics**
   * [[World]]
-    * [[Customized injection]]
   * [[Entity]]
     * [[Component]]
     * [[EntityFactory]]
@@ -14,6 +13,7 @@
     * [[ComponentMapper]] 
   * [[Manager]]
   * [[Dependency Injection|@Wire]]
+    * [[Customized injection]]
 - **Bytecode weaving**
   * [[Introduction to weaving|Bytecode-weaving]]
   * [[Getting started with weaving|Weave Automation]]
