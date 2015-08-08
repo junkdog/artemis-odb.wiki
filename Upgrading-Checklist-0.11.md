@@ -4,7 +4,7 @@
 
 Artemis now passes most entities as either flyweights or `int` entity ids.
 
-Avoid expensive int/Integer unboxing like so:
+Avoid expensive `int`/`Integer` unboxing like so:
 
 | Before | After | 
 |--------|-------|
