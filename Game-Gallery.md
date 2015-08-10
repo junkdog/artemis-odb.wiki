@@ -122,12 +122,6 @@ Influence strategy game.
 Ludum Dare entry.
 - [github](https://github.com/chrizel/ld30)
 
-#### What To Do in a Desert by @SpaceManiac
-[[http://i.imgur.com/bX07N0F.png|width=450px]] 
-
-Desert escape game for GGJ 2015 
-- [github](https://github.com/SpaceManiac/GGJ)
-
 #### Hit and Slide (LD31) 
 [[http://i.imgur.com/GbFzhTP.jpg|width=450px]] 
 
