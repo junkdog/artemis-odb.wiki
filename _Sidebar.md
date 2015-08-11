@@ -12,9 +12,10 @@
   * [[Manager|Manager]]
   * [[Dependency Injection|@Wire]]
 - **Advanced**
-  * Performant Creation
-    * [[EntityFactory]]
+  * Performance tricks
     * [[Archetype]]
+    * [[Entity Factory|EntityFactory]]
+    * [[Entity Transmuter|Entity Transmuter]]
   * Bytecode weaving
     * [[Introduction to weaving|Bytecode-weaving]]
     * [[Getting started with weaving|Weave Automation]]
