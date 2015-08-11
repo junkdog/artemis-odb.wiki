@@ -8,16 +8,16 @@ If you have an active process you need to model, or If you need to step over ent
 
 ### Overview
 
- * Default
-   * **[[ComponentManager]]**: Component lifecycle manager.
-   * **[[EntityManager]]**: Entitiy lifecycle, and calculates compositionId:s from entity component anatomy.
-   * **[[AspectSubscriptionManager]]**: On-demand active lists holding all entities matching an [[Aspect]]. Internally used by all EntitySystems.
  * Optional
-   * [[GroupManager]] - Assign entities to one or more groups.
-   * [[TagManager]] - Uniquely identify entities with via distinct string tags.
-   * [[TeamManager]] - Assign players to teams. 
-   * [[PlayerManager]] - Assign entities to players.
-   * [[UUidEntityManager]] - Provide entities with a UUID.
+   * [[GroupManager]] - group membership of entities
+   * [[TagManager]] - resolve entities by unique name
+   * [[TeamManager]] - player membership of teams
+   * [[PlayerManager]] - player ownership of entities
+   * [[UUidEntityManager]] - Provide entities with a UUID
+ * Default
+   * **[[ComponentManager]]**: Component lifecycle
+   * **[[EntityManager]]**: Entity lifecycle and composition
+   * **[[AspectSubscriptionManager]]**: Active [[Aspect]] matching entity subscription lists.
 
 ### <a id="Events"></a>Events
 
