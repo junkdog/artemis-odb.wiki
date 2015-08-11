@@ -36,3 +36,9 @@ entity.edit().add(new Flaming(500))
 ```
 
 Discouraged for games that may require pooling or packing!
+
+### Details
+
+#### Delayed Subscriptions
+
+Informing subscription lists of created, altered or removed entities are postponed until the current system has done processing and the next system is about to be invoked. This removes the need for systems to defend their subscription lists.
