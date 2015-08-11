@@ -2,33 +2,23 @@ Entities are distinct containers of related [[components|Component]].
 
 ### Creating
 
-#### Builder
-
 ```java
  Entity myEntity = new EntityBuilder(world)
- .with(new Pos(10,10), new Anim("Chicken"))
- .tag("boss")
- .group("enemies")
- .build();
+     .with(new Pos(10,10), new Anim("Chicken"))
+     .tag("boss")
+     .group("enemies")
+     .build();
 ```
 
-#### Manual
-
-```java
-    Entity chicken = world.createEntity();
-    EntityEdit chickenEdit = chicken.edit();
-    chickenEdit.add(new Pos(10,10));
-    chickenEdit.add(Anim.class).name = "Chicken;
-```
-
-#### Advanced
+#### Or
 
 - [[Archetype]] - Fastest, low level, no parameterized components. 
 - [[Entity Factory|EntityFactory]] - Fast, clean and convenient. For fixed composition entities. Requires some setup.
+- Edit newly created entity - Fast, bit verbose.
 
 ### Editing
 
-#### by class
+#### classes
 
 ```java
   EntityEdit chickenEdit = entity.edit();
@@ -39,7 +29,7 @@ Entities are distinct containers of related [[components|Component]].
 
 [[Entity Transmuters|Entity Transmuter]] allow for high performance edits.
 
-#### by instance
+#### instances
 
 ```java
 entity.edit().add(new Flaming(500))
