@@ -4,9 +4,7 @@ Systems encapsulate game logic, typically operating on a family of entities.
 
 For an active process you need to model, or stepping over entities that match a certain [[profile|Aspect]], implement an [[EntityProcessingSystem]], `EntitySystem`, or any of the other systems.
 
-If you need to serve or organize objects and assets (components, entities, fonts, graphics, sounds), use [[managers|Manager]] instead. 
-
-Utility methods can be implemented as either managers or [[Base entity systems|BaseSystem]].
+If you need to serve or organize objects and assets (components, entities, fonts, graphics, sounds), use [[managers|Manager]] instead. Utility methods can be implemented as either managers or [[Base entity systems|BaseSystem]].
 
 ### How?
 
