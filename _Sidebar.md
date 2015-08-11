@@ -27,11 +27,6 @@
 - **Tooling**
   * [[Component Dependency Matrix]]
   * [[Command Line Tool]]
-- **Systems**
-  * [[VoidEntitySystem]]
-  * [[EntityProcessingSystem]]
-  * [[IntervalEntityProcS..|IntervalEntityProcessingSystem]]
-  * [[DelayedEntityProcS..|DelayedEntityProcessingSystem]]
 - **Framework Support**
   * [[GWT HTML5 with LibGDX or PlayN|GWT]]
   * [[iOS]]
