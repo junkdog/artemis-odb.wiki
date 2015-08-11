@@ -14,7 +14,7 @@ Entities are distinct containers of related [[components|Component]].
 
 - [[Archetype]] - Fastest, low level, no parameterized components. 
 - [[Entity Factory|EntityFactory]] - Fast, clean and convenient. For fixed composition entities. Requires some setup.
-- Edit newly created entity - Fast, bit verbose.
+- Edit created entity - Fast, bit verbose. see below.
 
 ### Editing
 
