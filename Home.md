@@ -8,10 +8,11 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 - Full GWT support.
 - High performance, GC-friendly, [[less boilerplate|@Wire]]!
 - Optional [[struct emulation|Packed-Weaver]] and [[pooled|@PooledWeaver]] components, leveraged by [[bytecode weaving|Bytecode weaving]].
+- [[Json Serialization|Json Serialization]] `0.11+`.
 - Convenient [[dependency matrices|Component Dependency Matrix]] for your components and systems.
 
 ### Quickstart
-- **[[Downloading Artemis|GettingStarted]]**
+- **[[Download Artemis|GettingStarted]]**
 - **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.7.0/)**
 - [Google group](https://groups.google.com/forum/#!forum/artemis-odb)
 - [Changelog](https://github.com/junkdog/artemis-odb/blob/master/CHANGELOG.md)
