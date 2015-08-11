@@ -16,9 +16,9 @@
 | EntityFactory   | 0.8.0 |  ✓  |  ✓  |  ✓  |
 | CDM             | 0.6.0 |  ✓  |  ✓  |  ✓  |
 | Multi-World     | 0.6.5 |  ✓  |  ✓  |  ✓  |
-| Json Serialization | 0.11.0 |  ✓  |  -  |  untested |
+| Json Serialization | 0.11.0 |  ✓  |  x  |  untested |
 
-? unknown, ✓ supported, - not supported
+? unknown, ✓ supported, X not supported, - ignored
 
 ### Feature vs Build Method
 
@@ -31,7 +31,7 @@
 | EntityFactory   | 0.8.0 | N/A |   ✓    |   ✓   |
 | CDM             | 0.6.0 |  ✓  |   ✓    |   ✓   |
 
-? unknown, ✓ supported, - not supported
+✓ supported
 
 **Note:** CLI tool only handles bytecode, the entity factories are created during
 compilation.
