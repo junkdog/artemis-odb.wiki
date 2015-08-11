@@ -15,7 +15,7 @@ Only the artemis core module is required.
 
 ### Feature vs Platform
 
-|                 |  ver  | j/a | gwt | ios |
+|                 |  ver  | desktop/android | gwt | ios |
 |-----------------|-------|-----|-----|-----|
 | `@Profile`      | 0.7.0 |  ✓  |  -  |  ✓  |
 | `@PooledWeaver` | 0.5.0 |  ✓  |  -  |  ✓  |
