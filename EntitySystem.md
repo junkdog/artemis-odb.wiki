@@ -16,7 +16,7 @@ Implement one of these:
         * [[IntervalEntityProcessingSystem]] - .. with fixed interval.
         * [[DelayedEntityProcessingSystem]] - .. with varied interval.
 
-Register your system with [[World]] using [[WorldConfiguration]].
+Register with [[WorldConfiguration#setSystem|WorldConfiguration]] before passing it to [[World]].
 
 ### Good to know
 
