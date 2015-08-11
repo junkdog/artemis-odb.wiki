@@ -1,4 +1,4 @@
-Entities consist of a set of related [[components|Component]].
+Entities are distinct containers of related [[components|Component]].
 
 ### Create Entity
 
