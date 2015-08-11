@@ -36,9 +36,9 @@
 **Note:** CLI tool only handles bytecode, the entity factories are created during
 compilation.
 
-Only the artemis core module is required.
-
 ### Modules
+
+Only the core module is required.
 
 | Module | Provides|
 |--------|-------|
