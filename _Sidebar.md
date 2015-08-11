@@ -2,7 +2,7 @@
 - **[[What is Artemis-odb?|About]]**
   * [[Introduction to Entity Component Systems|Introduction-to-Entity-Systems]]
   * [[Getting started|GettingStarted]]
-  * [[Platform Support|Module-Overview]]
+  * [[Platform support|Module-Overview]]
 - **Basic**
   * [[World]]
   * [[Entity]]
