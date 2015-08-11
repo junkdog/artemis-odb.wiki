@@ -10,7 +10,7 @@ Utility methods can be implemented as either managers or [[Base entity systems|B
 
 ### How?
 
-#### Implement
+Implement one of these:
 
   * [[BaseSystem]] - Blank, invoked by `world.process()`
     * [[EntitySystem]] - Subscribe to [[matching entities|Aspect]].
@@ -18,9 +18,7 @@ Utility methods can be implemented as either managers or [[Base entity systems|B
         * [[IntervalEntityProcessingSystem]] - .. with fixed interval.
         * [[DelayedEntityProcessingSystem]] - .. with varied interval.
 
-#### Register
-
-See [[World]] how to register systems.
+Register your system with [[World]] using [[WorldConfiguration]].
 
 ### Good to know
 
