@@ -1,4 +1,4 @@
-A system is typically an implementation that iteratively operates on a family of entities or just contains general game logic.
+A system is typically encapsulate a bit of game logic, typically operating on a family of entities. 
 
 #### When?
 
