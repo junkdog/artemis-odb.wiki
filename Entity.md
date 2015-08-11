@@ -1,8 +1,10 @@
-In artemis-odb, an Entity wraps a set of related components, and provides helper methods for component and entity management.
+Entities consist of a set of related components, and provide helper methods for component and entity management.
 
-You cannot customize entities directly, extend the functionality by means of custom [[components|Component]].
+Extend entities by means of custom [[components|Component]].
 
-### Creating
+### Create Entity
+
+#### Builder
 
 ```java
  Entity myEntity = new EntityBuilder(world)
@@ -12,43 +14,37 @@ You cannot customize entities directly, extend the functionality by means of cus
  .build();
 ```
 
-alternatively:
-- use [[EntityFactory]] - Fast, clean and convenient. For fixed composition entities. Requires some setup.
-- use [[Archetype]] - Fastest, low level, no support for parameterized components. 
-- Call `world.createEntity().edit()`
-
-### Components post creation
-
-#### Adding
+#### Manual
 
 ```java
-  Flaming flaming = entity.edit().create(Flaming.class);
+    Entity chicken = world.createEntity();
+    EntityEdit chickenEdit = chicken.edit();
+    chickenEdit.add(new Pos(10,10));
+    chickenEdit.add(Anim.class).name = "Chicken;
+```
+
+#### Advanced
+
+- [[Archetype]] - Fastest, low level, no parameterized components. 
+- [[Entity Factory|EntityFactory]] - Fast, clean and convenient. For fixed composition entities. Requires some setup.
+
+### Edit Entity
+
+#### by class
+
+```java
+  EntityEdit chickenEdit = entity.edit();
+  Flaming flaming = chickenEdit.create(Flaming.class);
   flaming.strength = 500;
+  chickenEdit.remove(Freezing.class);
 ```
 
-User managed components are possible but discouraged: ```entity.edit().add(new Flaming(500))```
+[[Entity Transmuters|Entity Transmuter]] allow for high performance edits.
 
-#### Removing
+#### by instance
 
 ```java
-  entity.edit().remove(Flaming.class);
+entity.edit().add(new Flaming(500))
 ```
 
-#### Entity Transmuters
-
-Fastest way of changing entity component compositions. Primarily useful when
-bootstrapping entities over several different managers/systems or when
-dealing with many entities at the same time (lightweight particle systems etc).
-
-```java
-
-// initialize to a field
-this.transmuter = new EntityTransmuterFactory(world)
-			.add(Sprite.class)
-			.add(Renderable.class)
-			.remove(AssetReference.class)
-			.build();
-
-// apply transformation to entity
-this.transmuter.transmute(entity);
-```
+Discouraged for games that may require pooling or packing!
