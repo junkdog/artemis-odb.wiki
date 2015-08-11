@@ -11,7 +11,7 @@ If you need to serve or organize objects and assets (components, entities, fonts
 Implement one of these:
 
   * [[BaseSystem]] - Blank, invoked by `world.process()`
-    * [[EntitySystem]] - Subscribe to [[matching entities|Aspect]].
+    * [[EntitySystem|EntitySystemClass]] - Subscribe to [[matching entities|Aspect]].
       * [[EntityProcessingSystem]] - Run operation on [[matching entities|Aspect]].
         * [[IntervalEntityProcessingSystem]] - .. with fixed interval.
         * [[DelayedEntityProcessingSystem]] - .. with varied interval.
