@@ -1,4 +1,4 @@
-A system is typically an implementation that iteratively operates on a group of entities that share common components (typically [[EntityProcessingSystem]]), or just general game logic (typically [[VoidEntitySystem]]).
+A system is typically an implementation that iteratively operates on a family of entities or just contains general game logic.
 
 #### When?
 
