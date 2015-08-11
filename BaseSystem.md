@@ -2,7 +2,7 @@ This system has an empty aspect so it processes no entities, but it still gets i
 
 #### <a id="ExecutionFlow"></a>Execution flow
 
-Upon calling ```world.process()```, your systems are processed in sequence. Override the following methods in your VoidEntitySystem to integrate your game logic.
+Upon calling ```world.process()```, your systems are processed in sequence. Override the following methods to integrate your game logic.
 
 * ```Initialize()``` - Manually initialize your system. (Use [[@Wire]] instead!)
 * ```processSystem()``` - Called once per cycle.
