@@ -24,6 +24,7 @@ Only the artemis core module is required.
 | EntityFactory   | 0.8.0 |  ✓  |  ✓  |  ✓  |
 | CDM             | 0.6.0 |  ✓  |  ✓  |  ✓  |
 | Multi-World     | 0.6.5 |  ✓  |  ✓  |  ✓  |
+| Json Serialization | 0.11.0 |  ✓  |  -  |  untested |
 
 ? unknown, ✓ supported, - not supported
 
