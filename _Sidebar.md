@@ -2,37 +2,30 @@
 - **[[What is Artemis-odb?|About]]**
   * [[Introduction to Entity Component Systems|Introduction-to-Entity-Systems]]
   * [[Getting started with artemis-odb|GettingStarted]]
-- **The Basics**
+- **Basics**
   * [[World]]
   * [[Entity]]
-    * [[Component]]
-    * [[EntityFactory]]
-    * [[Archetype]]
-  * [[EntitySystem]]
+  * [[Component]]
+  * [[System|EntitySystem]]
     * [[Aspect]]
     * [[ComponentMapper]] 
-  * [[Manager]]
+  * [[Manager|Manager]]
   * [[Dependency Injection|@Wire]]
-    * [[Customized injection]]
-- **Bytecode weaving**
-  * [[Introduction to weaving|Bytecode-weaving]]
-  * [[Getting started with weaving|Weave Automation]]
-  * [[Hotspot Optimization]]
-  * [[Struct Emulation|Packed-Weaver]]
-  * [[Component Pooling|@PooledWeaver]]
+- **Advanced**
+  * Performant Creation
+    * [[EntityFactory]]
+    * [[Archetype]]
+  * Bytecode weaving
+    * [[Introduction to weaving|Bytecode-weaving]]
+    * [[Getting started with weaving|Weave Automation]]
+    * [[Hotspot Optimization]]
+    * [[Struct Emulation|Packed-Weaver]]
+    * [[Component Pooling|@PooledWeaver]]
   * [[System Profiling|@Profile]]
+  * [[Customized injection]]
 - **Tooling**
   * [[Component Dependency Matrix]]
   * [[Command Line Tool]]
-- **Managers**
-  * [[ComponentManager]]
-  * [[EntityManager]]
-  * [[AspectSubscriptionManager]]
-  * [[GroupManager]]
-  * [[PlayerManager]]
-  * [[TagManager]]
-  * [[TeamManager]]
-  * [[UUidEntityManager]]
 - **Systems**
   * [[VoidEntitySystem]]
   * [[EntityProcessingSystem]]
