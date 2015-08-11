@@ -19,6 +19,8 @@ If you have an active process you need to model, or If you need to step over ent
    * **[[EntityManager]]**: Entity lifecycle and composition
    * **[[AspectSubscriptionManager]]**: Active [[Aspect]] matching entity subscription lists.
 
+Register with [[WorldConfiguration#setManager|WorldConfiguration]] before passing it to [[World]].
+
 ### <a id="Events"></a>Events
 
 Managers are informed of entity lifecycle changes in the [[world]]. `added()`, `changed()`, `deleted()`.
