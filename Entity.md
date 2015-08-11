@@ -1,6 +1,4 @@
-Entities consist of a set of related components, and provide helper methods for component and entity management.
-
-Extend entities by means of custom [[components|Component]].
+Entities consist of a set of related [[components|Component]].
 
 ### Create Entity
 
