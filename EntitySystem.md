@@ -22,17 +22,29 @@ Utility methods can be implemented as either managers or [[Base entity systems|B
 
 See [[World]] how to register systems.
 
-### Details
+### Good to know
 
 #### Order of operation
 
-Your registered systems are called in the order you added them to the world.
+Your registered systems are called in the order added to [[WorldConfiguration]].
 
 #### <a id="InterSystemCommunication"></a>Inter-system communication
 
-Systems can communicate with other systems. Retrieve other systems via [[@Wire]]. You can define whatever methods you deem necessary for inter-system communication.
+Systems can access other systems. Simply expose methods and use [[@Wire]].
 
-Manually initialize aspects of your system by overriding the Initialize method.
+#### Initializing your system
+
+Override `#Initialize()` to initialize your system, not your constructor. Initialize is called after dependency injection.
+
+```java
+class MySystem extends BaseSystem {
+   @Override 
+   public Initialize() 
+   {
+      // custom initialization.
+   }
+}
+```
 
 #### Skip processing
 
@@ -40,4 +52,4 @@ Override ```checkProcessing``` to return false if you want to skip the system du
 
 #### <a id="Events"></a>Entity notifications
 
-You can override added and removed methods in each system. There you will be notified about entities that were either added into or removed from the system.
+You can override `added` and `removed` methods in each system. There you will be notified about entity changes.
