@@ -38,6 +38,8 @@ compilation.
 
 Only the artemis core module is required.
 
+### Modules
+
 | Module | Provides|
 |--------|-------|
 | **artemis** | [[Core functionality.|GettingStarted]] |
