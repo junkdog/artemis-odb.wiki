@@ -1,44 +1,32 @@
 A system is typically an implementation that iteratively operates on a group of entities that share common components (typically [[EntityProcessingSystem]]), or just general game logic (typically [[VoidEntitySystem]]).
 
-#### Available systems
+#### When?
 
-Artemis provides several abstract classes to base your Systems on.
-  * [[VoidEntitySystem]] - Game logic that does not require entity matching.
-  * [[EntityProcessingSystem]] - Process entities matching [[aspect]] each tick.
-  * [[IntervalEntityProcessingSystem]] - Process entities matching [[aspect]] at fixed ms interval.
-  * [[DelayedEntityProcessingSystem]] - Process entities matching [[aspect]] at varied ms interval.
+For an active process you need to model, or stepping over entities that match a certain [[profile|Aspect]], implement an [[EntityProcessingSystem]], `EntitySystem`, or any of the other systems.
 
-#### When to use entity systems
+If you need to serve or organize objects and assets (components, entities, fonts, graphics, sounds), use [[managers|Manager]] instead. 
 
-If you have an active process you need to model, or If you need to step over entities that match a certain [[component profile|Aspect]], implement it as an [[EntityProcessingSystem]], [[VoidEntitySystem]], or any of the other systems.
+Utility methods can be implemented as either managers or [[Base entity systems|BaseSystem]].
 
-If you need to serve or organize objects and assets (components, entities, fonts, graphics, sounds) for Systems, use [[managers|Manager]] instead. 
+### How?
 
-Utility methods can be implemented as either managers or [[void entity systems|VoidEntitySystem]].
+#### Implement
 
-#### Initialize systems
+  * [[BaseSystem]] - Blank, invoked by `world.process()`
+    * [[EntitySystem]] - Subscribe to [[matching entities|Aspect]].
+      * [[EntityProcessingSystem]] - Run operation on [[matching entities|Aspect]].
+        * [[IntervalEntityProcessingSystem]] - .. with fixed interval.
+        * [[DelayedEntityProcessingSystem]] - .. with varied interval.
 
-```java
-world = new World(new WorldConfiguration()
-		.setSystem(new MyCustomSystem1())
-..
-		.setSystem(new MyCustomSystemN()));
-```
+#### Register
 
-#### Update loop
+See [[World]] how to register systems.
 
-Your registered systems are called in whatever order you added them to the world each time you run:
+### Details
 
-```java
-world.setDelta(float delta)
-world.process()
-```
+#### Order of operation
 
-#### Entity events
-
-Systems are never immediately informed of created, altered or removed entities. Instead the change is delayed until `World#process()` is called, or just before the next system runs. Entity state changed performed inside `EntitySystem#begin` won't be reflect in the current system until the next time it's processed.
-
-Prior to `0.7.0`, a call to `Entity#changedInWorld()` or `Entity#addToWorld()` is required to update all the system entity subscription lists. In `0.7.0`, calling `Entity#edit()` schedules this update automatically.
+Your registered systems are called in the order you added them to the world.
 
 #### <a id="InterSystemCommunication"></a>Inter-system communication
 
@@ -46,9 +34,9 @@ Systems can communicate with other systems. Retrieve other systems via [[@Wire]]
 
 Manually initialize aspects of your system by overriding the Initialize method.
 
-#### Suspending processing
+#### Skip processing
 
-Override ```checkProcessing``` to return false if you want to suspend system processing.
+Override ```checkProcessing``` to return false if you want to skip the system during processing.
 
 #### <a id="Events"></a>Entity notifications
 
