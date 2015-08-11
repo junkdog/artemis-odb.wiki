@@ -2,7 +2,10 @@
 - **[[What is Artemis-odb?|About]]**
   * [[Introduction to Entity Component Systems|Introduction-to-Entity-Systems]]
   * [[Getting started with artemis-odb|GettingStarted]]
-- **Basics**
+    * [[Module overview|Module-Overview]]
+    * [[Browser|GWT]]
+    * [[iOS]]
+- **Basic**
   * [[World]]
   * [[Entity]]
   * [[Component]]
@@ -24,17 +27,11 @@
     * [[Component Pooling|@PooledWeaver]]
   * [[System Profiling|@Profile]]
   * [[Customized injection]]
-- **Tooling**
-  * [[Component Dependency Matrix]]
-  * [[Command Line Tool]]
-- **Framework Support**
-  * [[GWT HTML5 with LibGDX or PlayN|GWT]]
-  * [[iOS]]
-- **Artemis Extensions and Libraries**
-  * [[Module overview|Module-Overview]]
+- **Extensions and Libraries**
+  * **[[Game Gallery]]**
+  * **[[Component Dependency Matrix]]**
   * [artemis-odb-contrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
+  * [[Command Line Tool]]
 - **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.11.0/)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
-- **[[Game Gallery]]**
-- **[[Tips and Tricks]]**
-
+  **[[Tips and Tricks]]**
