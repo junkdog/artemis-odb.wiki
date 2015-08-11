@@ -1,9 +1,9 @@
 ### Supported Platforms
 
-    * [[GWT/HTML5|GWT]]
-    * [[iOS|iOS]]
-    * [[Desktop|GettingStarted]]
-    * [[Android|GettingStarted]]
+* [[Desktop|GettingStarted]]
+* [[Android|GettingStarted]]
+* Browser via [[GWT|GWT]]
+* [[iOS|iOS]] via RoboVM
 
 ### Feature vs Platform
 
