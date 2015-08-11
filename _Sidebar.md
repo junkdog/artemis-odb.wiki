@@ -1,10 +1,10 @@
 - **[[Home]]**
 - **[[What is Artemis-odb?|About]]**
   * [[Introduction to Entity Component Systems|Introduction-to-Entity-Systems]]
-  * [[Getting started with artemis-odb|GettingStarted]]
+  * [[Getting started|GettingStarted]]
+    * [[GWT/HTML5|GWT]]
+    * [[iOS|iOS]]
     * [[Module overview|Module-Overview]]
-    * [[Browser|GWT]]
-    * [[iOS]]
 - **Basic**
   * [[World]]
   * [[Entity]]
