@@ -1,6 +1,6 @@
 Entities are distinct containers of related [[components|Component]].
 
-### Create Entity
+### Creating
 
 #### Builder
 
@@ -26,7 +26,7 @@ Entities are distinct containers of related [[components|Component]].
 - [[Archetype]] - Fastest, low level, no parameterized components. 
 - [[Entity Factory|EntityFactory]] - Fast, clean and convenient. For fixed composition entities. Requires some setup.
 
-### Edit Entity
+### Editing
 
 #### by class
 
