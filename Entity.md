@@ -37,7 +37,7 @@ entity.edit().add(new Flaming(500))
 
 Discouraged for games that may require pooling or packing!
 
-### Details
+### Good to know
 
 #### Delayed Subscriptions
 
