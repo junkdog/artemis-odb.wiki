@@ -1,4 +1,4 @@
-A system is typically encapsulate a bit of game logic, typically operating on a family of entities. 
+Systems encapsulate game logic, typically operating on a family of entities.
 
 #### When?
 
