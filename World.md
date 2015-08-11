@@ -1,6 +1,6 @@
 ```World``` is an isolated container for your [[entities|Entity]], [[systems|EntitySystem]], [[components|Component]] and [[managers|Manager]].
 
-### Getting started
+### Instance
 
 ```java
 WorldConfiguration config = new WorldConfiguration()
@@ -13,7 +13,7 @@ See [[WorldConfiguration]]
 
 Upon world instantiation, all systems and managers initialized and injected. Instance entities and assets via your systems and managers.
 
-### Processing a world
+### Process
 
 Call the following piece of code each update tick.
 
