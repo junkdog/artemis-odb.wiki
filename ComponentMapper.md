@@ -1,6 +1,4 @@
-### Component Mappers
-
-Component mappers provide the fastest way to access entities’ components. 
+Provide the fastest way to access entities’ components from [[Systems|System]]. 
 
 ### Example
 
@@ -8,7 +6,7 @@ Component mappers provide the fastest way to access entities’ components.
 @Wire
 public class MySystem extends ... {
 
-ComponentMapper<Position> positionMapper;
+     ComponentMapper<Position> positionMapper;
 ```
 (The [[@Wire]] annotation will inject mappers and systems into the system at runtime).
 
@@ -18,11 +16,13 @@ Given an Entity e, you can now get the desired component using:
 Position position = positionMapper.get(e);
 ```
 
-### Why mappers?
+### Why?
 
 Although you can retrieve components using the getComponent method of the Entity class, you should NOT do this while processing entities continuously, as using component mappers is a faster way of doing it.
 
-### Obtaining manually
+### Good to know
+
+#### Instance manually
 
 You can retrieve component mappers from the world instance as well:
 
@@ -36,7 +36,7 @@ or from the ComponentMapper class directly:
 ComponentMapper<Position> positionMapper = ComponentMapper.getFor(Position.class, world);
 ```
 
-### IntellIJ IDEA ComponentMapper trick.
+#### Type less with IntellIJ IDEA 
 
 If you are using IntellIJ you can avoid a lot of typing! Create a live template called 'cm' with the following contents:
 ```protected ComponentMapper<$ELEMENT_TYPE$> m$ELEMENT_TYPE$$END$;```
