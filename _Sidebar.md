@@ -13,16 +13,16 @@
   * [[Manager|Manager]]
   * [[Dependency Injection|@Wire]]
 - **Advanced**
-  * Performance tricks
+  * Boost Performance
+    * [[Pooling|@PooledWeaver]]
     * [[Archetype]]
     * [[Entity Factory|EntityFactory]]
     * [[Entity Transmuter|Entity Transmuter]]
+    * [[Hotspot Optimization]]
   * Bytecode weaving
     * [[Introduction to weaving|Bytecode-weaving]]
     * [[Getting started with weaving|Weave Automation]]
-    * [[Hotspot Optimization]]
     * [[Struct Emulation|Packed-Weaver]]
-    * [[Component Pooling|@PooledWeaver]]
   * [[System Profiling|@Profile]]
   * [[Customized injection]]
 - **Extensions and Libraries**
