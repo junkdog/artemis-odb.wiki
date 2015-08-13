@@ -1,4 +1,4 @@
-This system has an no aspect ant therefore processes no entities, but it still gets invoked. You can use this system if you need to execute some game logic and not have to concern yourself about aspects or entities.
+This system has an no aspect and therefore processes no entities, but it still gets invoked. You can use this system if you need to execute some game logic and not have to concern yourself about aspects or entities.
 
 #### <a id="ExecutionFlow"></a>Execution flow
 
