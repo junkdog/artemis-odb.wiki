@@ -48,4 +48,4 @@ Override ```checkProcessing``` to return false if you want to skip the system du
 
 #### <a id="Events"></a>Entity notifications
 
-You can override `inserted` and `removed` methods in each system. There you will be notified about entity changes. See [[EntitySystem]] and derived classes.
+You can override `inserted` and `removed` methods in [[EntitySystem]] and derived classes. There you will be notified about entity changes.
