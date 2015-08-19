@@ -7,7 +7,7 @@
   * [[World]]
   * [[Entity]]
   * [[Component]]
-  * [[System|EntitySystem]]
+  * [[System]]
     * [[Aspect]]
     * [[ComponentMapper]] 
   * [[Manager|Manager]]
