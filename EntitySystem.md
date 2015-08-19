@@ -30,12 +30,12 @@ Systems can access other systems. Simply expose methods and use [[@Wire]].
 
 #### Initializing your system
 
-Override `#Initialize()` to initialize your system, not your constructor. Initialize is called after dependency injection.
+Override `#initialize()` to initialize your system, not your constructor. Initialize is called after dependency injection.
 
 ```java
 class MySystem extends BaseSystem {
    @Override 
-   public Initialize() 
+   public initialize() 
    {
       // custom initialization.
    }
