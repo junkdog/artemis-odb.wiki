@@ -8,7 +8,7 @@ Your implementation is responsible for tracking the entity cooldowns. After the 
 @Wire
 class ExampleSystem extends DelayedEntityProcessingSystem {
 
-     ComponentManager<Animation> mAnim;
+     ComponentMapper<Animation> mAnim;
 
      /** 
       * Decrease entity timer by accumulatedDelta. 
