@@ -135,6 +135,10 @@ Ludum Dare entry.
 
 - [site](http://pewn.de/game/8568-Shooter-Reloaded/)
 
+#### Pogue by Wicht
+[[http://ludumdare.com/compo/wp-content/compo2//479518/8372-shot0-1440367461.png-eq-900-500.jpg|width=450px]]
+- [site](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=8372)
+
 #### Online-Multiplayer (no source)
 - [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
 
