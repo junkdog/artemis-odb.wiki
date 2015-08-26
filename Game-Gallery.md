@@ -139,6 +139,12 @@ Ludum Dare entry.
 [[http://ludumdare.com/compo/wp-content/compo2//479518/8372-shot0-1440367461.png-eq-900-500.jpg|width=450px]]
 - [site](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=8372)
 
+#### Minion Factorium by @DaanVanYperen
+[[http://ludumdare.com/compo/wp-content/compo2/479518/22396-shot1-1440377941.png]]
+- [source](https://github.com/DaanVanYperen/odb-minion-factorium)
+- [play](http://www.mostlyoriginal.net/games/minionfactorium/html/)
+- [ludum dare site](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=22396)
+
 #### Online-Multiplayer (no source)
 - [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
 
