@@ -114,7 +114,7 @@ He is not prepared to see what he will find. <br/>
 [[http://i.imgur.com/2AP6msh.png|width=450px]] 
 
 Influence strategy game.
-- [github](https://github.com//ShapeOfThingsThatWere)
+- [github](https://github.com/guillaume-alvarez/ShapeOfThingsThatWere)
 
 #### Spike Quest by @chrizel
 [[http://i.imgur.com/fDEuorD.png|width=450px]]
