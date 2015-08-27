@@ -10,6 +10,8 @@ Entities are distinct containers of related [[components|Component]].
      .build();
 ```
 
+`EntityBuilder` adds the new entity to the `world` for you.
+
 #### Or
 
 - [[Archetype]] - Fastest, low level, no parameterized components. 
