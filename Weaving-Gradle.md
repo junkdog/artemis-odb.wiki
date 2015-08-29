@@ -3,6 +3,8 @@
 
 ### Basics
 
+**Weaving and factories might not work with older versions of Gradle! Use a recent version**
+
 Gradle is a bit more involved. It operates in place on .class files, you will have to hook the `weave` task somewhere in your build process. See next chapter for a concrete example.
 
 1. Add plugin dependency to your build script `classpath "net.onedaybeard.artemis:artemis-odb-gradle-plugin:0.11.4"`.
