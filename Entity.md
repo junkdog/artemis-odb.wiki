@@ -10,12 +10,12 @@ Entities are distinct containers of related [[components|Component]].
      .build();
 ```
 
-`EntityBuilder` adds the new entity to the `world` for you.
+`EntityBuilder` adds the new entity to the `world` for you. Not ideal for pooling.
 
 #### Or
 
 - [[Archetype]] - Fastest, low level, no parameterized components. 
-- [[Entity Factory|EntityFactory]] - Fast, clean and convenient. For fixed composition entities. Requires some setup.
+- [[Entity Factory|EntityFactory]] - Fast, clean and convenient. For fixed composition entities. Requires some setup. Best choice for parameterizing pooled components.
 - Edit created entity - Fast, bit verbose. see below.
 
 ### Editing
