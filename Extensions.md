@@ -24,7 +24,10 @@ Simple gui toolkit for lwjgl or playn videogames, with artemis-odb support
 
 ### Other initiatives
 
-#### Radial | 2D game framework 
+#### Radial 
+
+2D game framework.
+
 - [github](https://github.com/jwang47/radial)
 
 #### HelixEngine 
