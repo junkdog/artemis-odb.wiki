@@ -43,14 +43,14 @@ Include `artemis-odb-serializer-json` module in your gradle/maven configuration.
 
 #### Load from file
 
-```
+```java
      final InputStream is = AnyClass.class.getResourceAsStream("level.json");
      manager.load(is, SaveFileFormat.class);
 ```
 
 #### Save to string
 
-```
+```java
      final StringWriter writer = new StringWriter();
      manager.save(writer, new SaveFileFormat(entities));
      String json = writer.toString();
@@ -58,7 +58,7 @@ Include `artemis-odb-serializer-json` module in your gradle/maven configuration.
 
 #### Save to file
 
-```
+```java
      final PrintWriter writer = new PrintWriter("level.json", "UTF-8");
      manager.save(writer, new SaveFileFormat(entities));
      writer.close();
