@@ -24,6 +24,7 @@
       * [[Struct Emulation|Packed-Weaver]]
   * [[System Profiling|@Profile]]
   * [[Customized injection]]
+  * [[Json-Serialization]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
