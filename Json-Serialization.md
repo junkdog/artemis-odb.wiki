@@ -11,7 +11,7 @@ Will serialize:
 - Tags
 - Groups
 
-### Referencing entities.
+### Referencing entities
 
 Valid methods of referencing entities:
 
