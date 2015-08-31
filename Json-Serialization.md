@@ -33,6 +33,8 @@ This feature is new and subject to change. Currently does not support GWT!
 
 #### Save to string
 
+`entities` is an IntBag defining the scope of the save operation.
+
 ```java
      final StringWriter writer = new StringWriter();
      manager.save(writer, new SaveFileFormat(entities));
@@ -40,6 +42,7 @@ This feature is new and subject to change. Currently does not support GWT!
 ```
 
 #### Save to file
+
 
 ```java
      final PrintWriter writer = new PrintWriter("level.json", "UTF-8");
