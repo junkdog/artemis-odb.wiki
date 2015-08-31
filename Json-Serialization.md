@@ -15,7 +15,7 @@ Will serialize:
 
 Valid methods of referencing entities:
 
-```
+```java
 public class Parent extends Component  {
 
     public Entity entity;
