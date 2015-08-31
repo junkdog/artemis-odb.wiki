@@ -2,14 +2,15 @@ Allows (de)serializing entities and components easily. Currently a Json backend 
 
 This feature is new and subject to change. Currently does not support GWT!
 
-### Support
+### Data types
 
 Will serialize:
-- Primitive types
+- Primitives
 - Strings
 - Entity references
-- Tags
-- Groups
+- Manager state
+  - Tags
+  - Groups
 
 ### Referencing entities
 
