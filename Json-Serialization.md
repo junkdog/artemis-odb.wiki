@@ -33,8 +33,8 @@ public class Parent extends Component  {
 
 #### Configure project for (de)serialization
 
-Include `artemis-odb-serializer-json` module in your gradle/maven configuration.
-
+1. Include `artemis-odb-serializer-json` module in your gradle/maven configuration.
+1. Add the required manager and configure a backend: 
 ```java
      final WorldSerializationManager worldSerializationManager
                = new WorldSerializationManager();
