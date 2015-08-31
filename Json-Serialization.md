@@ -35,7 +35,8 @@ public class Parent extends Component  {
 Include `artemis-odb-serializer-json` module in your gradle/maven configuration.
 
 ```java
-     final WorldSerializationManager worldSerializationManager = new WorldSerializationManager();
+     final WorldSerializationManager worldSerializationManager
+               = new WorldSerializationManager();
      new World(new WorldConfiguration().setManager(manager));
      worldSerializationManager.setSerializer(new JsonArtemisSerializer(world))
 ```
@@ -43,7 +44,7 @@ Include `artemis-odb-serializer-json` module in your gradle/maven configuration.
 #### Load from file
 
 ```
-     final InputStream is = EntityReferencesTest.class.getResourceAsStream("level.json");
+     final InputStream is = AnyClass.class.getResourceAsStream("level.json");
      manager.load(is, SaveFileFormat.class);
 ```
 
