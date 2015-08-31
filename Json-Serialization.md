@@ -2,9 +2,8 @@ Allows (de)serializing entities and components easily. Currently a Json backend 
 
 This feature is new and subject to change. Currently does not support GWT!
 
-### Data types
+### Supported data types
 
-Will serialize:
 - Primitives
 - Strings
 - Entity references
@@ -12,23 +11,6 @@ Will serialize:
   - Tags
   - Groups
 
-### Referencing entities
-
-Valid methods of referencing entities:
-
-```java
-public class Parent extends Component  {
-
-    public Entity entity;
-    public Bag<Entity> entities;
-
-    @EntityId 
-    public int parentId;
-
-    @EntityId 
-    public IntBag entityIds = new IntBag();  
-}
-```
 ### How to
 
 #### Configure project for (de)serialization
@@ -63,4 +45,22 @@ public class Parent extends Component  {
      final PrintWriter writer = new PrintWriter("level.json", "UTF-8");
      manager.save(writer, new SaveFileFormat(entities));
      writer.close();
+```
+
+#### Reference entities
+
+Valid methods of referencing entities:
+
+```java
+public class Parent extends Component  {
+
+    public Entity entity;
+    public Bag<Entity> entities;
+
+    @EntityId 
+    public int parentId;
+
+    @EntityId 
+    public IntBag entityIds = new IntBag();  
+}
 ```
