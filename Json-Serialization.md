@@ -39,7 +39,7 @@ This feature is new and subject to change. Currently does not support GWT!
      String json = writer.toString();
 ```
 
-`entities` is an IntBag defining the scope of the save operation.
+`entities` is an IntBag with entity IDs defining the scope of the save operation.
 
 #### Save to file
 
