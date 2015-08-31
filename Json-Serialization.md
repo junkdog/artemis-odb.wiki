@@ -33,13 +33,13 @@ This feature is new and subject to change. Currently does not support GWT!
 
 #### Save to string
 
-`entities` is an IntBag defining the scope of the save operation.
-
 ```java
      final StringWriter writer = new StringWriter();
      manager.save(writer, new SaveFileFormat(entities));
      String json = writer.toString();
 ```
+
+`entities` is an IntBag defining the scope of the save operation.
 
 #### Save to file
 
