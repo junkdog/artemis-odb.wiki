@@ -1,4 +1,4 @@
-Allows (de)serializing entities and components easily.
+Allows (de)serializing entities and components easily. Currently a Json backend is provided.
 
 This feature is new and subject to change. Currently does not support GWT!
 
