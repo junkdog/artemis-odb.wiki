@@ -4,11 +4,30 @@ This feature is new and subject to change. Currently does not support GWT!
 
 ### Support
 
-Native support for:
+Will serialize:
+- Primitive types
+- Strings
+- Entity references
 - Tags
 - Groups
-- Entity references in components [[@EntityId]]
 
+### Referencing entities.
+
+Valid methods of referencing entities:
+
+```
+public class Parent extends Component  {
+
+    public Entity entity;
+    public Bag<Entity> entities;
+
+    @EntityId 
+    public int parentId;
+
+    @EntityId 
+    public IntBag entityIds = new IntBag();  
+}
+```
 ### How to
 
 #### Configure project for (de)serialization
