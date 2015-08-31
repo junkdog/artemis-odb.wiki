@@ -26,9 +26,7 @@
   * [[Customized injection]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
-  * **[[Component Dependency Matrix]]**
-  * [artemis-odb-contrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
-  * [[Command Line Tool]]
+  * **[[Tools and Frameworks|Extensions]]**
 - **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.11.4/)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
 - **[[Tips and Tricks]]**
