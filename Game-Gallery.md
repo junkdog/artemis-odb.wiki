@@ -149,9 +149,17 @@ Ludum Dare entry.
 [[http://puu.sh/9LbMw/0276ff86e7.png|width=450px]]
 - [source](https://github.com/rtroncoso/MobClient)
 
-#### roguelike prototype
+#### taloonerrl
 [[http://i.imgur.com/aZIBzzD.png|width=450px]]
+
+roguelike prototype.
 - [source](https://github.com/davidbecker/taloonerrl)
+
+#### KingdomWar
+[[http://i.imgur.com/am2ZyX0.png|width=450px]]
+
+Free cross platform turn-based tactical RPG
+- [source](https://github.com/epayet/KingdomWar)
 
 #### Online-Multiplayer (no source)
 - [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
