@@ -145,6 +145,10 @@ Ludum Dare entry.
 - [play](http://www.mostlyoriginal.net/games/minionfactorium/html/)
 - [ludum dare site](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=22396)
 
+#### MMORPG Argentum Online client
+[[http://puu.sh/9LbMw/0276ff86e7.png|width=450px]]
+- [source](https://github.com/rtroncoso/MobClient)
+
 #### Online-Multiplayer (no source)
 - [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
 
