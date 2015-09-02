@@ -18,6 +18,14 @@ Visual Entity Tracker for artemis-odb.
 Open source 2D game level editor
 - [video](https://www.youtube.com/watch?v=5NfgmLn7_k8)
 
+#### mini2Dx
+
+[[http://mini2dx.org/wp-content/themes/mini2Dx/images/logo.png|width=450px]]
+
+A high-level 2D game development API for LibGDX.
+- [site](http://mini2dx.org/)
+- [github](https://github.com/mini2Dx/mini2Dx)
+
 #### jnuit 
 Simple gui toolkit for lwjgl or playn videogames, with artemis-odb support 
 - [github](https://github.com/devnewton/jnuit) |
