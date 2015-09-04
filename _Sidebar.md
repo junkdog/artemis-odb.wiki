@@ -28,6 +28,6 @@
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
-- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.11.4/)**
+- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/0.12.0/)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
 - **[[Tips and Tricks]]**
