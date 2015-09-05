@@ -1,4 +1,4 @@
-Allows (de)serializing entities and components easily. 
+Makes saving and loading entities and components easy! 
 This feature is new and subject to change.
 
 - See [[libgdx-JSON]] if you use LibGDX or target GWT/HTML.
