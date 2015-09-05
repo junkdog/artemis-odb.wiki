@@ -1,4 +1,4 @@
-Makes saving and loading entities and components easy! 
+Makes saving and loading entities easy! 
 
 This feature is new and subject to change.
 
