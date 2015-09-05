@@ -6,11 +6,11 @@ Provides serialization for all platforms.
 
 #### When?
 
-The module is the recommended serializer when using LibGDX. It is the only serializer with GWT/HTML support.
+The module is the recommended serializer when using LibGDX. It is the only serializer with browser (GWT/HTML) support.
 
 #### Warning
 
-The GWT target typically requires some effort to get working and can be really hard to debug. Not recommended for beginners.
+The GWT target typically requires some effort to get working and can be hard to debug. Not recommended for beginners. Still, use of this module is recommended if you plan to target browsers in the future.
 
 This module uses exclusively gdx provided gwt reflection, NOT the odb provided gwt reflection! Make absolutely certain you register all your components and related types with the right reflection cache, or you will spend hours debugging! When in doubt, register them for both reflection helpers.
 
