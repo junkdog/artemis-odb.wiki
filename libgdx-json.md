@@ -35,9 +35,9 @@ private String subscriptionToJson(EntitySubscription subscription) {
 #### to local storage
 
 ```java
-   final EntitySubscription allEntities = world.getManager(AspectSubscriptionManager.class).get(Aspect.all());
+final EntitySubscription allEntities = 					world.getManager(AspectSubscriptionManager.class).get(Aspect.all());
 
-   try {
+try {
 	final StringWriter writer = new StringWriter();
 	final SaveFileFormat save = new SaveFileFormat(allEntities.getEntities());
 	world.getManager(WorldSerializationManager.class).save(writer, save);
@@ -45,9 +45,9 @@ private String subscriptionToJson(EntitySubscription subscription) {
 	final Preferences preferences = Gdx.app.getPreferences("MyGame");
 	preferences.putString("MyStateId", writer.toString());
 	preferences.flush();
-   } catch (Exception e) {
+} catch (Exception e) {
 	Gdx.app.error("MyGame", "Save Failed", e);
-   }  
+}  
 ```
 
 **Local storage has a quota in most browsers!** [Article about local storage quota](http://www.html5rocks.com/en/tutorials/offline/quota-research/)
@@ -55,12 +55,12 @@ private String subscriptionToJson(EntitySubscription subscription) {
 #### from local storage
 
 ```java
-	try {
-		final Preferences preferences = Gdx.app.getPreferences("MyGame")
-		final String json = preferences.getString("MyStateId");
-		final ByteArrayInputStream is = new ByteArrayInputStream(json.getBytes("UTF-8"));
-		world.getManager(WorldSerializationManager.class).load(is,SaveFileFormat.class);
-	} catch (Exception e) {
-		Gdx.app.error("MyGame", "Load Failed", e);
-	}
+try {
+	final Preferences preferences = Gdx.app.getPreferences("MyGame")
+	final String json = preferences.getString("MyStateId");
+	final ByteArrayInputStream is = new ByteArrayInputStream(json.getBytes("UTF-8"));
+	world.getManager(WorldSerializationManager.class).load(is,SaveFileFormat.class);
+} catch (Exception e) {
+	Gdx.app.error("MyGame", "Load Failed", e);
+}
 ```
