@@ -10,9 +10,9 @@ The module is the recommended serializer when using LibGDX. It is the only seria
 
 #### Warning
 
-This module uses exclusively gdx provided gwt reflection, NOT the odb provided gwt reflection! Make absolutely certain you register all your components and related types with the right reflection cache, or you will spend hours debugging! When in doubt, register them for both reflection helpers.
+The GWT target typically requires some effort to get working and can be really hard to debug. Not recommended for beginners.
 
-The GWT target typically requires some effort to get working and can be really hard to debug.
+This module uses exclusively gdx provided gwt reflection, NOT the odb provided gwt reflection! Make absolutely certain you register all your components and related types with the right reflection cache, or you will spend hours debugging! When in doubt, register them for both reflection helpers.
 
 #### How?
 
