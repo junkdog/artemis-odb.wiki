@@ -2,8 +2,6 @@
 
 Provides serialization for all platforms.
 
-**Draft, Page + feature is under construction!**
-
 #### When?
 
 The module is the recommended serializer when using LibGDX. It is the only serializer with browser (GWT/HTML) support.
