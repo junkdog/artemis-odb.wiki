@@ -35,7 +35,7 @@ private String subscriptionToJson(EntitySubscription subscription) {
 #### to local storage
 
 ```java
-final EntitySubscription allEntities = 					world.getManager(AspectSubscriptionManager.class).get(Aspect.all());
+final EntitySubscription allEntities = world.getManager(AspectSubscriptionManager.class).get(Aspect.all());
 
 try {
 	final StringWriter writer = new StringWriter();
