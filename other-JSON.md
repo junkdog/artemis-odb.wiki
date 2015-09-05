@@ -1,3 +1,7 @@
+#### When?
+
+The module is the recommended serializer when you do not (want to) use LibGDX and you do not plan to support GWT/HTML. It has no extra benefit over the LibGDX serializer.
+
 ### How to
 
 #### Configure project for (de)serialization
