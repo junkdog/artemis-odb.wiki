@@ -1,12 +1,3 @@
-### Supported data types
-
-- Primitives
-- Strings
-- Entity references
-- Manager state
-  - Tags
-  - Groups
-
 ### How to
 
 #### Configure project for (de)serialization
