@@ -54,7 +54,7 @@ private String subscriptionToJson(EntitySubscription subscription) {
 
 #### from local storage
 
-```
+```java
 	try {
 		final Preferences preferences = Gdx.app.getPreferences("MyGame")
 		final String json = preferences.getString("MyStateId");
