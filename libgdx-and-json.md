@@ -18,10 +18,10 @@ This module uses exclusively gdx provided gwt reflection, NOT the odb provided g
 
 Assumes Gradle LibGDX project.
 
-1. Add 'compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:0.13.0"' to your core module.
-1. Add 'compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:0.13.0:sources"' to your html module.
-1. Register all classes in 'GdxDefinition.gwt.xml' with 'gdx.reflect.include' 
-    '<extend-configuration-property name="gdx.reflect.include" value="net.mypackage.components"/>'
+1. Add ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:0.13.0"``` to your core module.
+1. Add ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:0.13.0:sources"``` to your html module.
+1. Register all classes in `GdxDefinition.gwt.xml` with `gdx.reflect.include` 
+    `<extend-configuration-property name="gdx.reflect.include" value="net.mypackage.components"/`'
 
 #### to Json String
 
