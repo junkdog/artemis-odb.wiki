@@ -1,4 +1,6 @@
-Valid methods of referencing entities compatible with serialization:
+### Examples
+
+Serialization compatible entity references:
 
 ```java
 public class Parent extends Component  {
