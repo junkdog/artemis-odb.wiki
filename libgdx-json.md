@@ -19,7 +19,7 @@ Assumes Gradle LibGDX project with working GWT configuration.
 1. Add ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:0.13.0"``` to your core module.
 1. Add ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:0.13.0:sources"``` to your html module.
 1. Register all classes (or parent packages) in `GdxDefinition.gwt.xml`, example: 
-    `<extend-configuration-property name="gdx.reflect.include" value="net.mypackage.components"/`'
+    `<extend-configuration-property name="gdx.reflect.include" value="net.mypackage.components"/>'
 
 #### to Json String
 
