@@ -56,7 +56,7 @@ private String subscriptionToJson(EntitySubscription subscription) {
 
 ```
 	try {
-                final Preferences preferences = Gdx.app.getPreferences("MyGame")
+		final Preferences preferences = Gdx.app.getPreferences("MyGame")
 		final String json = preferences.getString("MyStateId");
 		final ByteArrayInputStream is = new ByteArrayInputStream(json.getBytes("UTF-8"));
 		world.getManager(WorldSerializationManager.class).load(is,SaveFileFormat.class);
