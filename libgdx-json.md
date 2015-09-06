@@ -10,7 +10,7 @@ The module is the recommended serializer when using LibGDX. It is the only seria
 
 The GWT target typically requires some effort to get working and can be hard to debug. Not recommended for beginners. Still, use of this module is recommended if you plan to target browsers in the future.
 
-This module exclusively depends on gdx gwt reflection cache, NOT odb gwt reflection cache! Make absolutely certain you register all your components and related types with the right reflection cache, or you will spend hours debugging! When in doubt, register them for both reflection helpers. See step 3 below.
+This module depends on BOTH gdx and odb gwt reflection caches! Make absolutely certain you register all your components and related types with both reflection caches, or you will spend hours debugging! See step 3 below.
 
 #### Setup
 
@@ -20,6 +20,7 @@ Assumes Gradle LibGDX project with working GWT configuration.
 1. Add ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:0.13.0:sources"``` to your html module.
 1. Register all classes (or parent packages) in `GdxDefinition.gwt.xml`, example: 
     ```<extend-configuration-property name="gdx.reflect.include" value="net.mypackage.components"/>```
+    ```<extend-configuration-property name="artemis.reflect.include" value="net.mypackage.components"/>```
 
 #### to Json String
 
