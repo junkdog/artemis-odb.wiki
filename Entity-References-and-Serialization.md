@@ -1,3 +1,5 @@
+Entity references can be safely serialized. This feature is only for serialization, and does not protect your references from dangling when entities go out of scope.
+
 ### Examples
 
 Serialization compatible entity references:
