@@ -16,7 +16,8 @@ Visual Entity Tracker for artemis-odb.
 [[http://img.youtube.com/vi/5NfgmLn7_k8/0.jpg|width=450px]]
 
 Open source 2D game level editor
-- [video](https://www.youtube.com/watch?v=5NfgmLn7_k8)
+- [site](http://vis.kotcrab.com/)
+- [github](https://github.com/kotcrab/VisEditor)
 
 #### mini2Dx
 
