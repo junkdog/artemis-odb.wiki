@@ -12,7 +12,7 @@ buildscript {
         jcenter()
     }
     dependencies {
-        classpath "net.onedaybeard.artemis:artemis-odb-gradle-plugin:0.12.0"
+        classpath "net.onedaybeard.artemis:artemis-odb-gradle-plugin:0.12.1"
     }
 }
 ```
