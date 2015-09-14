@@ -16,11 +16,11 @@
 | EntityFactory   | 0.8.0 |  ✓  |  ✓  |  ✓  |
 | CDM             | 0.6.0 |  ✓  |  ✓  |  ✓  |
 | Multi-World     | 0.6.5 |  ✓  |  ✓  |  ✓  |
-| Json Serialization | 0.11.0 |  ✓  |  x 1) |  ✓ |
+| Json Serialization | 0.11.0* |  ✓  |  ✓ |  ✓ |
 
 ? unknown, ✓ supported, X not supported, - ignored
 
-1) GWT support is WIP.
+*) GWT support was added in 0.13.0
 
 ### Feature vs Build Method
 
