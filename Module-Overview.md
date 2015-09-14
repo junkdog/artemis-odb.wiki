@@ -45,6 +45,7 @@ Only the core module is required.
 | Module | Provides|
 |--------|-------|
 | **artemis** | [[Core functionality.|GettingStarted]] |
+| **artemis-debug** | [[Core functionality.|GettingStarted]] with extra runtime assertions |
 | **artemis-gwt** | [[Web platform support.|https://github.com/junkdog/artemis-odb/wiki/GWT]] |
 |**artemis-maven** | [[Maven matrix and weaver support|Weave-Automation]]. |
 |**artemis-gradle**| [[Gradle matrix and weaver support|Weave-Automation]]. |
