@@ -20,7 +20,7 @@
 
 ? unknown, ✓ supported, X not supported, - ignored
 
-*) GWT support was added in 0.13.0
+*) GWT support was added in 0.13.1
 
 ### Feature vs Build Method
 
