@@ -2,6 +2,8 @@
 
 Entity factories offer a simple, but efficient method for creating entities with a predefined component composition. Each factory is backed by an Archetype instance, ensuring fast insertion into Entity Systems.
 
+Note: This API is experimental and prone to change in the future.
+
 #### Using
 
 After [[enabling the annotation processor|Annotation Processor]], you can use Entity Factories. 
