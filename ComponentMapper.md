@@ -1,4 +1,5 @@
-Provide the fastest way to access entities’ components from [[Systems|System]]. 
+Provide the high performance component access and mutation from within a [[System|System]]. 
+
 
 ### Example
 
