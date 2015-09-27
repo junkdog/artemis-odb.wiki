@@ -16,6 +16,14 @@ Given an Entity e, you can now get the desired component using:
 Position position = positionMapper.get(e);
 ```
 
+### Adding/removing components
+
+- `#create(entity)` Creates component, or returns existing.
+- `#remove(entity)` Removes component, does nothing when already removed.
+- `#set(entity, boolean)` Toggle components, useful for tag components.
+
+Uses [Transmuters](https://github.com/junkdog/artemis-odb/wiki/Entity) behind the scenes.
+
 ### Why?
 
 Although you can retrieve components using the getComponent method of the Entity class, you should NOT do this while processing entities continuously, as using component mappers is a faster way of doing it.
