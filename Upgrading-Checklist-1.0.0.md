@@ -15,7 +15,7 @@ Sit closer to the metal.  Significant performance benefit. Slightly more verbose
 | `extends EntitySystem` |  `extend BaseEntitySystem` |
 | `extends EntityProcessingSystem` |  `extend IteratingSystem` |
 
-#### Interacting entities.
+#### Entities
 
 | Before | After | 
 |--------|-------|
@@ -25,6 +25,7 @@ Sit closer to the metal.  Significant performance benefit. Slightly more verbose
 | `Entity#deleteFromWorld()` | `world.deleteEntity(e)` |
 | `Entity#edit()` | `world.edit(e)` |
 | `Entity#isEnabled()`, `Entity#enable()`, `Entity#disable()` | see _Migrate disabled entities_ below |
+| `Entity#getUuid()`  | See _Migrate UUID_ below |
 
 #### Migrate System with `Entity` support
 
