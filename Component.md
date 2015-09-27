@@ -51,4 +51,4 @@ mPosition.set(myEntity,false); // remove (if exists)
 
 ### Pooling
 
-Do you target platforms that suffer from garbage collection freezes? [[pool|Component-Types]] your components! 
+Does your target platform suffer from garbage collection freezes? [[pool|Component-Types]] your components! 
