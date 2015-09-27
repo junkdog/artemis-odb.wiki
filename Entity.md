@@ -1,43 +1,22 @@
-Entities are distinct containers of related [[components|Component]].
+Entities are containers of related [[components|Component]].
 
-### Creating
-
-```java
- Entity myEntity = new EntityBuilder(world)
-     .with(new Pos(10,10), new Anim("Chicken"))
-     .tag("boss")
-     .group("enemies")
-     .build();
-```
-
-`EntityBuilder` adds the new entity to the `world` for you. Not ideal for pooling.
-
-#### Or
-
-- [[Archetype]] - Fastest, low level, no parameterized components. 
-- [[Entity Factory|EntityFactory]] - Fast, clean and convenient. For fixed composition entities. Requires some setup. Best choice for parameterizing pooled components.
-- Edit created entity - Fast, bit verbose. see below.
-
-### Editing
-
-#### classes
+### Create
 
 ```java
-  EntityEdit chickenEdit = entity.edit();
-  Flaming flaming = chickenEdit.create(Flaming.class);
-  flaming.strength = 500;
-  chickenEdit.remove(Freezing.class);
+int e = world.create();
 ```
 
-[[Entity Transmuters|Entity Transmuter]] allow for high performance edits.
+In artemis-odb, entities are represented by an `int` for performance reasons. For convenience, `Entity` class is also supported.
 
-#### instances
+### Delete
 
 ```java
-entity.edit().add(new Flaming(500))
+world.delete(e);
 ```
 
-Discouraged for games that may require pooling or packing!
+### Change
+
+See [[Components]]
 
 ### Good to know
 
