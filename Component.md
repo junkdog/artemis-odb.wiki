@@ -9,8 +9,6 @@ public class Health extends Component {
 
 See [[Component best practices]].
 
-### Working with components
-
 Components are added/fetched and removed from entities using component mappers. [[Component mappers|ComponentMapper]] are high performance component accessors and mutators. 
 
 In these example we use `ComponentMapper<Position> mPosition;`
