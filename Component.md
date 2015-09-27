@@ -1,22 +1,11 @@
 Components are pure data classes with optionally some helper methods. 
 
-### Example components
-
-```java
-public class Position extends Component {
-    public Vector2 xy = new Vector2();
-}
-```
+### Example
 
 ```java
 public class Health extends Component {
-
     public int health;
     public int damage;
-
-    public String[] deathSfxId;
-    public String[] damageSfxId;
-    public String woundParticle;
 }
 ```
 
