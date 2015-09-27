@@ -1,18 +1,10 @@
 Components are pure data classes with optionally some helper methods. 
 
-#### Example Components
-
-All components extend the Component class, which the framework relies on to differentiate them from other classes.
+### Example components
 
 ```java
 public class Position extends Component {
-    public float x;
-    public float y;
-
-    public Position(float x, float y) {
-        this.x = x;
-        this.y = y;
-    }
+    public Vector2 xy = new Vector2();
 }
 ```
 
@@ -25,29 +17,50 @@ public class Health extends Component {
     public String[] deathSfxId;
     public String[] damageSfxId;
     public String woundParticle;
-
-    public Health(int health) {
-        this.health = health;
-    }
 }
 ```
 
-### Using components
+See [[Component best practices]].
 
-see [[Entity]] how to add and remove components to entities.
+### Working with components
 
-### Performant Components
+Components are added/fetched and removed from entities using component mappers. [[Component mappers|ComponentMapper]] are high performance component accessors and mutators. 
 
-Components can be [[pooled|Component-Types]] for performance critical environments.
+In these example we use `ComponentMapper<Pos> mPos;`
 
-#### Best Practices
+#### Add / Get
 
-* Small and focused components are easier to reuse.
+Adds component to entity, or returns pre-existing.
 
-> The advantage of having lightweight components is that it's usually more apparent what a system does by inspecting which components are included by the aspect. If I see a Position component, I know for certain that the system acts on coordinates. Otoh, a Sprite component - containing stuff like rotation, scaling, position, texture, alpha-modulation, size and whatnot - is much harder to tell at a glance what data the system specifically acts on.
+```java
+Pos pos = mPos.create(myEntity);
+```
 
-* Place game logic into [[entity systems|EntitySystem]] and [[managers|Manager]], never in Components.
-* Avoid referencing assets and entities directly.
-  * Entity references will go stale and cause bugs! Safely refer to entities via identifiers like [[uuid|UuidEntityManager]], [[tag|TagManager]] or [[group|GroupManager]]. 
-  * Don't refer to assets directly, but use an identifier for easy persistence. Use [[managers|Manager]] to serve assets to your systems.
-* Strive for `Serializable` components. It will make a move to persistence or networking a lot easier.
+#### Remove
+
+Removes component from entity, does nothing if it lacks given component.
+
+```java
+Pos pos = mPos.remove(myEntity);
+```
+
+#### Check
+
+Returns `true` if part of entity composition.
+
+```java
+  if ( mPos.has(myEntity) ) { .. }
+```
+
+#### Toggle
+
+Toggle component. Especially useful for empty tagging components (example: `Flaming` `Invisible` etc).
+
+```java
+     mPos.set(myEntity,true); // add (if missing)
+     mPos.set(myEntity,false); // remove (if missing)
+```
+
+### Pooling
+
+Do you target platforms that suffer from garbage collection freezes? [[pool|Component-Types]] your components! 
