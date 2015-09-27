@@ -46,5 +46,5 @@ ComponentMapper<Position> positionMapper = ComponentMapper.getFor(Position.class
 
 #### Further Reading
 
-- [[IntellIJ Live Template for Component Mapper]] - Save time!
+- [[IntellIJ Live Template for ComponentMapper]] - Save time!
 
