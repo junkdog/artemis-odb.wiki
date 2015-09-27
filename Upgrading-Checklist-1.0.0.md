@@ -1,8 +1,8 @@
 WIP
 
-### Introduction
+### Upgrading from older versions to odb `1.0.0`
 
-1.0.0 is a major release, with substantial changes to API. Porting is not exceptionally hard. If you get stuck hop on [gitter](https://gitter.im/junkdog/artemis-odb) for help.
+1.0.0 is a major release, with substantial changes to API. Porting is not exceptionally difficult. If you get stuck hop on [gitter](https://gitter.im/junkdog/artemis-odb) for help.
 
 ### Entity changes
 
@@ -70,8 +70,13 @@ Implement a `Disabled` component and `Aspect.exclude()` from relevant systems. C
 
 Using Aspects makes entity behavior more predictable, more granular and easily serializable.
 
+### Dependency Injection changes `@Wire`
+
+You can remove `@Wire` from all your systems and managers, except for non-artemis dependencies. By convention, `@Wire(injectInherited=true)` is now implied on all systems and managers. `@SkipWire` to suppress, `@Wire` to customize.  
+
 #### Other changes
 
 | Before | After | 
 |--------|-------|
 | `extends VoidEntitySystem` | `extends BaseSystem` | 
+
