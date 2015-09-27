@@ -31,7 +31,7 @@ Sit closer to the metal.  Significant performance benefit. Slightly more verbose
 
 Convenience. 
 
-| Before | After | 
+| Before (0.10+) | After | 
 |--------|-------|
 | `#inserted(int entityId)` | `#inserted(Entity entity)` |
 | `#removed(int entityId)` | `#removed(Entity entity)` |
