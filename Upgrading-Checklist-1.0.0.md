@@ -17,17 +17,23 @@ Sit closer to the metal.  Significant performance benefit. Slightly more verbose
 
 API accepts both `Entity` as `int` parameters where applicable.
 
-#### Entities
+#### Entity
 
 | Before | After | 
 |--------|-------|
 | `Entity#getComponent(c)` | `ComponentMapper#get(e)` or `ComponentMapper#getSafe(e[,fallback])` |
 | `Entity#setComponent(c)` | `ComponentMapper#create(e)` or `ComponentMapper#set(e,toggle)` |
 | `Entity#removeComponent(c)` | `ComponentMapper#remove(e)` |
-| `Entity#deleteFromWorld()` | `world.deleteEntity(e)` |
+| `Entity#deleteFromWorld()` | `world.delete(e)` |
 | `Entity#edit()` | `world.edit(e)` |
 | `Entity#isEnabled()`, `Entity#enable()`, `Entity#disable()` | see _Migrate disabled entities_ below |
 | `Entity#getUuid()`  | See _Migrate UUID_ below |
+
+#### World
+
+| Before | After | 
+|--------|-------|
+| `World.deleteEntity(e)` | `world.delete(e)` |
 
 #### Migrate System with `Entity` support
 
