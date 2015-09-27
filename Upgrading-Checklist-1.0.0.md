@@ -2,7 +2,7 @@ WIP
 
 ### 
 
-1.0.0 is a major release, with substantial changes to API. 
+1.0.0 is a major release, with substantial changes to API. Porting is not exceptionally hard. If you get stuck help hop on [gitter](https://gitter.im/junkdog/artemis-odb).
  
 1.0.0 brings back entity references by popular request. You can now choose between entity references or entity `int` identifiers. You can mix and match as required.
 
@@ -13,6 +13,7 @@ Sit closer to the metal.  Significant performance benefit. Slightly more verbose
 | Before | After | 
 |--------|-------|
 | `extends EntitySystem` |  `extend BaseEntitySystem` |
+| `extends EntityProcessingSystem` |  `extend IteratingSystem` |
 
 #### Migrate System with `Entity` support
 
@@ -25,6 +26,7 @@ Convenience.
 
 #### Migrate Manager
 
-Extending `Manager` is now supported but discouraged. When possible, port any implementations to `IterationSystem` using `Aspect.all()` or `BaseSystem`. 
+Managers have been merged with the System hierarchy. Register your managers with `world#setSystem(manager)`.
 
-Register your manager with `world#setSystem(manager)`
+`Manager` is now supported but discouraged. When possible, port any implementations to `BaseEntitySystem` using `Aspect.all()` or `BaseSystem`.
+
