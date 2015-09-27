@@ -15,7 +15,7 @@ Sit closer to the metal.  Significant performance benefit. Slightly more verbose
 | `extends EntitySystem` |  `extend BaseEntitySystem` |
 | `extends EntityProcessingSystem` |  `extend IteratingSystem` |
 
-#### Interacting with `int` entities.
+#### Interacting entities.
 
 | Before | After | 
 |--------|-------|
@@ -24,6 +24,7 @@ Sit closer to the metal.  Significant performance benefit. Slightly more verbose
 | `Entity#removeComponent(c)` | `ComponentMapper#remove(e)` |
 | `Entity#deleteFromWorld()` | `world.deleteEntity(e)` |
 | `Entity#edit()` | `world.edit(e)` |
+| `Entity#isEnabled()`, `Entity#enable()`, `Entity#disable()` | see _Migrate disabled entities_ below |
 
 #### Migrate System with `Entity` support
 
