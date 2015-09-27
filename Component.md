@@ -23,6 +23,7 @@ Adds component to entity, or returns pre-existing.
 
 ```java
 Pos pos = mPos.create(myEntity);
+pos.x = 10;
 ```
 
 #### Remove
