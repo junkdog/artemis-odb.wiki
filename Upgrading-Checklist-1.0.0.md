@@ -8,12 +8,22 @@ WIP
 
 #### Migrate System with `int` support
 
-Sit closer to the metal.  Significant performance benefit. Slightly more verbose. Use this if not certain.
+Sit closer to the metal.  Significant performance benefit. Slightly more verbose. Use this if not certain. 
 
 | Before | After | 
 |--------|-------|
 | `extends EntitySystem` |  `extend BaseEntitySystem` |
 | `extends EntityProcessingSystem` |  `extend IteratingSystem` |
+
+#### Interacting with `int` entities.
+
+| Before | After | 
+|--------|-------|
+| `Entity#getComponent(c)` | `ComponentMapper#get(e)` or `ComponentMapper#getSafe(e[,fallback])` |
+| `Entity#setComponent(c)` | `ComponentMapper#create(e)` or `ComponentMapper#set(e,toggle)` |
+| `Entity#removeComponent(c)` | `ComponentMapper#remove(e)` |
+| `Entity#deleteFromWorld()` | `world.deleteEntity(e)` |
+| `Entity#edit()` | `world.edit(e)` |
 
 #### Migrate System with `Entity` support
 
