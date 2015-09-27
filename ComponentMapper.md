@@ -1,4 +1,4 @@
-Provide the high performance component access and mutation from within a [[System|System]].  
+Provide high performance component access and mutation from within a [[System|System]].  
 
 ### Creating
 
