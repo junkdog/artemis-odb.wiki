@@ -15,6 +15,8 @@ Sit closer to the metal.  Significant performance benefit. Slightly more verbose
 | `extends EntitySystem` |  `extend BaseEntitySystem` |
 | `extends EntityProcessingSystem` |  `extend IteratingSystem` |
 
+API accepts both `Entity` as `int` parameters where applicable.
+
 #### Entities
 
 | Before | After | 
