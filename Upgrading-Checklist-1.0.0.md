@@ -56,7 +56,7 @@ Managers have been merged with the System hierarchy. Register your managers with
 `Manager` is supported but discouraged. When possible, port any implementations to `BaseEntitySystem` using 
 `Aspect.all()` or `BaseSystem`.
 
-**`Manager#changed(int entityId)` is no longer available as it was rarely used.** Let us know what you used it for!
+`Manager#changed(int entityId)` is no longer available as it was rarely used. Let us know what you used it for!
 
 #### Migrate UUID
 
