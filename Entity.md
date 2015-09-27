@@ -14,7 +14,7 @@ In artemis-odb, entities are represented by an `int` for performance reasons. Fo
 world.delete(e);
 ```
 
-### Change entity composition
+### Change components
 
 See [[Components|Component]]
 
