@@ -1,8 +1,7 @@
 ## Weaving off-heap faux structs with `@PackedWeaver`
 
-*Note that the current implementation doesn't offer any noteworthy performance gains over
-plain or pooled components - optimizing packed components is scheduled for a post 0.11.0 release.*
-
+*Experimental. The current implementation doesn't offer any performance gains over plain or pooled 
+components. Avoid using this feature for now!*
 
 #### At a glance
 
