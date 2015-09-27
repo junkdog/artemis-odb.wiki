@@ -27,7 +27,7 @@ position.x = 10;
 Removes component from entity, does nothing if it lacks given component.
 
 ```java
-Position position = mPosition.remove(myEntity);
+mPosition.remove(myEntity);
 ```
 
 #### Check
