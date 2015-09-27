@@ -1,6 +1,6 @@
 Entities are containers of related [[components|Component]].
 
-### Create
+### Create entity
 
 ```java
 int e = world.create();
@@ -8,13 +8,13 @@ int e = world.create();
 
 In artemis-odb, entities are represented by an `int` for performance reasons. For convenience, `Entity` class is also supported.
 
-### Delete
+### Delete entity
 
 ```java
 world.delete(e);
 ```
 
-### Change
+### Change entity composition
 
 See [[Components|Component]]
 
