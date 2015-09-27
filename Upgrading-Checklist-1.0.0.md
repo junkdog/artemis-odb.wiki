@@ -72,7 +72,7 @@ Using Aspects makes entity behavior more predictable, more granular and easily s
 
 ### Dependency Injection changes `@Wire`
 
-You can remove `@Wire` from all your systems and managers, except for non-artemis dependencies. By convention, `@Wire(injectInherited=true)` is now implied on all systems and managers. `@SkipWire` to suppress, `@Wire` to customize.  
+You can remove `@Wire` from all your systems and managers, except for non-artemis dependencies. By convention, `@Wire(injectInherited=true)` is now implied on all systems and managers. `@SkipWire` to suppress, `@Wire` to customize. Remove `@Mapper` altogether.
 
 #### Other changes
 
