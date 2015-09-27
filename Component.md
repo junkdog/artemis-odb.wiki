@@ -38,7 +38,7 @@ see [[Entity]] how to add and remove components to entities.
 
 ### Performant Components
 
-Components can be [[packed|Component-Types]] into memory, or [[pooled|Component-Types]], depending on your needs.
+Components can be [[pooled|Component-Types]] for performance critical environments.
 
 #### Best Practices
 
