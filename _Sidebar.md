@@ -25,6 +25,7 @@
   * [[System Profiling|@Profile]]
   * [[Customized injection]]
   * [[Json-Serialization]]
+  * [[Writing Plugins]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
