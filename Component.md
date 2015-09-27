@@ -1,7 +1,5 @@
 Components are pure data classes with optionally some helper methods. 
 
-### Example
-
 ```java
 public class Health extends Component {
     public int health;
