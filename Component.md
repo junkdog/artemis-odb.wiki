@@ -22,6 +22,8 @@ Position position = mPosition.create(myEntity);
 position.x = 10;
 ```
 
+Alternatively see `#get(myEntity)` and `getSafe(myEntity[,default])`.
+
 #### Remove
 
 Removes component from entity, does nothing if it lacks given component.
