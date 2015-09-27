@@ -38,7 +38,7 @@ Convenience.
 
 #### Flyweight
 
-The concept of flyweights have been dropped completely as it was too error prone. Use `world#getEntity(id)` if needed. For performance use `int` entity systems.
+Error prone flyweights are no more! Use `world#getEntity(id)` to obtain entity references. For performance use `int` entity systems.
 
 #### Migrate Manager
 
