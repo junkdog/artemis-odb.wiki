@@ -40,7 +40,7 @@ Convenience.
 
 #### Flyweight
 
-Error prone flyweights are no more! Use `world#getEntity(id)` to obtain entity references. For performance use `int` entity systems.
+Error prone flyweights are no more! API accepts both Entity as int parameters where applicable. Where needed you can obtain an entity reference via `world#getEntity(id)`. Migrate to `int` entity systems where performance is critical.
 
 #### Migrate Manager
 
