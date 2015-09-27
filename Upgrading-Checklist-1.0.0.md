@@ -57,3 +57,9 @@ UUID is supported but discouraged due to performance. UUID convenience methods h
 Implement a `Disabled` component and `Aspect.exclude()` from relevant systems. Component Mappers provide easy control over component toggling. 
 
 Using Aspects makes entity behavior more predictable, more granular and easily serializable.
+
+#### Other
+
+| Before | After | 
+|--------|-------|
+| `extends VoidEntitySystem` | `extends BaseSystem` | 
