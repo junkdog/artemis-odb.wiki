@@ -1,6 +1,6 @@
 ```World``` is an isolated container for your [[entities|Entity]], [[systems|EntitySystem]], [[components|Component]] and [[managers|Manager]].
 
-### Instance
+### Creating World
 
 ```java
 WorldConfiguration config = new WorldConfigurationBuilder()
