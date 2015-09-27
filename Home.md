@@ -19,6 +19,7 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 - [[Game Gallery]]
 
 ## Upgrading
+- **[[1.0.0 upgrade instructions|Upgrading Checklist 1.0.0]]**
 - **[[0.11 upgrade instructions|Upgrading Checklist 0.11]]**
 - **[[0.10 upgrade instructions|Upgrading Checklist 0.10]]**
 - **[[0.7 upgrade instructions|Upgrading Checklist]]**
