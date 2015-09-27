@@ -13,7 +13,7 @@ see [[Component]] how to add/remove/get components with the mapper.
 
 ### Good to know
 
-Component Mappers use very fast [Transmuters](https://github.com/junkdog/artemis-odb/wiki/Entity) behind the scenes.
+Component Mappers use very fast [Transmuter] behind the scenes.
 
 #### Further Reading
 
