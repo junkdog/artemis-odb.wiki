@@ -33,6 +33,7 @@ API accepts both `Entity` as `int` parameters where applicable.
 
 | Before | After | 
 |--------|-------|
+| `World.createEntity(e)` | `world.create()` |
 | `World.deleteEntity(e)` | `world.delete(e)` |
 
 #### Migrate System with `Entity` support
