@@ -13,6 +13,8 @@ WorldConfiguration config = new WorldConfigurationBuilder()
    .build();
 ```
 
+see [[WorldConfiguration]]
+
 ### Order
 
 Order of addition is preserved, but can be overridden.<br/>
