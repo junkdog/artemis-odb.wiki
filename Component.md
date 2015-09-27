@@ -11,7 +11,7 @@ See [[Component best practices]].
 
 Components are added/fetched and removed from entities using [[Component mappers|ComponentMapper]].
 
-In these example we use `ComponentMapper<Position> mPosition;`
+In these examples we use `ComponentMapper<Position> mPosition;`
 
 #### Add / Get
 
