@@ -3,19 +3,25 @@
 ### Instance
 
 ```java
-WorldConfiguration config = new WorldConfiguration()
-		.setManager(new MyManager())
-		.setSystem(new MySystem());
+WorldConfiguration config = new WorldConfigurationBuilder()
+	.dependsOn(MyPlugin.class)
+	.with(
+		new MyManagerA(),
+		new MyManagerB(),
+		new MySystemA(),
+		new MySystemB(),
+	).build();
+
 World world = new World(config);
 ```
 
-See [[WorldConfiguration]]
+See [[WorldConfigurationBuilder]]
 
 Upon world instantiation, all systems and managers initialized and injected. Instance entities and assets via your systems and managers.
 
-### Process
+### Processing World
 
-Call the following piece of code each update tick.
+Call the following piece of code each frame to .
 
 ```java
 world.setDelta(delta);
