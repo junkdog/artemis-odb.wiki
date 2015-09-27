@@ -39,7 +39,7 @@ Position position = mPosition.remove(myEntity);
 Returns `true` if part of entity composition.
 
 ```java
-  if ( mPosition.has(myEntity) ) { .. }
+if ( mPosition.has(myEntity) ) { .. }
 ```
 
 #### Toggle
@@ -47,8 +47,8 @@ Returns `true` if part of entity composition.
 Toggle component. Especially useful for empty tagging components (example: `Flaming` `Invisible` etc).
 
 ```java
-     mPosition.set(myEntity,true); // add (if missing)
-     mPosition.set(myEntity,false); // remove (if exists)
+mPosition.set(myEntity,true); // add (if missing)
+mPosition.set(myEntity,false); // remove (if exists)
 ```
 
 ### Pooling
