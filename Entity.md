@@ -16,7 +16,7 @@ world.delete(e);
 
 ### Change
 
-See [[Components]]
+See [[Components|Component]]
 
 ### Good to know
 
