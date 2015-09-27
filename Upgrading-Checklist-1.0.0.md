@@ -2,7 +2,7 @@ WIP
 
 ### 
 
-1.0.0 is a major release, with substantial changes to API. Porting is not exceptionally hard. If you get stuck help hop on [gitter](https://gitter.im/junkdog/artemis-odb).
+1.0.0 is a major release, with substantial changes to API. Porting is not exceptionally hard. If you get stuck hop on [gitter](https://gitter.im/junkdog/artemis-odb) for help.
  
 1.0.0 brings back entity references by popular request. You can now choose between entity references or entity `int` identifiers. You can mix and match as required.
 
@@ -30,3 +30,12 @@ Managers have been merged with the System hierarchy. Register your managers with
 
 `Manager` is now supported but discouraged. When possible, port any implementations to `BaseEntitySystem` using `Aspect.all()` or `BaseSystem`.
 
+#### Migrate UUID
+
+UUID is supported but discouraged due to performance. UUID convenience methods have been removed from `Entity` and `World`. Interact with UUID via `UuidEntityManager`, or replace with your own unique id solution.
+
+#### Migrate disabled entities
+
+Implement a `Disabled` component and `Aspect.exclude()` from relevant systems. Component Mappers provide easy control over component toggling. 
+
+Using Aspects makes entity behavior more predictable, more granular and easily serializable.
