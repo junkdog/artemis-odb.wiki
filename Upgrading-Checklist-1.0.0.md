@@ -36,6 +36,10 @@ Convenience.
 | `#inserted(int entityId)` | `#inserted(Entity entity)` |
 | `#removed(int entityId)` | `#removed(Entity entity)` |
 
+#### Flyweight
+
+The concept of flyweights have been dropped completely as it was too error prone. Use `world#getEntity(id)` if needed. For performance use `int` entity systems.
+
 #### Migrate Manager
 
 Managers have been merged with the System hierarchy. Register your managers with `world#setSystem(manager)`.
