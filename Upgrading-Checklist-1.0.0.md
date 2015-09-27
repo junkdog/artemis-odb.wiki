@@ -53,7 +53,10 @@ Error prone flyweights are no more! API accepts both Entity as int parameters wh
 
 Managers have been merged with the System hierarchy. Register your managers with `world#setSystem(manager)`.
 
-`Manager` is supported but discouraged. When possible, port any implementations to `BaseEntitySystem` using `Aspect.all()` or `BaseSystem`.
+`Manager` is supported but discouraged. When possible, port any implementations to `BaseEntitySystem` using 
+`Aspect.all()` or `BaseSystem`.
+
+**`Manager#changed(int entityId)` is no longer available as it was rarely used.** Let us know what you used it for!
 
 #### Migrate UUID
 
