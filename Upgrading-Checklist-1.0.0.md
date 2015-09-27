@@ -28,11 +28,11 @@ Convenience.
 
 Managers have been merged with the System hierarchy. Register your managers with `world#setSystem(manager)`.
 
-`Manager` is now supported but discouraged. When possible, port any implementations to `BaseEntitySystem` using `Aspect.all()` or `BaseSystem`.
+`Manager` is supported but discouraged. When possible, port any implementations to `BaseEntitySystem` using `Aspect.all()` or `BaseSystem`.
 
 #### Migrate UUID
 
-UUID is supported but discouraged due to performance. UUID convenience methods have been removed from `Entity` and `World`. Interact with UUID via `UuidEntityManager`, or replace with your own unique id solution.
+UUID is supported but discouraged due to performance. UUID convenience methods have been removed from `Entity` and `World`. `UuidEntityManager` remains. Interact with UUID via `UuidEntityManager`, or replace with your own unique id solution.
 
 #### Migrate disabled entities
 
