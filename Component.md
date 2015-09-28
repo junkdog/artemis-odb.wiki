@@ -1,13 +1,6 @@
 Components are pure data classes with optionally some helper methods. 
 
-```java
-public class Health extends Component {
-    public int health;
-    public int damage;
-}
-```
-
-See [[Component best practices]].
+See [[Component best practices]], [[Example component]].
 
 Components are added/fetched and removed from entities using [[Component mappers|ComponentMapper]].
 
