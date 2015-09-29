@@ -20,11 +20,11 @@
       * [[Hotspot Optimization]]
       * [[System Profiling|@Profile]]
     * [[Entity Transmuter|Entity Transmuter]]
+    * [[Writing Plugins]]
   * Unstable API
     * [[Archetype]]
     * [[Json-Serialization]]
     * [[Customized injection]]
-    * [[Writing Plugins]]
   * Discouraged API
     * [[Entity Factory|EntityFactory]]
     * [[Struct Emulation|Packed-Weaver]]
