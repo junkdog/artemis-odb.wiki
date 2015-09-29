@@ -1,3 +1,3 @@
-This system processes all entities at a fixed interval. Typically used to space out expensive operations over time, like collision checking, AI, physics. 
+Like [[IntervalIteratingSystem]], but uses `Entity` reference instead of `int`. 
 
-If you need individual timers for each entity, use [[DelayedEntityProcessingSystem]] instead.
+This system exists as a convenience for users migrating from other Artemis clones or older versions of Artemis. We recommend using the `int` systems over the `Entity` variants.
