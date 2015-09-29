@@ -1,5 +1,3 @@
-### System types
-
 | Class | Extend when you want to     |
 |-------|-----------------------------|
 | **int** |                       |
