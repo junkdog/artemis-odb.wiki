@@ -18,6 +18,7 @@
       * [[Getting started|Weave Automation]]
       * [[Pooling|@PooledWeaver]]
       * [[Hotspot Optimization]]
+      * [[System Profiling|@Profile]]
     * [[Entity Transmuter|Entity Transmuter]]
     * [[Archetype]]
   * Unstable API
@@ -27,7 +28,6 @@
   * Discouraged API
     * [[Entity Factory|EntityFactory]]
     * [[Struct Emulation|Packed-Weaver]]
-    * [[System Profiling|@Profile]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
