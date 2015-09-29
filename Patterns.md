@@ -1,0 +1,2 @@
+
+- [[Singleton marker-type component]]
