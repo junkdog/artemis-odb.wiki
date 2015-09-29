@@ -1,5 +1,3 @@
-### Usage
-
 Create aspects using `Aspect#all`, `Aspect#one` and `Aspect#empty`.
 
 ```java
@@ -10,11 +8,7 @@ public class MovementSystem extends EntityProcessingSystem {
 }
 ```
 
-Don't `static final` your aspects. There is a known issue in `<= 0.6.6` with recycling Aspects between world instances. See [[#121|https://github.com/junkdog/artemis-odb/issues/121]]
-
-#### Complex conditions
-
-You can compose aspects by using three types of conditions. The first one is the default, the AND conditions, where an entity must possess all of the specified component types.
+#### Match all
 
 The Aspect will require the entity to possess A, B, and C:
 
@@ -22,17 +16,23 @@ The Aspect will require the entity to possess A, B, and C:
 Aspect.all(A, B, C)
 ```
 
+#### Match one
+
 The Aspect will require the entity to possess at least one of X, Y, or Z:
 
 ```java
 Aspect.one(X, Y, Z)
 ```
 
+#### Exclude
+
 The Aspect will require the entity to possess all of A, B, and C but none of U or V:
 
 ```java
 Aspect.all(A, B, C).exclude(U, V)
 ```
+
+#### Combining criteria
 
 Or all entities possessing A, B, and C, one of X, Y, or Z, and none of U or V:
 
