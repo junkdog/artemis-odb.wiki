@@ -6,3 +6,7 @@
 #### Order of operation
 
 Your registered systems are called in the order added to [[WorldConfigurationBuilder]].
+
+#### Skip processing
+
+Override ```checkProcessing``` to return false if you want to skip the system during processing.
