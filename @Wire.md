@@ -1,32 +1,27 @@
-### Injecting Systems, Managers, ComponentMappers
+### Dependency Injecting
 
-The ```@Wire``` annotation injects entity systems and managers during initialization.
+Odb automatically injects the following types into entity systems, during initialization.
 
-#### Eligible injection types
+#### Injected types
 - [[Component mappers|ComponentMapper]]
 - [[Entity systems|EntitySystem]]
 - [[Managers|Manager]]
 - [[Entity factories|EntityFactory]]
 - Or just register [any object](#injecting-non-artemis-dependencies) for injection
 
-
 ```java
-@Wire
 public class MySystem extends ... {
-
     private ComponentMapper<Position> positionMapper;
     private MySlaveSystem mySlaveSystem;
     private TagManager tagManager;
 ```
 
-By default, the @Wire injection does not inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=true)```.
+By default, systems inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=false)```.
 
 By default, if @Wire fails to inject a field - typically because the requested type hasn't been added to the world instance - a `MundaneWireException` is thrown. Override this behavior via ```@Wire(failOnNull=false)```. 
 
-When compiling for GWT, annotation parameters are ignored and injection behavior works as if `@Wire(injectInherited=false, failOnNull=true)` Resolved in `0.7`.
-
 ### Injecting non-artemis dependencies
-`@Wire` also supports injecting of non-artemis objects. Note that you explicitly need to annotate these injection destinations with [[@Wire]], just `@Wire` on the class isn't enough.
+`@Wire` also supports injecting of non-artemis objects. Note that you explicitly need to annotate these injection fields with [[@Wire]].
 
 #### by type
 
@@ -66,22 +61,4 @@ public class MyManager extends Manager
 }
 ```
 
-#### Q: Why do I get reflection errors when using @Wire with GWT?
-A: GWT does not support reflection out of the box. Artemis works around this by using a reflection cache. Extend the cache by adding component and system packages to your ```mygame.gwt.xml```
-```xml
-<extend-configuration-property name="artemis.reflect.include" value="org.mygame.component" />
-<extend-configuration-property name="artemis.reflect.include" value="org.mygame.system" />
-````
-
-#### Q: I added my classes to the reflection cache, and GWT still errors out! What gives?
-A: Artemis does not share the reflection cache with LibGDX, which has its own implementation. You can identify Artemis originating errors via the prefix  'artemis-odb'. Extend the LibGDX cache by adding component and system packages to your  ```mygame.gwt.xml```
-  
-```xml
-<extend-configuration-property name="gdx.reflect.include" value="org.mygame.mypackage" />
-```
-
-#### Q: I added my classes to gdx.reflect.include, why are they still missing from reflection cache?
-
-This can happen when GWT is missing source files, causing all dependents of those source files to become invisible to the reflection cache generator. With LibGDX gradle projects running `gradlew html:dist` will reveal the missing source files.
-
-
+- [[GWT reflection common issues and solutions]]
