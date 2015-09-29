@@ -11,7 +11,7 @@
     * [[types|System types]]
     * [[Aspect]]
     * [[ComponentMapper]] 
-  * [[Dependency Injection|@Wire]]
+    * [[Dependency Injection|@Wire]]
 - **Advanced**
   * Boost Performance
     * [[Archetype]]
