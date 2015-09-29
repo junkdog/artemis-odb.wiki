@@ -4,8 +4,6 @@ Systems encapsulate game logic, typically operating on a family of entities.
 - [[Creating a system]]
 - [[Interaction between systems]]
 
-Register with [[WorldConfiguration#setSystem|WorldConfiguration]] before passing it to [[World]].
-
 ### Good to know
 
 #### Order of operation
