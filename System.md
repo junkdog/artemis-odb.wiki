@@ -1,20 +1,23 @@
 Systems encapsulate game logic, typically operating on a family of entities.
 
-#### When?
+### Creating a `System`
 
-For an active process you need to model, or stepping over entities that match a certain [[profile|Aspect]], implement an [[EntityProcessingSystem]], `EntitySystem`, or any of the other systems.
+Extend one of the following:
 
-If you need to serve or organize objects and assets (components, entities, fonts, graphics, sounds), use [[managers|Manager]] instead. Utility methods can be implemented as either managers or [[Base entity systems|BaseSystem]].
-
-### How?
-
-Implement one of these:
-
-  * [[BaseSystem]] - Blank, invoked by `world.process()`
-    * [[EntitySystem]] - Subscribes to [[matching entities|Aspect]].
-      * [[EntityProcessingSystem]] - Iterates over [[matching entities|Aspect]].
-        * [[IntervalEntityProcessingSystem]] - .. with fixed interval.
-        * [[DelayedEntityProcessingSystem]] - .. with varied interval.
+| Class | Extend when you want to     |
+|-------|-----------------------------|
+| **int** |                       |
+| [[IteratingSystem]] |  Process a subset of entities each tick. |
+| [[BaseEntitySystem]] | Track a subset of entities, write your own sort/iterate yourself. |
+| [[IntervalIteratingSystem]] |  Process a subset of entities every x ticks. |
+| [[DelayedIteratingSystem]] | Track cooldown per entity, processing entity when its timer runs out. |
+| **Entity** |                       |
+| [[EntityProcessingSystem]] |  Process a subset of entities each tick. |
+| [[EntitySystem]] | Track a subset of entities, write your own sort/iterate yourself. |
+| [[IntervalEntityProcessingSystem]] |  Process a subset of entities every x ticks. |
+| [[DelayedEntityProcessingSystem]] | Track cooldown per entity, processing entity when its timer runs out. 
+| **other** |                       |
+| [[BaseSystem]] | A completely customizable system or manager. |
 
 Register with [[WorldConfiguration#setSystem|WorldConfiguration]] before passing it to [[World]].
 
@@ -26,7 +29,15 @@ Your registered systems are called in the order added to [[WorldConfiguration]].
 
 #### <a id="InterSystemCommunication"></a>Inter-system communication
 
-Systems can access other systems. Simply expose methods and use [[@Wire]].
+Systems can access other systems. Like all odb-native types Systems get injected automatically into your `System`. 
+
+```java
+public MySystem extends ... {
+   MyOtherSystem myOtherSystem; // automatically injected.
+}
+```
+
+See [[@Wire]] for details.
 
 #### Initializing your system
 
@@ -46,6 +57,6 @@ class MySystem extends BaseSystem {
 
 Override ```checkProcessing``` to return false if you want to skip the system during processing.
 
-#### <a id="Events"></a>Entity notifications
+#### Entity notifications
 
 You can override `inserted` and `removed` methods in [[EntitySystem]] and derived classes. There you will be notified about entity changes.
