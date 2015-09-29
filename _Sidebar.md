@@ -20,8 +20,8 @@
       * [[Hotspot Optimization]]
       * [[System Profiling|@Profile]]
     * [[Entity Transmuter|Entity Transmuter]]
-    * [[Archetype]]
   * Unstable API
+    * [[Archetype]]
     * [[Json-Serialization]]
     * [[Customized injection]]
     * [[Writing Plugins]]
