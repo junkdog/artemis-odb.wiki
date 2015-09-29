@@ -9,7 +9,7 @@ public class CookieBakingSystem extends IteratingSystem {
 		// match all unbaked cookies.
 	}
 
-	/* ticks for all matching entities. */
+	/* called for each matching entity. */
 	@Override
 	protected void process(int e) {
 		mBaked.create(e); // bake cookie! (adds Bake component if missing)
