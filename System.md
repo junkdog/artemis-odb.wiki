@@ -24,20 +24,6 @@ public MySystem extends ... {
 
 See [[@Wire]] for details.
 
-#### Initializing your system
-
-Override `#initialize()` to initialize your system, not your constructor. Initialize is called after dependency injection.
-
-```java
-class MySystem extends BaseSystem {
-   @Override 
-   public initialize() 
-   {
-      // custom initialization.
-   }
-}
-```
-
 #### Skip processing
 
 Override ```checkProcessing``` to return false if you want to skip the system during processing.
