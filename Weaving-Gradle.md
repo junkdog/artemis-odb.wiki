@@ -25,4 +25,4 @@ weave {
 }
 ```
 
-See https://github.com/DaanVanYperen/libgdx-artemis-quickstart for an example.
+See https://github.com/DaanVanYperen/libgdx-artemis-quickstart for an up to date example.
