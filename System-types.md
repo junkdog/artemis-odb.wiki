@@ -1,3 +1,5 @@
+### Abstract systems
+
 | Class | Extend when you want to     |
 |-------|-----------------------------|
 | **int** |                       |
@@ -12,3 +14,25 @@
 | [[DelayedEntityProcessingSystem]] | Track cooldown per entity, processing entity when its timer runs out. 
 | **other** |                       |
 | [[BaseSystem]] | A completely customizable system or manager. |
+| [[Manager]] | Provided for compatibility with artemis clones. Use [[BaseSystem]] instead. |
+
+### Provided systems
+
+Managers are [[Basic systems|BaseSystem]] that sit on the sidelines and help you resolve, manage and organize. They are mostly reactive or passive. In odb managers are treated as systems. 
+
+
+
+| Class | Function                    |
+|-------|-----------------------------|
+| **Default** [*] | 
+| **[[ComponentManager]]** | Component lifecycle
+| **[[EntityManager]]** | Entity lifecycle and composition
+| **[[AspectSubscriptionManager]]** | Active [[Aspect]] matching entity subscription lists.
+| **Optional (Legacy)** |
+| [[GroupManager]] | track group membership of entities
+| [[TagManager]] | give entities a unique name
+| [[TeamManager]] | player membership of teams
+| [[PlayerManager]] | player ownership of entities
+| [[UUidEntityManager]] | Provide entities with a UUID
+
+[*] Added to your [[World]] automatically.
