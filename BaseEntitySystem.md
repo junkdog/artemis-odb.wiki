@@ -18,11 +18,11 @@ public class MySystem extends BaseEntitySystem {
 }
 ```
 
-Execution flow
+### Execution flow
 
 Upon calling `world.process()`, your systems are processed in sequence. Override the following methods to integrate your game logic.
 
-`initialize()` - Manually initialize your system. (odb injects most of what you need, see @Wire!)
+`initialize()` - Manually initialize your system. (odb injects what you need, see @Wire!)
 `begin()` - Called before the entities are processed.
 `processSystem()` - Called once per cycle.
 `end()` - Called after the entities have been processed.
