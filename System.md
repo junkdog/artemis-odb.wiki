@@ -1,6 +1,6 @@
 Systems encapsulate game logic, typically operating on a family of entities.
 
-- [[Types of systems]]
+- [[System types]]
 - [[Creating a system]]
 - [[Interaction between systems]]
 
