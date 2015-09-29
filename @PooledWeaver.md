@@ -1,4 +1,5 @@
-Automatically rewrite components so that instances are recycled. 
+Automatically rewrite components so that instances are recycled. This feature is considered stable.
+
 ### Application
 
 This feature helps mitigate garbage collection related freezes and stuttering on the Android platform.
@@ -31,4 +32,3 @@ public class ExampleComponent extends PooledComponent {
     }
 }
 ```
-
