@@ -1,0 +1,27 @@
+Processes all entities matching an [[Aspect]] iteratively when [[World]] ticks.
+
+```java
+public class CookieBakingSystem extends IteratingSystem {
+	ComponentMapper<Baked> mBaked;
+
+	public CookieBakingSystem(Aspect aspect) {               
+		super(Aspect.all(Cookie.class).exclude(Baked.class)); // match all unbaked cookies.
+	}
+
+	@Override
+	protected void process(int e) {
+		mBaked.create(e); // bake cookie! (adds Bake component if missing)
+	}
+}
+```
+
+#### Execution flow
+
+Upon calling ```world.process()```, your systems are processed in sequence. Override the following methods in your EntityProcessingSystem to integrate your game logic.
+
+* ```initialize()``` - Manually initialization steps.
+* ```begin()``` - Called before the entities are processed.
+* ```process(int e)``` - Called for every [[Aspect]] matching entity.
+* ```end()``` - Called after the entities have been processed.
+* ```inserted(int e)``` - Called when a matching entity has been created (or the matching components added).
+* ```removed(int e)``` - Called when a matching entity has been deleted (or the matching components removed).
