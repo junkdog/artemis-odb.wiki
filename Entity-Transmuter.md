@@ -2,6 +2,8 @@ Fastest way of changing entity component compositions. Primarily useful when
 bootstrapping entities over several different managers/systems or when
 dealing with many entities at the same time (lightweight particle systems etc).
 
+If you are just mutating single components use [[ComponentMapper]] instead.
+
 ```java
 
 // initialize to a field
