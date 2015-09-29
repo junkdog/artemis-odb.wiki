@@ -4,4 +4,4 @@ Systems encapsulate game logic, typically operating on a family of entities.
   - [[System types]]
   - [[System events]]
 - [[Interaction between systems]]
-- [[Where did managers go?]]
+- [[Where did managers go?|Manager]]
