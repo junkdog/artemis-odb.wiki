@@ -8,7 +8,7 @@
   * [[Entity]]
   * [[Component]]
   * [[System]]
-    * [[System types]]
+    * [[types|System types]]
     * [[Aspect]]
     * [[ComponentMapper]] 
   * [[Dependency Injection|@Wire]]
