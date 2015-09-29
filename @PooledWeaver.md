@@ -1,6 +1,4 @@
-Automatically rewrite components so that instances are recycled. This feature is considered stable.
-
-This feature helps mitigate garbage collection related freezes and stuttering on the Android platform.
+Automatically rewrite components so that instances are recycled. This feature helps mitigate garbage collection related freezes and stuttering on the Android platform. It is considered stable.
 
 ## Prerequisites
 
