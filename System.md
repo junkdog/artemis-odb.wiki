@@ -4,12 +4,6 @@ Systems encapsulate game logic, typically operating on a family of entities.
   - [[System types]]
 - [[Interaction between systems]]
 
-### Good to know
-
-#### Order of operation
-
-Your registered systems are called in the order added to [[WorldConfiguration]].
-
 #### <a id="InterSystemCommunication"></a>Inter-system communication
 
 Systems can access other systems. Like all odb-native types Systems get injected automatically into your `System`. 
