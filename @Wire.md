@@ -22,3 +22,4 @@ By default, if @Wire fails to inject a field - typically because the requested t
 
 - [[Injecting non-artemis dependencies]]
 - [[GWT reflection common issues and solutions]]
+- Roll your own injection logic with [[Customized-injection]]
