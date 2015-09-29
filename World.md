@@ -27,3 +27,7 @@ Call the following piece of code each frame to .
 world.setDelta(delta);
 world.process();
 ```
+
+### Filling your world
+
+See [[Entity]], [[Component]]
