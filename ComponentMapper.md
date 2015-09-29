@@ -13,7 +13,7 @@ see [[Component]] how to add/remove/get components with the mapper.
 
 ### Good to know
 
-Component Mappers use very fast [[Transmuters|Entity-Transmuter]] behind the scenes.
+Component Mappers are as fast as [[Transmuters|Entity-Transmuter]].
 
 #### Further Reading
 
