@@ -12,12 +12,7 @@ Injector injector = new CachedInjector().setFieldHandler(fieldHandler);
 World world = new World(new WorldConfiguration().setInjector(injector));
 ```
 
-## Injector
-The injector can be customized using `WorldConfiguration.setInjector` prior to calling `new World()`.
-The injector determines which classes are eligible for dependency injection, and delegates to a `FieldHandler` to resolve the actual value for each field in a class.
-
-Artemis provides the `CachedInjector` which should be useful in most cases. By configuring aIn the below example, a new world is created
-
+- [[Injector]] provides overall logic for dependency injection.
 - [[FieldHandler]] providing value for fields eligible for dependency injection. Multiplexes multiple FieldResolvers.
 - [[FieldResolver]] provides values for injection.
 - [[Injection default implementation]]
