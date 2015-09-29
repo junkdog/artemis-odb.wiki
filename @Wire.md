@@ -5,7 +5,6 @@ Odb automatically injects the following types into entity systems, during initia
 #### Injected types
 - [[Component mappers|ComponentMapper]]
 - [[Entity systems|EntitySystem]]
-- [[Managers|Manager]]
 - [[Entity factories|EntityFactory]]
 - Or just register [any object](#injecting-non-artemis-dependencies) for injection
 
