@@ -1,5 +1,7 @@
 ### Abstract systems
 
+Use these to [[Create your own systems and managers|Creating a system]].
+
 | Class | Extend when you want to     |
 |-------|-----------------------------|
 | **int** |                       |
