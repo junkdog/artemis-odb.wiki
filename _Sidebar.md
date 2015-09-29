@@ -21,8 +21,8 @@
       * [[System Profiling|@Profile]]
     * [[Entity Transmuter|Entity Transmuter]]
     * [[Writing Plugins]]
-  * Unstable API
     * [[Archetype]]
+  * Unstable API
     * [[Json-Serialization]]
     * [[Customized injection]]
   * Discouraged API
