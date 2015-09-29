@@ -4,7 +4,7 @@ Processes all entities matching an [[Aspect]] iteratively when [[World]] ticks.
 public class CookieBakingSystem extends IteratingSystem {
 	ComponentMapper<Baked> mBaked; // injected automatically.
 
-	public CookieBakingSystem(Aspect aspect) {               
+	public CookieBakingSystem() {               
 		super(Aspect.all(Cookie.class).exclude(Baked.class)); 
 		// match all unbaked cookies.
 	}
