@@ -1,4 +1,4 @@
-```World``` is an isolated container for your [[entities|Entity]], [[systems|EntitySystem]], [[components|Component]] and [[managers|Manager]].
+```World``` is an isolated container for your [[entities|Entity]], [[systems|EntitySystem]] and  [[components|Component]].
 
 ### Creating World
 
@@ -6,10 +6,9 @@
 WorldConfiguration config = new WorldConfigurationBuilder()
 	.dependsOn(MyPlugin.class)
 	.with(
-		new MyManagerA(),
-		new MyManagerB(),
 		new MySystemA(),
 		new MySystemB(),
+		new MySystemC(),
 	).build();
 
 World world = new World(config);
@@ -17,7 +16,7 @@ World world = new World(config);
 
 See [[WorldConfigurationBuilder]]
 
-Upon world instantiation, all systems and managers initialized and injected. Instance entities and assets via your systems and managers.
+Upon world instantiation, all systems initialized and injected. Instance entities and assets via your systems and managers.
 
 ### Processing World
 
