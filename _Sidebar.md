@@ -8,6 +8,7 @@
   * [[Entity]]
   * [[Component]]
   * [[System]]
+    * [[System types]]
     * [[Aspect]]
     * [[ComponentMapper]] 
   * [[Manager|Manager]]
