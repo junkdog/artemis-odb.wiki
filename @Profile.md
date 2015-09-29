@@ -2,7 +2,7 @@ Profile `EntitySystems` with user-specified profiler class.
 
 Injects conditional profiler call at start of `begin()` and before any exit point in `end()`.
 
-## Prerequisites
+#### Setup
 
 See [[Weave Automation]].
 
