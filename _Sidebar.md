@@ -11,7 +11,6 @@
     * [[System types]]
     * [[Aspect]]
     * [[ComponentMapper]] 
-  * [[Manager|Manager]]
   * [[Dependency Injection|@Wire]]
 - **Advanced**
   * Boost Performance
