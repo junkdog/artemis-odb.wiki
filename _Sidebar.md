@@ -22,6 +22,7 @@
     * [[Entity Transmuter|Entity Transmuter]]
     * [[Writing Plugins]]
     * [[Archetype]]
+    * [[InvocationStrategy]]
   * Unstable API
     * [[Json-Serialization]]
     * [[Customized injection]]
