@@ -7,5 +7,5 @@
 * Avoid referencing assets and entities directly.
   * Entity references will go stale and cause bugs! Safely refer to entities via identifiers like [[tag|TagManager]] or [[group|GroupManager]]. Or manage the references via a system or manager by listening in on the EntitySubscription.
   * Don't refer to assets directly, but use an identifier for easy persistence. Use a specialized [[entity system|EntitySystem]] to load and serve asset components.
-    * It's good practice to annotate asset components - eg, a SpriteComponent holding a Sprite - with `@Transient`.
+    * It's recommended to annotate asset components - eg, a SpriteComponent holding a Sprite - with `@Transient`. Makes potential serialization easier.
 * All non-`@Transient` component should be made up of primitives, strings and simple data structures - serializable stuff. It will make a move to persistence or networking a lot easier.
