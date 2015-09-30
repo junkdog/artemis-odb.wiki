@@ -5,6 +5,7 @@
 
 * Place game logic into [[entity systems|EntitySystem]], never in Components.
 * Avoid referencing assets and entities directly.
-  * Entity references will go stale and cause bugs! Safely refer to entities via identifiers like [[uuid|UuidEntityManager]], [[tag|TagManager]] or [[group|GroupManager]]. 
-  * Don't refer to assets directly, but use an identifier for easy persistence. Use a specialized [[entity system|EntitySystem]] to load and serve assets.
-* Strive for `Serializable` components. It will make a move to persistence or networking a lot easier.
+  * Entity references will go stale and cause bugs! Safely refer to entities via identifiers like [[tag|TagManager]] or [[group|GroupManager]]. Or manage the references via a system or manager by listening in on the EntitySubscription.
+  * Don't refer to assets directly, but use an identifier for easy persistence. Use a specialized Assets component  [[entity system|EntitySystem]] to load and serve assets.
+  * It's good practice to annotate asset components - eg, a SpriteComponent holding a Sprite - with `@Transient`.
+* All non-`@Transient` component should be made up of primitives, strings and simple data structures - serializable stuff. It will make a move to persistence or networking a lot easier.
