@@ -6,7 +6,7 @@ Use these to [[Create your own systems and managers|Creating a system]].
 |-------|-----------------------------|
 | **int** |                       |
 | [[IteratingSystem]] |  Process a subset of entities each tick. |
-| [[BaseEntitySystem]] | Track a subset of entities, write your own sort/iterate yourself. |
+| [[BaseEntitySystem]] | Tracks a subset of entities, but does not implement any sorting or iteration. |
 | [[IntervalIteratingSystem]] |  Process a subset of entities every x ticks. |
 | [[DelayedIteratingSystem]] | Track cooldown per entity, processing entity when its timer runs out. |
 | **Entity** |                       |
