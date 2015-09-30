@@ -11,7 +11,7 @@ Use these to [[Create your own systems and managers|Creating a system]].
 | [[DelayedIteratingSystem]] | Track cooldown per entity, processing entity when its timer runs out. |
 | **Entity** |                       |
 | [[EntityProcessingSystem]] |  Process a subset of entities each tick. |
-| [[EntitySystem]] | Track a subset of entities, write your own sort/iterate yourself. |
+| [[EntitySystem]] | Tracks a subset of entities, but does not implement any sorting or iteration. |
 | [[IntervalEntityProcessingSystem]] |  Process a subset of entities every x ticks. |
 | [[DelayedEntityProcessingSystem]] | Track cooldown per entity, processing entity when its timer runs out. 
 | **other** |                       |
