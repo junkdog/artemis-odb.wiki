@@ -4,5 +4,5 @@ This system has an no aspect and therefore processes no entities, but it still g
 
 Upon calling ```world.process()```, your systems are processed in sequence. Override the following methods to integrate your game logic.
 
-* ```initialize()``` - Manually initialize your system. (Use [[@Wire]] instead!)
+* ```initialize()``` - Manually initialization of your system.
 * ```processSystem()``` - Called once per cycle.
