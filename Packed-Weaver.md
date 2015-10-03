@@ -1,4 +1,4 @@
-## Weaving off-heap faux structs with `@PackedWeaver`
+## (DEPRECATED) Weaving off-heap faux structs with `@PackedWeaver`
 
 *Experimental. The current implementation doesn't offer any performance gains over plain or pooled 
 components. Avoid using this feature for now!*
