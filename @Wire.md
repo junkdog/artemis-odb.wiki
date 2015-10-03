@@ -6,7 +6,7 @@ Odb automatically injects the following types into entity systems, during initia
 - [[Component mappers|ComponentMapper]]
 - [[Entity systems|EntitySystem]]
 - [[Entity factories|EntityFactory]]
-- Or just register [any object](#injecting-non-artemis-dependencies) for injection
+- Or just register [[any object|Injecting non-artemis dependencies]] for injection
 
 ```java
 public class MySystem extends ... {
