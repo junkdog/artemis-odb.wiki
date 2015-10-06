@@ -20,7 +20,7 @@
 
 ? unknown, ✓ supported, X not supported, - ignored
 
-*) GWT support was added in 1.0.0
+*) GWT support was added in 0.13.0
 
 ### Feature vs Build Method
 
@@ -45,7 +45,6 @@ Only the core module is required.
 | Module | Provides|
 |--------|-------|
 | **artemis** | [[Core functionality.|GettingStarted]] |
-| **artemis-debug** | [[Core functionality.|GettingStarted]] with extra runtime assertions |
 | **artemis-gwt** | [[Web platform support.|https://github.com/junkdog/artemis-odb/wiki/GWT]] |
 |**artemis-maven** | [[Maven matrix and weaver support|Weave-Automation]]. |
 |**artemis-gradle**| [[Gradle matrix and weaver support|Weave-Automation]]. |
