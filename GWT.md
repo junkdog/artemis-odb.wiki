@@ -8,9 +8,9 @@ Add Artemis to your GWT module build process.
 
 ```
   dependencies {
-        compile "net.onedaybeard.artemis:artemis-odb-gwt:1.1.0"
-        compile "net.onedaybeard.artemis:artemis-odb-gwt:1.1.0:sources"
-        compile "net.onedaybeard.artemis:artemis-odb:1.1.0:sources"
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:1.1.1"
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:1.1.1:sources"
+        compile "net.onedaybeard.artemis:artemis-odb:1.1.1:sources"
 }
 ```
 
