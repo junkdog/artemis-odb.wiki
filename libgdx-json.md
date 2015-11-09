@@ -16,8 +16,8 @@ This module depends on BOTH gdx and odb gwt reflection caches! Make absolutely c
 
 Assumes Gradle LibGDX project with working GWT configuration.
 
-1. Add ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:1.1.2"``` to your core module.
-1. Add ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:1.1.2:sources"``` to your html module.
+1. Add ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:1.2.0"``` to your core module.
+1. Add ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:1.2.0:sources"``` to your html module.
 1. Add the gwt json module to `GdxDefinition.gwt.xml` `<inherits name='com.artemis-json-libgdx' />`
 1. Register all classes (or parent packages) in `GdxDefinition.gwt.xml`, example: 
 ```xml
