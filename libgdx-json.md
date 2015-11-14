@@ -31,7 +31,7 @@ Assumes Gradle LibGDX project with working GWT configuration.
 private String subscriptionToJson(EntitySubscription subscription) {
 	final StringWriter writer = new StringWriter();
 	final SaveFileFormat save = new SaveFileFormat(subscription.getEntities());
-	world.getManager(WorldSerializationManager.class).save(writer, save);
+	world.getSystem(WorldSerializationManager.class).save(writer, save);
 	return writer.toString();
 }
 ```
