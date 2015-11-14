@@ -11,7 +11,7 @@ The module is the recommended serializer when you do not (want to) use LibGDX an
 ```java
      final WorldSerializationManager worldSerializationManager
                = new WorldSerializationManager();
-     new World(new WorldConfiguration().setManager(manager));
+     new World(new WorldConfiguration().setSystem(manager));
      worldSerializationManager.setSerializer(new JsonArtemisSerializer(world))
 ```
 
