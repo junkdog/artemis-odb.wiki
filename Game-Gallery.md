@@ -189,10 +189,6 @@ A turn based strategy rpg with tanks.<br/>
 Grid based movements. Procedural generation.
 - [github](https://github.com/begedin/Strategize)
 
-#### Mach Cycles by @JesseTG
-Light cycles, but fast!
-- [github](https://github.com/JesseTG/MachCycles)
-
 #### Judged by @tcamara
 Work in progress LibGDX game. 
 - [github](https://github.com/tcamara/Judged/) |
