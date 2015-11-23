@@ -40,10 +40,8 @@ public class ExampleComponent extends PooledComponent {
 - all primitive values
 - `java.lang.String`
 
-
-#### `cleared()` types
-
+#### Cleared types
 - `com.artemis.utils.Bag`, `com.artemis.utils.IntBag`
 - all `java.util.List`, `java.util.Set`, `java.util.Map`
 - all `com.badlogic.gdx.utils.*Array`, `com.badlogic.gdx.utils.*Map`
-- 
+ 
