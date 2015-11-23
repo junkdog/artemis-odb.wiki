@@ -18,12 +18,13 @@ public class ExampleComponent extends Component {
 ```java
 public class ExampleComponent extends PooledComponent {
     public float x;
-    public float y;
+    public float y = 2;
     public String someObject;
     
     protected void reset() {
         x = 0;
         y = 0;
+        someObject = null;
         // non-primitive types are left intact (someObject)
     }
 }
