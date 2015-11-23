@@ -6,4 +6,4 @@ If you want to know how it works check out [[Hotspot optimization technical deta
 
 ## Prerequisites
 
-Processing of `@PooledWeaver` annotated components is done at build-time. See [[bytecode weaving]] and [[weave automation]] for how to configure it.
+This is a build-time operation. See [[bytecode weaving]] and [[weave automation]] for how to configure it.
