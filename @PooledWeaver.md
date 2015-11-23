@@ -19,13 +19,14 @@ public class ExampleComponent extends Component {
 public class ExampleComponent extends PooledComponent {
     public float x;
     public float y = 2;
-    public String someObject;
+    public String aString;
+    public SomeOtherType obj;
     
     protected void reset() {
         x = 0;
         y = 0;
-        someObject = null;
-        // non-primitive types are left intact (someObject)
+        aString = null;
+        // non-primitive types are left intact (obj)
     }
 }
 ```
