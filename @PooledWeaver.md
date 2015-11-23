@@ -10,8 +10,10 @@ Processing of `@PooledWeaver` annotated components is done by the [maven plugin]
 @PooledWeaver
 public class ExampleComponent extends Component {
     public float x;
-    public float y;
-    public String someObject;
+    public float y = 2;
+    public String stringA;
+    public String stringB = "hi";
+    public SomeOtherType obj
 }
 ```
 ###What the JVM gets:
@@ -19,13 +21,16 @@ public class ExampleComponent extends Component {
 public class ExampleComponent extends PooledComponent {
     public float x;
     public float y = 2;
-    public String aString;
+    public String stringA;
+    public String stringB = "hi";
     public SomeOtherType obj;
     
+    @Override
     protected void reset() {
         x = 0;
         y = 0;
-        aString = null;
+        stringA = null;
+        stringB = "hi";
         // non-primitive types are left intact (obj)
     }
 }
