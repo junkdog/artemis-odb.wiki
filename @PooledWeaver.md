@@ -2,7 +2,7 @@ Automatically rewrite components so that instances are recycled. This feature he
 
 ## Prerequisites
 
-Processing of `@PooledWeaver` annotated components is done by the [maven plugin](https://github.com/junkdog/artemis-odb#embracing-artemis) or by running the [[Command Line Tool]].
+Processing of `@PooledWeaver` annotated components is done at build-time. See the [[Bytecode weaving]] page for how to set it up.
 
 ## Minimal example
 ###What you type:
