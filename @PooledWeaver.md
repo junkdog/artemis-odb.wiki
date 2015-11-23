@@ -2,7 +2,7 @@ Automatically rewrite components so that instances are recycled. This feature he
 
 ## Prerequisites
 
-Processing of `@PooledWeaver` annotated components is done at build-time. See the [[Bytecode weaving]] page for how to set it up.
+Processing of `@PooledWeaver` annotated components is done at build-time. See [[bytecode weaving]] and [[weave automation]] for how to configure it.
 
 ## Minimal example
 ###What you type:
