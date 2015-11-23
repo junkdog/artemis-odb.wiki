@@ -28,7 +28,7 @@ public class ExampleComponent extends PooledComponent {
     @Override
     protected void reset() {
         x = 0;
-        y = 0;
+        y = 2;
         stringA = null;
         stringB = "hi";
         // non-primitive types are left intact (obj)
