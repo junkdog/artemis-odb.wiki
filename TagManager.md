@@ -2,7 +2,7 @@ You can use the TagManager to manage entities that, because of their nature, can
 
 ```java
 Entity e = world.createEntity();
-world.getManager(TagManager.class).register("PLAYER", e);
+world.getSystem(TagManager.class).register("PLAYER", e);
 ```
 
 You can now access the player entity anywhere:
