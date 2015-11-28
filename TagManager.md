@@ -8,8 +8,10 @@ world.getManager(TagManager.class).register("PLAYER", e);
 You can now access the player entity anywhere:
 
 ```java
-Entity player = world.getManager(TagManager.class).getEntity("PLAYER");
+Entity player = world.getSystem(TagManager.class).getEntity("PLAYER");
 ```
+
+Note that it used to be .getManager, but this method is deprecated since managers and systems have been coalesced.
 
 It is also possible to unregister the entity from the TagManager:
 
