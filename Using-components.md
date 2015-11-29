@@ -12,7 +12,9 @@ Position position = mPosition.create(myEntity);
 position.x = 10;
 ```
 
-Alternatively see `#get(myEntity)` and `getSafe(myEntity[,default])`.
+The component will now be added to the entity (right during the create() call).
+
+Alternatively see `#get(myEntity)` and `getSafe(myEntity[,default])`. Note that get() is unsafe
 
 #### Remove
 
