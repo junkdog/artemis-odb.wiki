@@ -35,6 +35,6 @@ Managers are [[Basic systems|BaseSystem]] that sit on the sidelines and help you
 | [[TagManager]] | give entities a unique name
 | [[TeamManager]] | player membership of teams
 | [[PlayerManager]] | player ownership of entities
-| [[UUidEntityManager]] | Provide entities with a UUID
+| [[UuidEntityManager]] | Provide entities with a UUID
 
 [*] Added to your [[World]] automatically.
