@@ -23,6 +23,7 @@
     * [[Writing Plugins]]
     * [[Archetype]]
     * [[InvocationStrategy]]
+    * [[AspectSubscriptionManager]]
   * Unstable API
     * [[Json-Serialization]]
     * [[Customized injection]]
