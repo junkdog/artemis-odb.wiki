@@ -18,7 +18,7 @@ Events for created, altered or removed entities are postponed until the system i
 
 ### Querying for entities
 
-[[Systems|System]] have built in mechanisms for finding entities which have a specified set of components (see also, [[Aspects|Aspect]. 
+[[Systems|System]] have built in mechanisms for finding entities which have a specified set of components (see also, [[Aspects|Aspect]]. 
 
 Outside of systems, or if multiple different types of entities need to be queried within a system, you may be interested in [[AspectSubscriptionManager]], which gives the ability to query arbitrary kinds of entities at will, and also listen to changes in them.
 
