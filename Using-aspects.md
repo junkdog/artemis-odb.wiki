@@ -41,3 +41,5 @@ Aspect.all(A, B, C).one(X, Y, Z).exclude(U, V)
 ```
 
 You can consider the matching as: (A and C and B) AND (X or Y or Z) AND !(U or V)
+
+Aspects are used for systems to state what they are going to operate on, as well as [[AspectSubscriptionManager]], which gives the ability to query arbitrary kinds of entities at will, and also listen to changes in them.
