@@ -18,7 +18,7 @@ Events for created, altered or removed entities are postponed until the system i
 
 ### Querying for entities
 
-[[System|Systems]] have built in mechanisms for querying them. Outside of systems, or if multiple different types of entities need to be queried within a system, you may be interested in Aspects are used for systems to state what they are going to operate on, as well as [[AspectSubscriptionManager]], which gives the ability to query arbitrary kinds of entities at will, and also listen to changes in them.
+[[Systems|System]] have built in mechanisms for querying them. Outside of systems, or if multiple different types of entities need to be queried within a system, you may be interested in Aspects are used for systems to state what they are going to operate on, as well as [[AspectSubscriptionManager]], which gives the ability to query arbitrary kinds of entities at will, and also listen to changes in them.
 
 ### Change composition
 
