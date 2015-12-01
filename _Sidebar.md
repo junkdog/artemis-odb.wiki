@@ -10,9 +10,9 @@
   * [[System]]
     * [[Overview|System types]]
     * [[Aspect]]
+    * [[AspectSubscriptionManager]]
     * [[ComponentMapper]] 
     * [[Dependency Injection|@Wire]]
-    * [[AspectSubscriptionManager]]
 - **Advanced**
   * Mature API
     * [[Weaving|Bytecode-weaving]]
@@ -24,7 +24,6 @@
     * [[Writing Plugins]]
     * [[Archetype]]
     * [[InvocationStrategy]]
-    * [[AspectSubscriptionManager]]
   * Unstable API
     * [[Json-Serialization]]
     * [[Customized injection]]
