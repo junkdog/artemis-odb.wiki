@@ -12,6 +12,7 @@
     * [[Aspect]]
     * [[ComponentMapper]] 
     * [[Dependency Injection|@Wire]]
+    * [[AspectSubscriptionManager]]
 - **Advanced**
   * Mature API
     * [[Weaving|Bytecode-weaving]]
