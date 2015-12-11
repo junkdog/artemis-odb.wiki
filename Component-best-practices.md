@@ -1,7 +1,7 @@
 * We recommend using `int` entities instead of the `Entity` class.
 * Small and focused components are easier to reuse.
 
-> The advantage of having lightweight components is that it's usually more apparent what a system does by inspecting which components are included by the aspect. If I see a Position component, I know for certain that the system acts on coordinates. Otoh, a Sprite component - containing stuff like rotation, scaling, position, texture, alpha-modulation, size and whatnot - is much harder to tell at a glance what data the system specifically acts on.
+> The advantage of having lightweight components is that it's usually more apparent what a system does by inspecting which components are included by the aspect. If I see a Position component, I know for certain that the system acts on coordinates. On the other hand, a Sprite component - containing stuff like rotation, scaling, position, texture, alpha-modulation, size and whatnot - is much harder to tell at a glance what data the system specifically acts on.
 
 * Place game logic into [[entity systems|EntitySystem]], never in Components.
 * Avoid referencing assets and entities directly.
