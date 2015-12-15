@@ -166,6 +166,16 @@ roguelike prototype.
 Free cross platform turn-based tactical RPG
 - [source](https://github.com/epayet/KingdomWar)
 
+
+#### [Jay in Love Garden](http://namekdev.net/games/jay-in-love-garden-ludum-dare-34/) by [@Namek](https://github.com/Namek)
+[[http://Namek.github.io/jay-in-love-garden/presentation/ss1.png|width=450px]]
+
+- [source](https://github.com/Namek/jay-in-love-garden)
+- [ludum dare](http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=62744)
+- [play](http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=62744)
+- [play (mirror)](http://Namek.github.io/jay-in-love-garden)
+- [post mortem](http://namekdev.net/games/jay-in-love-garden-ludum-dare-34/)
+
 #### Online-Multiplayer (no source)
 - [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
 
