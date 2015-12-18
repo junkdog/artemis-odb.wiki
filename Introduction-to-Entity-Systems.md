@@ -4,7 +4,7 @@ An entity system (also known as a Entity Component System) consists of three pri
 
 * Components
   - A component simply holds a piece of data and does not contain any game logic.
-    Your typical component will contain data objects, setters, and getters.
+    Your typical component will contain data primitive values and data objects 
 * Entities
   - An entity is a collection of components.
 * Systems
