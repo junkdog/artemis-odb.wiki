@@ -23,7 +23,8 @@ public class MyManager extends Manager
 world world = new World(new WorldConfiguration()
      .register("sled",myObject)
      .register("santaName","Phillip")
-     .register("sledName","Turbo-5000"));
+     .register("sledName","Turbo-5000")
+     .setSystem(MyManager.class));
 ```
 
 ```java
