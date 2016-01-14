@@ -1,5 +1,13 @@
 ## Artemis-odb games
 
+#### [Pantless Hero](http://www.caldera-games.com/pantless-hero/) (commercial)
+[[http://caldera-games.com/wp-content/themes/calderagames/images/title_small2.png|width=450px]]<br/>
+Pantless Hero is a 2D platform game mixing elements of RPG and exploration/adventure.<br/>
+Your are the pantless hero and it’s time to change that !<br/>
+Forum:
+* [TIGSource](https://forums.tigsource.com/index.php?topic=47755.0)
+* [Java-Gaming](http://www.java-gaming.org/topics/pantless-hero/35949/view.html)
+
 #### [Dog Sled Saga](http://www.dogsledsaga.com/) (commercial)
 
 [[http://i.imgur.com/DHy5k6h.png|width=450px]]
