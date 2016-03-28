@@ -14,7 +14,7 @@ Pooled components are recycled once they're removed from an entity. Use in situa
 
 ### Prerequisites
   - Zero-argument constructor
-  - Must use `Entity#createComponent(Class<Compoment>)`
+  - Must use `Entity#edit#createComponent(Class<Compoment>)`
   - Must not employ `final` fields.
 
 ### Cons
