@@ -14,7 +14,7 @@ Pooled components are recycled once they're removed from an entity. Use in situa
 
 ### Prerequisites
   - Zero-argument constructor
-  - Must use `Entity#edit#createComponent(Class<Component>)`
+  - Must use `Entity#edit#createComponent(Class<Component>)` or `World#edit(int eid)` or `ComponentMapper<Component>#create(int eid)`
   - Must not employ `final` fields.
 
 ### Cons
@@ -27,7 +27,7 @@ Packed components only exist as a single instance per `ComponentMapper` plus one
 ### Prerequisites
   - Zero-argument constructor
   - Calling the constructor must not reset the backing array, if any, else ComponentMappers will reset the component upon initialization.
-  - Must use `Entity#edit#createComponent(Class<Component>)`
+  - Must use `Entity#edit#createComponent(Class<Component>)` or `World#edit(int eid)` or `ComponentMapper<Component>#create(int eid)`
   - No direct field access allowed.
 
 ### Pros (assuming nearly all entities use have the component)
