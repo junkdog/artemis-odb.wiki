@@ -27,7 +27,7 @@ Packed components only exist as a single instance per `ComponentMapper` plus one
 ### Prerequisites
   - Zero-argument constructor
   - Calling the constructor must not reset the backing array, if any, else ComponentMappers will reset the component upon initialization.
-  - Must use `Entity#createComponent(Class<Compoment>)`
+  - Must use `Entity#edit#createComponent(Class<Compoment>)`
   - No direct field access allowed.
 
 ### Pros (assuming nearly all entities use have the component)
