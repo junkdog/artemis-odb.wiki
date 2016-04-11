@@ -33,14 +33,15 @@ WorldSerializationManager requires a concrete subclass of ArtemisSerializer to b
 WorldSerializationManager worldSerializationManager = new WorldSerializationManager();
 
 WorldConfiguration worldConfig = new WorldConfigurationBuilder()
-        .with(
-            worldSerializationManager
-        ).build();
+    .with(
+        worldSerializationManager
+        // ...your other systems/managers
+    ).build();
 
-        world = new World(worldConfig);
+    world = new World(worldConfig);
 
-        // Set serializer
-        worldSerializationManager.setSerializer(new JsonArtemisSerializer(world));
+    // Set serializer
+    worldSerializationManager.setSerializer(new JsonArtemisSerializer(world));
 ```
 
 #### To Json String
