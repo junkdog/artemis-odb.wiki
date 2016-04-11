@@ -25,7 +25,25 @@ Assumes Gradle LibGDX project with working GWT configuration.
 <extend-configuration-property name="artemis.reflect.include" value="net.mypackage.components"/>
 ```
 
-#### to Json String
+#### Register the Serializer
+
+WorldSerializationManager requires a concrete subclass of ArtemisSerializer to be set before saving and loading world state. If you don't want to roll your own, there is already one provided for you named JsonArtemisSerializer. In addition, you'll need to register the WorldSerializationManager with the world.
+
+```java
+WorldSerializationManager worldSerializationManager = new WorldSerializationManager();
+
+WorldConfiguration worldConfig = new WorldConfigurationBuilder()
+        .with(
+            worldSerializationManager
+        ).build();
+
+        world = new World(worldConfig);
+
+        // Set serializer
+        worldSerializationManager.setSerializer(new JsonArtemisSerializer(world));
+```
+
+#### To Json String
 
 ```java
 private String subscriptionToJson(EntitySubscription subscription) {
@@ -36,7 +54,7 @@ private String subscriptionToJson(EntitySubscription subscription) {
 }
 ```
 
-#### to local storage
+#### To Local Storage
 
 ```java
 final EntitySubscription allEntities = world.getManager(AspectSubscriptionManager.class).get(Aspect.all());
@@ -44,7 +62,7 @@ final EntitySubscription allEntities = world.getManager(AspectSubscriptionManage
 try {
 	final StringWriter writer = new StringWriter();
 	final SaveFileFormat save = new SaveFileFormat(allEntities.getEntities());
-	world.getManager(WorldSerializationManager.class).save(writer, save);
+	world.getSystem(WorldSerializationManager.class).save(writer, save);
 
 	final Preferences preferences = Gdx.app.getPreferences("MyGame");
 	preferences.putString("MyStateId", writer.toString());
@@ -56,14 +74,14 @@ try {
 
 **Local storage has a quota in most browsers!** [Article about local storage quota](http://www.html5rocks.com/en/tutorials/offline/quota-research/)
 
-#### from local storage
+#### From Local Storage
 
 ```java
 try {
 	final Preferences preferences = Gdx.app.getPreferences("MyGame")
 	final String json = preferences.getString("MyStateId");
 	final ByteArrayInputStream is = new ByteArrayInputStream(json.getBytes("UTF-8"));
-	world.getManager(WorldSerializationManager.class).load(is,SaveFileFormat.class);
+	world.getSystem(WorldSerializationManager.class).load(is,SaveFileFormat.class);
 } catch (Exception e) {
 	Gdx.app.error("MyGame", "Load Failed", e);
 }
