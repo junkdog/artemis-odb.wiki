@@ -14,7 +14,7 @@ This module depends on BOTH gdx and odb gwt reflection caches! Make absolutely c
 
 #### Basic Setup
 
-For a Gradle LibGDX project, add the following your core module.
+For Gradle LibGDX projects, add the following to your core module.
 
 ```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:1.3.1"```
 
