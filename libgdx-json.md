@@ -60,7 +60,7 @@ private String subscriptionToJson(EntitySubscription subscription) {
 }
 ```
 
-#### To Local Storage
+#### Save to Local Storage
 
 ```java
 final EntitySubscription allEntities = world.getManager(AspectSubscriptionManager.class).get(Aspect.all());
@@ -80,7 +80,7 @@ try {
 
 **Local storage has a quota in most browsers!** [Article about local storage quota](http://www.html5rocks.com/en/tutorials/offline/quota-research/)
 
-#### From Local Storage
+#### Load from Local Storage
 
 ```java
 try {
