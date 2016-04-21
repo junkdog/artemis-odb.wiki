@@ -1,6 +1,6 @@
 ### Dependency Injecting
 
-Odb automatically injects the following types into entity systems, during initialization.
+artemis-odb automatically injects the following types into entity systems, during initialization.
 
 #### Injected types
 - [[Component mappers|ComponentMapper]]
