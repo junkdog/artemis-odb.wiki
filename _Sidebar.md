@@ -12,6 +12,7 @@
     * [[Aspect]]
     * [[AspectSubscriptionManager]]
     * [[ComponentMapper]] 
+    * [[EntityLinkManager]]
     * [[Dependency Injection|@Wire]]
 - **Advanced**
   * Mature API
