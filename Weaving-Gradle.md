@@ -20,7 +20,7 @@ weave {
     dependsOn build
     enableArtemisPlugin = true
     enablePooledWeaving = true
-    ideFriendlyPacking = true
+    generateLinkMutators = true
     optimizeEntitySystems = true
 }
 ```
