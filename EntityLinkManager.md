@@ -58,7 +58,7 @@ world.edit(entityId).create(InheritScale.class).target = targetId;
 ```
 
 Per default, if the targetId is killed, the targetId value above will be set to
-`-1`, alternatively null - if the field is of type `Entity`. Oftentimes, if the component's only data is a reference to another entity, we probably want to remove it from the entity completely. This can be achieved with a simple [LinkListener](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/link/LinkListener.java)
+`-1`, alternatively null - if the field is of type `Entity`. Oftentimes, if the component's only data is a reference to another entity, we probably want to remove it from the entity completely. This can be achieved with a simple [LinkListener](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/link/LinkListener.java):
 
 ```java
 // retrieving the manager
