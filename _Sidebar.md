@@ -26,7 +26,7 @@
     * [[Archetype]]
     * [[InvocationStrategy]]
   * Unstable API
-    * [[Json-Serialization]]
+    * [[Serialization]]
     * [[Customized injection]]
   * Discouraged API
     * [[Entity Factory|EntityFactory]]
