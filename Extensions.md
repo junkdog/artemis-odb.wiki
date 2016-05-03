@@ -5,7 +5,7 @@
   * **[[Component Dependency Matrix]]**
   * [[Command Line Tool]]
   * [artemis-odb-contrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
-  * [artemis-odb-orion](https://github.com/junkdog/artemis-odb-orion) - like scene2d actions, but for entities.
+  * **[artemis-odb-orion](https://github.com/junkdog/artemis-odb-orion)** - like scene2d actions, but for entities.
   * [kbdluv](https://github.com/junkdog/kbdluv) - libgdx InputProcessor, annotation-driven shortcuts and entities.
 
 #### artemis-odb-entity-tracker
