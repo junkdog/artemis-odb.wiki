@@ -12,15 +12,6 @@ For release builds, it is recommended to run this with the [[artemis-odb-plugin 
 - Perform clean-up on child entities when link with parent entity expires
 
 
-```java
-@PooledWeaver
-public class InheritScale extends Component {
-    @EntityId public int target;
-}
-```
-
-- `Entity[1]::InheritScale` references 
-
 ## Usage
 Register `EntityLinkManager.class` with the World/WorldConfiguration.  The `EntityLinkManager` only exposes two methods:
 
