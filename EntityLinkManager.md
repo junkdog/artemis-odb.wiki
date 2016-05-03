@@ -65,6 +65,7 @@ Per default, if the targetId is killed, the targetId value above will be set to
 EntityLinkManager elm = world.getSystem(EntityLinkManager.class);
 // register the LinkAdapter - LinkAdapter provides stubs for the LinkListener
 elm.register(InheritScale.class, new LinkAdapter() {
+    // LinkListeners are subject to dependency injection upon registration
     private ComponentMapper<InheritScale> mapper;
 
     @Override
