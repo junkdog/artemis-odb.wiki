@@ -80,6 +80,6 @@ world.process(); // fires onTargetDead
 ```
 
 
-#### Tuning the system with `@LinkPolicy` (and LinkSites)
+#### Tuning the system with [@LinkPolicy](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/annotations/LinkPolicy.java) (and LinkSites)
  
 
