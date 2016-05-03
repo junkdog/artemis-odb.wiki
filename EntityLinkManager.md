@@ -2,7 +2,7 @@ This system will be included in the upcoming version 2.0.0 release. Current 2.0.
 
 ## About
 
-An optional system tracking relationships between entities. Components with [fields referencing other entities](../Entity References and Serialization) are automatically registered and tracked; [per-field listeners](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/link/LinkListener.java) can supplement the system with additional logic.
+An optional system tracking relationships between entities. Components with [[fields referencing other entities | Entity References and Serialization]] are automatically registered and tracked; [per-field listeners](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/link/LinkListener.java) can supplement the system with additional logic.
 
 For release builds, it is **recommended** to build the project with the [[artemis-odb-plugin | Weaving-Gradle]] ([[maven | Weaving-Maven]]) configured, as it optimizes away the reflection-based overhead from reading and writing to entity fields.
 
