@@ -82,6 +82,9 @@ elm.register(InheritScale.class, new LinkAdapter() {
         mapper.remove(sourceId);
     }
 });
+
+world.delete(targetId); // targetId from snippet above
+world.process(); // fires onTargetDead
 ```
 
 
