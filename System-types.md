@@ -30,6 +30,7 @@ Managers are [[Basic systems|BaseSystem]] that sit on the sidelines and help you
 | **[[ComponentManager]]** | Component lifecycle
 | **[[EntityManager]]** | Entity lifecycle and composition
 | **[[AspectSubscriptionManager]]** | Active [[Aspect]] matching entity subscription lists.
+| **[[EntityLinkManager]]** | Optional, manages relationships between entities
 | **Optional (Legacy)** |
 | [[GroupManager]] | track group membership of entities
 | [[TagManager]] | give entities a unique name
