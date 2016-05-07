@@ -81,12 +81,13 @@ world.process(); // fires onTargetDead
 
 
 ## Default link behavior and Tuning with [@LinkPolicy](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/annotations/LinkPolicy.java)
- |                    | default policy             | note                                                                |
+|                    | default policy             | note                                                                |
 |--------------------|----------------------------|---------------------------------------------------------------------|
 | `@EntityId int`    | `CHECK_SOURCE_AND_TARGETS` |                                                                     |
 | `Entity`           | `CHECK_SOURCE_AND_TARGETS` |                                                                     |
 | `@EntityId IntBag` | `CHECK_SOURCE`             | Even with  `CHECK_SOURCE_AND_TARGETS`, never calls #onTargetChanged |
 | `Bag<Entity>`      | `CHECK_SOURCE`             | Even with, `CHECK_SOURCE_AND_TARGETS`, never calls #onTargetChanged |
+
 
 #### Skip link creation for a specific field
 
