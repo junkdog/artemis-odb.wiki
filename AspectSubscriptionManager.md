@@ -34,3 +34,19 @@ subscription.addSubscriptionListener(new EntitySubscription.SubscriptionListener
     }
 });
 ```
+#### `@DelayedComponentRemoval`  - keeping components around
+
+Querying for components in `SubscriptionListener#removed` normally only works when the entity has been deleted, as explicit removal of components are immediate.
+
+Annotating the component with `@DelayedComponentRemoval` ensures that the component is available until all listeners have been notified.
+
+```java
+@PooledWeaver
+@Transient
+@DelayedComponentRemoval 
+public class Renderable extends Component {
+    public Sprite sprite;
+}
+```
+
+This feature carries some overhead, which is why it's opt-in and per component type.
