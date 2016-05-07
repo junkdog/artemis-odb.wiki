@@ -80,6 +80,36 @@ world.process(); // fires onTargetDead
 ```
 
 
-#### Tuning with [@LinkPolicy](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/annotations/LinkPolicy.java)
- 
+## Default link behavior and Tuning with [@LinkPolicy](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/annotations/LinkPolicy.java)
+ |                    | default policy             | note                                                                |
+|--------------------|----------------------------|---------------------------------------------------------------------|
+| `@EntityId int`    | `CHECK_SOURCE_AND_TARGETS` |                                                                     |
+| `Entity`           | `CHECK_SOURCE_AND_TARGETS` |                                                                     |
+| `@EntityId IntBag` | `CHECK_SOURCE`             | Even with  `CHECK_SOURCE_AND_TARGETS`, never calls #onTargetChanged |
+| `Bag<Entity>`      | `CHECK_SOURCE`             | Even with, `CHECK_SOURCE_AND_TARGETS`, never calls #onTargetChanged |
 
+#### Skip link creation for a specific field
+
+```java
+public class Affix extends Component {
+    @EntityId @LinkPolicy(SKIP)
+    public int target;
+
+    public Vector2 anchor = new Vector2();
+}
+```
+
+#### Assert entity references in contrainers are alive
+
+```java
+public class ChildRenderable extends PooledComponent {
+    @EntityId @LinkPolicy(CHECK_SOURCE_AND_TARGETS)
+    public IntBag children = new IntBag();
+
+    @Override
+    protected void reset() {
+        children.setSize(0);
+    }
+}
+
+```
