@@ -1,4 +1,4 @@
-This system will be included in the upcoming version 2.0.0 release. Current 2.0.0-SNAPSHOT also ships with it.
+This system is only included in 2.0.0-RC1 (and any future releases).
 
 ## About
 
