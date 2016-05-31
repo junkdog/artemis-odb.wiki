@@ -7,3 +7,9 @@ If you want to know how it works check out [[Hotspot optimization technical deta
 ## Prerequisites
 
 This is a build-time operation. See [[bytecode weaving]] and [[weave automation]] for how to configure it.
+
+## Troubleshooting
+
+#### IllegalAccessError when invoking process method
+
+Annotate the offending system with `@PreserveProcessVisiblity`.
