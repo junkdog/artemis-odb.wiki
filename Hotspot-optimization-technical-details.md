@@ -1,7 +1,7 @@
 
 ### How does it work?
 
-It is very costly for the JVM to call megamorphic methods like `EntityProcessingSystem#process(Entity)`. By performing an extra compile-time/post-compile step you can decrease Artemis overhead by 25-35%. Full benchmarks can be found at [junkdog/entity-system-benchmarks](https://github.com/junkdog/entity-system-benchmarks).
+While the JVM is fast at invoking methods, it is somewhat more expensive for the JVM to call megamorphic methods  like `EntityProcessingSystem#process(Entity)`. This is compounded by the fact that it's invoked once per entity per system. By performing an extra compile-time/post-compile step you can decrease Artemis overhead by 25-35%. Full benchmarks can be found at [junkdog/entity-system-benchmarks](https://github.com/junkdog/entity-system-benchmarks).
 
 Normally, when invoking `World#process`, an `EntityProcessingSystem` is invoked as follows:
  1. `EntitySystem#process`: method is declared final so only one implementation - cheap for the JVM to call
