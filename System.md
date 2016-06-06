@@ -1,6 +1,6 @@
 Systems encapsulate game logic, typically operating on a family of entities. 
 
-Odb provides a selection of pre-made and extendable [[System types]].
+artemis-odb provides a selection of pre-made and extendable [[System types]].
 
 - [[Creating a system|Creating a system]] 
   - [[Subscribing to entities|Using aspects]]
