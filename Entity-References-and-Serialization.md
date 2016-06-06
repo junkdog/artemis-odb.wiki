@@ -3,7 +3,7 @@ Entity references as shown below can be safely serialized. This feature is only 
 ### Valid entity references:
 
 ```java
-public class Parent extends Component  {
+public class ComponentWithTooManyEntities extends Component  {
     public Entity entity;
     public Bag<Entity> entities = new Bag<>();
 
