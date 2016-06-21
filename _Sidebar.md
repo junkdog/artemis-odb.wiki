@@ -7,13 +7,14 @@
   * [[World]]
   * [[Entity]]
   * [[Component]]
+  * [[Aspect]]
   * [[System]]
     * [[Overview|System types]]
-    * [[Aspect]]
     * [[AspectSubscriptionManager]]
     * [[ComponentMapper]] 
     * [[EntityLinkManager]]
     * [[Dependency Injection|@Wire]]
+  * [[Annotations]]
 - **Advanced**
   * Mature API
     * [[Weaving|Bytecode-weaving]]
