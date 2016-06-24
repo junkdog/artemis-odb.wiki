@@ -47,7 +47,7 @@ Consider our component:
 ```java
 @PooledWeaver
 public class InheritScale extends Component {
-    @EntityId public int target;
+    @EntityId public int target = -1;
 }
 ```
 
