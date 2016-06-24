@@ -1,4 +1,4 @@
-## Run-time
+## run-time
 
 #### @AspectDescriptor
 Injects aspect-related types. See [[Dependency Injection|@Wire]] for more info.
@@ -102,7 +102,7 @@ For more options, see [[@Wire]].
 
 
 ## compile-time
-Annotations are processed by the maven or gradle plugin. Plugin setup is described on [[Bytecode weaving]]. All compile-time annotations work directly on class files. No source files are generated or modified.
+Annotations are processed by the maven or gradle plugin. Plugin setup is described in [[Bytecode weaving]]. All compile-time annotations work directly on class files. No source files are generated or modified.
 
 
 #### @PooledWeaver
