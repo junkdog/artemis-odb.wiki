@@ -20,7 +20,7 @@ public class ProlongedLife extends Component {
 }
 ```
 
-Without `@Transient`, explicit component removal is instantaneous:
+Without `@DelayedComponentRemoval`, explicit component removal is instantaneous:
 
 ```java
 world.getAspectSubscriptionManager()
