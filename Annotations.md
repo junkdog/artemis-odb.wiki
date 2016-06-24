@@ -32,7 +32,7 @@ world.getAspectSubscriptionManager()
         @Override
         public void removed(IntBag entities) {
             for (int i = 0, s = entities.size(); s > i; i++) {
-                // without @DelayedCompoentRemoval on ProlongedLife,
+                // without @DelayedComponentRemoval on ProlongedLife,
                 // this may be null
                 ProlongedLife pf = prolongedLifeMapper.get(entities.get(i));
                 
