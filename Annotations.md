@@ -33,7 +33,7 @@ world.getAspectSubscriptionManager()
 ```
 
 #### @EntityId
-Marks an `int` or `IntBag` fields as holding entities. [[Serialization]] and [[EntityLinkManager]] both use this annotation.
+Marks an `int` or `IntBag` field as entity references. [[Serialization]] and [[EntityLinkManager]] both use this annotation. `Entity` and `Bag<Entity>` naturally don't require this annotation.
 
 ```java
 @PooledWeaver
