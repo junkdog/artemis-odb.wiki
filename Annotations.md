@@ -14,6 +14,15 @@ private EntityTransmuter transmuter;
 Ensuring removed components are retrievable until all SubscriptionListeners have been informed.
 
 ```java
+@Transient
+public class Renderable extends Component {
+    public Sprite sprite;
+}
+```
+
+Without `@Transient`, explicit component removal is instantaneous:
+
+```java
 world.getAspectSubscriptionManager()
     .get(Aspect.all(Renderable.class))
     .addSubscriptionListener(new SubscriptionListener() {
