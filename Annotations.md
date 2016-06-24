@@ -14,9 +14,9 @@ private EntityTransmuter transmuter;
 Ensuring removed components are retrievable until all SubscriptionListeners have been informed.
 
 ```java
-@Transient
-public class Renderable extends Component {
-    public Sprite sprite;
+@DelayedComponentRemoval
+public class ProlongedLife extends Component {
+    public float life;
 }
 ```
 
@@ -24,7 +24,7 @@ Without `@Transient`, explicit component removal is instantaneous:
 
 ```java
 world.getAspectSubscriptionManager()
-    .get(Aspect.all(Renderable.class))
+    .get(Aspect.all(ProlongedLife.class))
     .addSubscriptionListener(new SubscriptionListener() {
         @Override
         public void inserted(IntBag entities) {}
@@ -32,9 +32,9 @@ world.getAspectSubscriptionManager()
         @Override
         public void removed(IntBag entities) {
             for (int i = 0, s = entities.size(); s > i; i++) {
-                // without @DelayedCompoentRemoval on Renderable,
+                // without @DelayedCompoentRemoval on ProlongedLife,
                 // this may be null
-                Renderable renderable = renderableMapper.get(entities.get(i));
+                ProlongedLife pf = prolongedLifeMapper.get(entities.get(i));
                 
             }
         }
