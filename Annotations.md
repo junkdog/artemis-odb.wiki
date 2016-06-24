@@ -132,7 +132,7 @@ public class Size extends PooledComponent {
 ```
 
 #### @PreserveProcessVisiblity
-Annotation for preserving the access visibiliy of `process(e)`. Necessary if an external class invokes the system's per entity-process method directly.
+Preserves the access visibility of the annotated system's `process(e)` method. Necessary if an external class needs to invoke the method directly. 
 
 
 #### @Profile
