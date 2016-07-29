@@ -4,7 +4,7 @@ Create aspects using `Aspect#all`, `Aspect#one` and `Aspect#empty`.
 
 ```java
 public class MovementSystem extends EntityProcessingSystem {
-	public MoveEntitiesSystem() {
+	public MovementSystem() {
 		super(Aspect.all(Position.class, Velocity.class));
 	}
 }
