@@ -9,10 +9,10 @@ The module is the recommended serializer when you do not (want to) use LibGDX an
 1. Include `artemis-odb-serializer-json` module in your gradle/maven configuration.
 1. Add the required manager and configure a backend: 
 ```java
-     final WorldSerializationManager worldSerializationManager
+     final WorldSerializationManager manager
                = new WorldSerializationManager();
      new World(new WorldConfiguration().setSystem(manager));
-     worldSerializationManager.setSerializer(new JsonArtemisSerializer(world))
+     manager.setSerializer(new JsonArtemisSerializer(world))
 ```
 
 #### Load from file
