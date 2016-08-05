@@ -7,7 +7,8 @@ public class ComponentWithTooManyEntities extends Component  {
     public Entity entity;
     public Bag<Entity> entities = new Bag<>();
 
-    @EntityId public int parentId = -1; // -1 is the preferred convention for "no entity"
+    // -1 is the preferred convention for "no entity"
+    @EntityId public int parentId = -1;
     @EntityId public IntBag entityIds = new IntBag();  
 }
 ```
