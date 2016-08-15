@@ -1,5 +1,3 @@
-This system is only included in 2.0.0-RC1 (and any future releases).
-
 ## About
 
 An optional system tracking relationships between entities. Components with [[fields referencing other entities | Entity References and Serialization]] are automatically registered and tracked; [per-field listeners](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/link/LinkListener.java) can supplement the system with additional logic.
