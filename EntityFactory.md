@@ -1,3 +1,15 @@
+## DEPRECATED and removed in 2.0.0
+
+
+There are many problems with current entity factories:
+- entity factory definitions are still verbose
+- no default way of attaching logic to entity factory instances (onCreate etc).
+- they deal with single entities; in my experience, a _conceptual entity_ that we want to express in entity factories, in fact, span multiple entities. (current project; 38 prefabs, of which only 2 deal with a single entity)
+- type-erasure lures behind extended interfaces, requiring the developer to organize their method calls according to interface hierarchy
+- no default and automatic way of attaching annotation processors to IDE:s, gradle and maven + interop between IDE+gradle/maven.
+- annotation processors have limited introspective capabilities
+
+
 ### Summary
 
 Entity factories offer a simple, but efficient method for creating entities with a predefined component composition. Each factory is backed by an Archetype instance, ensuring fast insertion into Entity Systems.
