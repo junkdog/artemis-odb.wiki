@@ -1,4 +1,4 @@
-Entity references as shown below can be safely serialized. This feature is only for serialization, and the [[EntityLinkManager]] - since 2.0.0-RC1. [[EntityLinkManager]] can be configured to protect your references from dangling when entities go out of scope.
+Entity references as shown below can be safely serialized. This feature is only for serialization and the [[EntityLinkManager]]. [[EntityLinkManager]] can be configured to protect your references from dangling when entities go out of scope.
 
 ### Valid entity references:
 
