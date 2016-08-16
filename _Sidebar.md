@@ -16,22 +16,17 @@
     * [[Dependency Injection|@Wire]]
   * [[Annotations]]
 - **Advanced**
-  * Mature API
-    * [[Weaving|Bytecode-weaving]]
-      * [[Getting started|Weave Automation]]
-      * [[Pooling|@PooledWeaver]]
-      * [[Hotspot Optimization]]
-      * [[System Profiling|@Profile]]
-    * [[Entity Transmuter|Entity Transmuter]]
-    * [[Writing Plugins]]
-    * [[Archetype]]
-    * [[InvocationStrategy]]
-  * Unstable API
-    * [[Serialization]]
-    * [[Customized injection]]
-  * Discouraged API
-    * [[Entity Factory|EntityFactory]]
-    * [[Struct Emulation|Packed-Weaver]]
+  * [[Weaving|Bytecode-weaving]]
+    * [[Getting started|Weave Automation]]
+    * [[Pooling|@PooledWeaver]]
+    * [[Hotspot Optimization]]
+    * [[System Profiling|@Profile]]
+  * [[Entity Transmuter|Entity Transmuter]]
+  * [[Writing Plugins]]
+  * [[Archetype]]
+  * [[InvocationStrategy]]
+  * [[Serialization]]
+  * [[Customized injection]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
