@@ -98,7 +98,7 @@ public class Affix extends Component {
 }
 ```
 
-#### Assert entity references in contrainers are alive
+#### Assert entity references in containers are alive
 
 ```java
 public class ChildRenderable extends PooledComponent {
