@@ -22,8 +22,9 @@
     * [[Hotspot Optimization]]
     * [[System Profiling|@Profile]]
   * [[Serialization]]
-    * [[libgdx|libgdx-JSON]]
-    * [[agnostic|other-JSON]]
+    * [[libgdx|libgdx-JSON]] (JSON)
+    * [[agnostic|other-JSON]] (JSON)
+    * [[kryo|Kryo-Serialization]] (binary)
     * [[Serializable Data Types]]
     * [[Entity References|Entity References and Serialization]]
   * [[Entity Transmuter]]
