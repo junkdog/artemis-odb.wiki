@@ -24,12 +24,12 @@ EntitySubscription subscription = asm.get(Aspect.all(ComponentY.class));
 
 subscription.addSubscriptionListener(new EntitySubscription.SubscriptionListener() {
     @Override
-    public void inserted(ImmutableBag<Entity> entities) {
+    public void inserted(IntBag entities) {
         // code
     }
 
     @Override
-    public void removed(ImmutableBag<Entity> entities) {
+    public void removed(IntBag entities) {
         // code
     }
 });
