@@ -8,5 +8,6 @@ Maybe you want to more granular control over system invocations, feed certain sy
 - Wrapping the world in an FSM, acting on game state.
 
 
-#### See also
+#### Source links
 - [SystemInvocationStrategy.java](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/SystemInvocationStrategy.java)
+- [default implementation](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/InvocationStrategy.java)
