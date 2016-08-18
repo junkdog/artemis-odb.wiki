@@ -6,3 +6,7 @@ Maybe you want to more granular control over system invocations, feed certain sy
 - Separation of logic and rendering.
 - Fault-tolerant editors, reverting to previously known working state in case of error.
 - Wrapping the world in an FSM, acting on game state.
+
+
+#### See also
+- [SystemInvocationStrategy.java](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/SystemInvocationStrategy.java)
