@@ -1,4 +1,4 @@
-### Dependency Injecting
+### Dependency Injection
 
 artemis-odb automatically injects the following types into entity systems, during initialization.
 
