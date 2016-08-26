@@ -23,7 +23,7 @@ Add to your core module:
     }
 ```
 
-See [[weave automation with gradle|Weave-Automation]] and [[annotation processing|Annotation-Processor]]  to enable optional advanced features!
+See [[weave automation with gradle|Weave-Automation]] and [[annotation processing|Annotation-Processor]] `1.4.0 only` to enable optional advanced features!
 
 ### GWT
 
