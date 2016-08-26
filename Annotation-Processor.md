@@ -1,5 +1,7 @@
 ## Configuring the Annotation Processor
 
+`1.4.0` users only. `2.0.0` users do not use the annotation processor.
+
 #### Maven 
 `+gwt, +desktop, +android, +ios`
 
