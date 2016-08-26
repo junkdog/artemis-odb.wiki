@@ -10,7 +10,7 @@
 </dependency>
 ```
 
-See [[weave automation with maven|Weave-Automation]] and [[annotation processing|Annotation-Processor]] to enable optional advanced features!
+See [[weave automation with maven|Weave-Automation]] and [[annotation processing|Annotation-Processor]] `1.4.0 only` to enable optional advanced features!
 
 
 ### Gradle
