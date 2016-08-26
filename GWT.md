@@ -8,9 +8,9 @@ Add Artemis to your GWT module build process.
 
 ```
   dependencies {
-        compile "net.onedaybeard.artemis:artemis-odb-gwt:1.4.0"
-        compile "net.onedaybeard.artemis:artemis-odb-gwt:1.4.0:sources"
-        compile "net.onedaybeard.artemis:artemis-odb:1.4.0:sources"
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:2.0.0"
+        compile "net.onedaybeard.artemis:artemis-odb-gwt:2.0.0:sources"
+        compile "net.onedaybeard.artemis:artemis-odb:2.0.0:sources"
 }
 ```
 
@@ -35,7 +35,7 @@ See below for a rough outline of the steps required for PlayN, refer to the quic
 Summary:
 * Add artemis to project main gwt.xml file (see above).
 * Add artemis pom dependencies + source.
-* Add pom dependency for gwt-user, identical to Artemis gwt version (currently 2.6.0)
+* Add pom dependency for gwt-user, identical to Artemis gwt version (currently 2.6.1)
 * Tweak maven gwt plugin to get the artemis-odb reflection helper to work:
 
 ```xml
