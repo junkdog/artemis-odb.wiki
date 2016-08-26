@@ -8,7 +8,7 @@ WIP
 
 - [ ] Replace `ComponentMapper#getSafe` with `ComponentMapper#get()`, which is now safe.
 - [ ] Replace `Entity#edit().deleteEntity()` with `World.deleteEntity(entity)`.
-- [ ] Migrate away from `EntityFactories`, see [#428](https://github.com/junkdog/artemis-odb/issues/427#issuecomment-217629020).
+- [ ] Migrate away from `EntityFactories`, see [#428](https://github.com/junkdog/artemis-odb/issues/427#issuecomment-217629020). Consider using [entity deserialization] instead.
 - [ ] Remove usages of `PackedComponent` and `@PackedWeaver`. They had no benefit.
 - [ ] Add public no-arg constructor to all components.
 - [ ] maven/gradle/ide dependencies:
