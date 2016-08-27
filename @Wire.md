@@ -6,7 +6,7 @@ artemis-odb automatically injects the following types into entity systems, durin
 - [[Component mappers|ComponentMapper]]
 - [[Entity systems|System]]
 - Or just register [[any object|Injecting non-artemis dependencies]] for injection
-- Decorate fields with `@AspectDescriptor` to inject `Aspect`, `Aspect.Builder`, `EntitySubscription`, `EntityTransmuter` instances (since 2.0.0-RC3)
+- Decorate fields with `@AspectDescriptor` to inject `Archetype`, `Aspect`, `Aspect.Builder`, `EntitySubscription`, `EntityTransmuter` instances
 
 ```java
 public class MySystem extends ... {
