@@ -29,6 +29,15 @@ Tikotep will leave his village to find out what happens.  <br/>
 He is not prepared to see what he will find. <br/>
 - [forum](http://forums.tigsource.com/index.php?topic=46496.0)
 
+#### Dynasty by [@DaanVanYperen][dvy] and Flaterectomy.
+
+[[http://ludumdare.com/compo/wp-content/uploads/2016/08/dynasty-game.gif|width=450px]]
+
+Rogue-like-like Pyramid Simulator
+- [ludum dare](http://ludumdare.com/compo/2016/08/29/camels-elephants-aliens/)
+- [source](https://github.com/DaanVanYperen/odb-dynasty)
+- [play](http://www.mostlyoriginal.net/play-dynasty/)
+
 #### [Arktrail][ark] by [@DaanVanYperen][dvy]
 [[http://ludumdare.com/compo/wp-content/compo2//375043/22396-shot2.png-eq-900-500.jpg|width=450px]]
 
