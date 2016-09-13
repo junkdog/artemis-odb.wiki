@@ -6,7 +6,7 @@ The Fluid Entity API provides a convenient way to assemble and interact with you
 ```java
   E(entityId)
       .tag("boss")
-      .groups("enemy")
+      .groups("enemy", "treasure")
       .pos(10,10)
       .animSprite("junkdog")
       .animLayer(1000)
