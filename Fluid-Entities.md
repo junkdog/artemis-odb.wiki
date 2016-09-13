@@ -5,6 +5,7 @@ The Fluid Entity API provides a convenient way to assemble and interact with you
 - [[Quick introduction|Fluid Entity Introduction]]
 - [[Getting Started|Fluid Entity Build]]
 - [[Basic API overview|Fluid Entity Interface]]
+- [[Convenience API overview|Fluid Entity Convenience Interface]]
 
 FAQ
 - [[What components/fields will be exposed?|Fluid Entity Scanner Workings]]
