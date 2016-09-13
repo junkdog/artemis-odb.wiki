@@ -24,9 +24,10 @@ Conventions:
 
 given `Anim .. { public Cell cell; }`
 
-Getting:
+Example:
 ```java
-Cell cell = E(Id).animCell();
+Cell cell = E(entityId).animCell();
+E(entityId).animCell(cell);
 ```
 
 Conventions:
@@ -35,12 +36,21 @@ Conventions:
 
 **Access component method**
 
-given  `Anim .. { public Vector getXY() { .. } }`
+given  
+```
+class Anim extends Component
+{ 
+  public Vector getXY() { .. } 
+  public void setXY(int x, int y) { .. }  
+  public void setXY(Vector v) { .. }  
+}
 
-Getting:
+Example:
 ```java
 e = E(Id);
 Vector v2 = e.posXY();
+e.PosXY(5,5);
+e.PosXY(v2);
 ```
 
 Conventions:
