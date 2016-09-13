@@ -7,5 +7,5 @@ The Fluid Entity API provides a convenient way to assemble and interact with you
 - [[Basic API overview|Fluid Entity Interface]]
 
 FAQ
-- [[How are component/field naming clashes resolved|Fluid Entity Ambiguity]]
+- [[How are component/field naming clashes resolved?|Fluid Entity Ambiguity]]
 - [[What components/fields will be exposed?|Fluid Entity Scanner Workings]]
