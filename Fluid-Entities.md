@@ -4,5 +4,5 @@ The Fluid Entity API provides a convenient way to assemble and interact with you
 
 - [[Quick introduction|Fluid Entity Introduction]]
 - [[Getting Started|Fluid Entity Build]]
-- [[Interface overview and conventions|Fluid Entity Interface]]
+- [[Basic API overview|Fluid Entity Interface]]
 - [[How are component/field naming clashes resolved|Fluid Entity Ambiguity]]
