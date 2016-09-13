@@ -2,7 +2,8 @@
 
 ### Obtain fluid interface
 
-In your systems, statically import `com.artemis.E`. This exposes `E(entityId)`
+1. In your systems, statically import `com.artemis.E`. This exposes `E(entityId)`. 
+1. Make sure `com.artemis.SuperMapper` is one of the first systems in your world!
 
 ### Usage
 
