@@ -6,9 +6,11 @@
 4. You add `SuperMapper` as the first system to your world (or before the first system using `E(entityId).`.
 5. Done! You can now [[start using `E(id).` within your systems|Fluid Entity Using E]].
 
+## Maven & Gradle
+
 - [[Maven instructions|Fluid Entity Maven]]
 - [[Gradle instructions|Fluid Entity Gradle]]
 
-## I'm not using Gradle or Maven
+## Other?
 
 Only Gradle and Maven are supported at this time. You can try writing a plugin, which is beyond the scope of the wiki.
