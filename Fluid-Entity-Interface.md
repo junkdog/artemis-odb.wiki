@@ -49,8 +49,7 @@ Example:
 ```java
 e = E(Id);
 Vector v2 = e.posXY();
-e.PosXY(5,5);
-e.PosXY(v2);
+e.posXY(5,5).posXY(new Vector(10,10));
 ```
 
 Conventions:
