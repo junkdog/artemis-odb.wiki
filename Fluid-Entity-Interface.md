@@ -83,6 +83,7 @@ Components without public fields and methods are considered flags.
 E(id).invisible(false); // remove
 E(id).invisible(true); // add
 boolean invisible = E(id).isInvisible(true); // invisible?
+```
 
 ### Call overview
 
