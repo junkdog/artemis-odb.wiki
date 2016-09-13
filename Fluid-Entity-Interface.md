@@ -10,7 +10,15 @@
 Fluid interface directly exposes methods to create, remove, and access and alter components it knows about.
 Method calls can be chained. `E(entityId).pos(5,5).angle(10).anim("monkey")`.
 
-### Basic calls
+### Component lifecycle
+
+given `class Pos extends Component {}`
+
+**Add component**
+
+```java
+E(id).pos();
+```
 
 **Access component**
 
@@ -20,6 +28,14 @@ Pos pos = E(entityId)._pos();
 
 Conventions:
 - Returns null if no component exists.
+
+**Remove component**
+
+```java
+E(id).removePos()
+```
+
+### Exposed fields and methods
 
 **Access component field**
 
@@ -57,11 +73,16 @@ Conventions:
 - This call creates missing components to avoid NPE checks.
 - See internals below for conventions generating field getters/setters.
 
-**Check component exists**
+### Flag components
 
-```java
-E(id).hasPos()
+Components without public fields and methods are considered flags.
+
+`class Invisible extends Component {}`
+
 ```
+E(id).invisible(false); // remove
+E(id).invisible(true); // add
+boolean invisible = E(id).isInvisible(true); // invisible?
 
 ### Call overview
 
