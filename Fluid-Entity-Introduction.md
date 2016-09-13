@@ -3,6 +3,16 @@
 
 The Fluid Entity API provides a convenient way to assemble and interact with your entities, making code less verbose, improving readability.
 
+```java
+  E(entityId)
+      .tag("boss")
+      .groups("enemy")
+      .pos(10,10)
+      .animSprite("junkdog")
+      .animLayer(1000)
+      .invisible(true);
+```
+
 ### When to use
 
 - You want to rapidly create prototypes (shotgun development) or jam games. 
