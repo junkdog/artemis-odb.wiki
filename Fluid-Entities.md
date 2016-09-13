@@ -10,3 +10,5 @@ FAQ
 - [[What components/fields will be exposed?|Fluid Entity Scanner Workings]]
 - [[How are component/field naming clashes resolved?|Fluid Entity Ambiguity]]
 - [[What if I want to move away from fluid API?|Fluid Api Brexit]]
+- [[How do I use it for my generic library?|Fluid Api In Library]]
+- [[How can I have multiple different fluid interfaces?|Fluid Api In Library]]
