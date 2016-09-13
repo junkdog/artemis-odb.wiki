@@ -27,6 +27,7 @@
     * [[kryo|Kryo-Serialization]] (binary)
     * [[Serializable Data Types]]
     * [[Entity References|Entity References and Serialization]]
+  * [[Fluid Entities]]
   * [[Entity Transmuter]]
   * [[InvocationStrategy]]
   * [[Archetype]]
