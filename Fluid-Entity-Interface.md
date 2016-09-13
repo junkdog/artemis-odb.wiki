@@ -28,7 +28,7 @@ Example:
 ```java
 Cell cell = E(entityId).animCell();
 E(entityId).animCell(cell);
-```
+````
 
 Conventions:
 - This call creates missing components to avoid NPE checks.
@@ -44,7 +44,7 @@ class Anim extends Component
   public void setXY(int x, int y) { .. }  
   public void setXY(Vector v) { .. }  
 }
-
+```
 Example:
 ```java
 e = E(Id);
