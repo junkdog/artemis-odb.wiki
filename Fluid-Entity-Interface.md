@@ -4,6 +4,7 @@
 
 1. In your systems, statically import `com.artemis.E`. This exposes `E(entityId)`. 
 1. Make sure `com.artemis.SuperMapper` is one of the first systems in your world!
+1. Obtain it within your systems, during initialization or world processing cycle!
 
 ## Obtaining `E()`
 
@@ -123,3 +124,4 @@ boolean invisible = E(id).isInvisible(true); // invisible?
 | Flag (empty) `Invisible` | `E ::invisible(boolean create)` | see parameter | components with no public fields and methods are treated as flags. Additional to `E::invisible()`  |
 | Flag (empty) `Invisible` | `E ::isInvisible()` | - | Returns `true` if has component `false if not.  |
 | `public` `int Pos::misc(z)` | `int ::misc(z)` | - | methods with both parameters and return type are exposed as getters, UNLESS [[@Fluid]](swallowGettersWithParameters=true). |
+| anything static, abstract, volatile | ignored | - | - |
