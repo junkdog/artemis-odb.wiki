@@ -113,7 +113,6 @@ boolean invisible = E(id).isInvisible(true); // invisible?
 | on component | Exposed as | if missing | comments |
 |------------------|-------------|------------|---|
 | `Pos` | `E ::pos()` | create | chainable |
-| `Pos` | `E ::pos(E e2)` | mirror `e2` | chainable |
 | `Pos` | `Pos E::_pos()` | null | Getter. |
 | `Pos.x` | `int E::posX()` | create | chainable |
 | `Pos.x` | `E E::posX(x)` | create | getter |
