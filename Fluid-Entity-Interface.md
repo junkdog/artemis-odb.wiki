@@ -104,4 +104,4 @@ boolean invisible = E(id).isInvisible(true); // invisible?
 | `public` `float Pos::getDepth()` | `float E::posDepth()` | create | getter |
 | Flag (empty) `Invisible` | `E ::invisible(boolean create)` | see parameter | components with no public fields and methods are treated as flags. Additional to `E::invisible()`  |
 | Flag (empty) `Invisible` | `E ::isInvisible()` | - | Returns `true` if has component `false if not.  |
-| `public` `int Pos::misc(z)` | `int ::misc(z)` | - | methods with both parameters and parent component as return type are exposed as getters. |
+| `public` `int Pos::misc(z)` | `int ::misc(z)` | - | methods with both parameters and return type are exposed as getters. |
