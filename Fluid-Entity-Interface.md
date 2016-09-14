@@ -12,7 +12,9 @@
 
 Pass `entityId` or `entity` to `E(..)`.
 
-`E(entityId).pos(5,5).angle(10).anim("monkey")`.
+```java
+E(entityId).pos(5,5).angle(10).anim("monkey")
+````
 
 Fluid interface directly exposes methods to create, remove, and access and alter components it knows about.
 Method calls can be chained. 
