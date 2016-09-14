@@ -5,10 +5,28 @@
 1. In your systems, statically import `com.artemis.E`. This exposes `E(entityId)`. 
 1. Make sure `com.artemis.SuperMapper` is one of the first systems in your world!
 
-### Usage
+## Obtaining `E()`
+
+### For editing
+
+Pass `entityId` or `entity` to `E(..)`.
+
+`E(entityId).pos(5,5).angle(10).anim("monkey")`.
 
 Fluid interface directly exposes methods to create, remove, and access and alter components it knows about.
-Method calls can be chained. `E(entityId).pos(5,5).angle(10).anim("monkey")`.
+Method calls can be chained. 
+
+### For creation
+
+Omit the id.
+
+```java
+E().pos(50,50).entity();
+```
+
+Finish the chain with `entity()` or `id()` to obtain a reference to the entity
+
+## Using `E()`
 
 ### Component lifecycle
 
