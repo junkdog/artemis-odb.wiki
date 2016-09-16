@@ -61,8 +61,16 @@ Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-ar
     fluid {
          generatedSourcesDirectory = fluidOutputDir
          classpath = sourceSets.main.compileClasspath
-         preferences.prefixComponentGetter = "get" // Customize prefix default: E::[get]Pos()
-         preferences.swallowGettersWithParameters = false // global setting. overridden by @Fluid annotation.
+
+         // optional parameters. Uncomment to activate.
+         // preferences.prefixComponentGetter = "_" // prefix for E::[get]pos()
+         // preferences.prefixComponentCreate = "" // prefix for E::[]pos()
+         // preferences.prefixComponentHas = "has" // prefix for E::[has]Pos()
+         // preferences.prefixComponentRemove = "remove" // prefix for E::[remove]Pos()
+         // preferences.generateTagMethods = true // add tag convenience methods.
+         // preferences.generateGroupMethods = true // add group convenience methods.
+         // preferences.generateBooleanComponentAccessors = true // Generate boolean accessors for flag components?
+         // preferences.swallowGettersWithParameters = false // global setting. overridden by @Fluid annotation.
     }
     compileJava.dependsOn fluid
     
