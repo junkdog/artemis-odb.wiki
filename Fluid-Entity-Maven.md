@@ -21,6 +21,12 @@ We recommend making a multi-module maven project and not fighting the Maven conv
                         <goals><goal>generate</goal></goals>
                     </execution>
                 </executions>
+                <configuration>
+                    <preferences>
+                        <prefixComponentGetter>get</prefixComponentGetter>
+                        <swallowGettersWithParameters>false</swallowGettersWithParameters>
+                    </preferences>
+                </configuration>
             </plugin>
         </plugins>
     </build>
