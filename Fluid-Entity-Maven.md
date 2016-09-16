@@ -23,7 +23,21 @@ We recommend making a multi-module maven project and not fighting the Maven conv
                 </executions>
                 <configuration>
                     <preferences>
-                        <prefixComponentGetter>get</prefixComponentGetter>
+                        <!-- prefix for Pos E::[get]pos() -->
+                        <prefixComponentGetter>_</prefixComponentGetter>
+                        <!-- prefix for E E::[]pos() -->
+                        <prefixComponentCreate></prefixComponentCreate>
+                        <!-- prefix for boolean E::[has]Pos() -->
+                        <prefixComponentHas>has</prefixComponentHas>
+                        <!-- prefix for E E::[remove]Pos() -->
+                        <prefixComponentRemove>remove</prefixComponentRemove>
+                        <!-- add tag convenience methods to E -->
+                        <generateTagMethods>true</generateTagMethods>
+                        <!-- add group convenience methods to E -->
+                        <generateGroupMethods>true</generateGroupMethods>
+                        <!--  Generate boolean accessors for flag components? -->
+                        <generateBooleanComponentAccessors>true</generateBooleanComponentAccessors>
+                        <!-- global setting. overridden by @Fluid annotation. -->
                         <swallowGettersWithParameters>false</swallowGettersWithParameters>
                     </preferences>
                 </configuration>
