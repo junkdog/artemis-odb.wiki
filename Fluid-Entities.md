@@ -3,7 +3,7 @@ Feature currently under development for `2.1.0`, get it here [#460](https://gith
 The Fluid Entity API provides a convenient way to assemble and interact with your entities, making code less verbose, improving readability.
 
 - [[Quick introduction|Fluid Entity Introduction]]
-- [[Getting Started|Fluid Entity Build]]
+- [[Getting Started|Fluid Entity Build]] ([[Maven|Fluid-Entity-Maven]] | [[Gradle|Fluid-Entity-Gradle]])
 - [[Basic API overview|Fluid Entity Interface]]
 - [[Convenience API overview|Fluid Entity Convenience Interface]]
 
