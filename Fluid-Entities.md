@@ -13,3 +13,4 @@ FAQ
 - [[What if I want to move away from fluid API?|Fluid Api Brexit]]
 - [[Using in library AND game?|Fluid Api In Library]]
 - [[How can I have multiple different fluid interfaces?|Fluid Api In Library]]
+- [[GWT Support?|Fluid Api GWT]]
