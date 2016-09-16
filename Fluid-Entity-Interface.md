@@ -44,7 +44,7 @@ E(id).pos();
 **Access component**
 
 ```java
-Pos pos = E(entityId)._pos();
+Pos pos = E(entityId).getPos();
 ```
 
 Conventions:
@@ -113,7 +113,7 @@ boolean invisible = E(id).isInvisible(true); // invisible?
 | on component | Exposed as | if missing | comments |
 |------------------|-------------|------------|---|
 | `Pos` | `E ::pos()` | create | chainable |
-| `Pos` | `Pos E::_pos()` | null | Getter. |
+| `Pos` | `Pos E::getPos()` | null | Getter. |
 | `Pos.x` | `int E::posX()` | create | chainable |
 | `Pos.x` | `E E::posX(x)` | create | getter |
 | `public` `Pos::set(x,y)` | `E E::pos(x,y)` | create | chainable |
