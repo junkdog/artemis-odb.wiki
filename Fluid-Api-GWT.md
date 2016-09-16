@@ -1,4 +1,4 @@
-## Will the fluid interface work in GWT?
+## Will the fluid interface work with GWT/HTML target?
 
 GWT is supported.
 
