@@ -122,7 +122,7 @@ boolean invisible = E(id).isInvisible(true); // invisible?
 | `public` `int Pos::getX()` | `int E::posX()` | create | getter |
 | `public` `Pos::setDepth(z)` | `E E::posDepth(z)` | create | chainable |
 | `public` `float Pos::getDepth()` | `float E::posDepth()` | create | getter |
-| Flag (empty) `Invisible` | `E ::invisible(boolean create)` | see parameter | components with no public fields and methods are treated as flags. Additional to `E::invisible()`  |
+| Flag (empty) `Invisible` | `E ::invisible(boolean value)` | create if `true` remove if `false` | components with no public fields and methods are treated as flags. Additional to `E::invisible()`  |
 | Flag (empty) `Invisible` | `E ::isInvisible()` | - | Returns `true` if has component `false if not.  |
 | `public` `int Pos::misc(z)` | `int ::misc(z)` | - | methods with both parameters and return type are exposed as getters, UNLESS [[@Fluid]](swallowGettersWithParameters=true). |
 | anything static, abstract, volatile | ignored | - | - |
