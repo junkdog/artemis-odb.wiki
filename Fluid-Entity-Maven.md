@@ -8,7 +8,7 @@ We recommend making a multi-module maven project and not fighting the Maven conv
 1. package your game in another artefact, example: `my-systems`
 1. Add `my-components` as a dependency to `my-systems`
 1. Add the following odb fluid plugin to `my-systems`:
-```
+```xml
  <build>
         <plugins>
             <plugin>
