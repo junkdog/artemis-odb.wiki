@@ -59,8 +59,10 @@ Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-ar
     sourceSets.main.java.srcDirs = ["src/",fluidOutputDir]
     
     fluid {
-        generatedSourcesDirectory = fluidOutputDir
-        classpath = sourceSets.main.compileClasspath
+         generatedSourcesDirectory = fluidOutputDir
+         classpath = sourceSets.main.compileClasspath
+         preferences.prefixComponentGetter = "get" // Customize prefix default: E::[get]Pos()
+         preferences.swallowGettersWithParameters = false // global setting. overridden by @Fluid annotation.
     }
     compileJava.dependsOn fluid
     
