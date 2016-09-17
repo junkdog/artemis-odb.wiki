@@ -25,3 +25,14 @@ class Rocket extends Component {
 ```
 
 Will become `E(id).myRocket().myRocketSize(10).removeMyRocket()`
+
+## Exclude component
+
+To exclude a component completely from the fluid interface:
+
+```
+@Fluid(exclude=true)
+class NotExposed extends Component {
+  ..
+}
+```
