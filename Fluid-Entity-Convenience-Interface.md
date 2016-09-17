@@ -23,3 +23,9 @@ E(entityId)
 ImmutableBag<String> groups = E(entityId).groups();
 boolean isBoss = E(entityId).isInGroup("boss");
 ```
+
+**Delete entity**
+
+```java
+E(entityId).deleteFromWorld();
+```
