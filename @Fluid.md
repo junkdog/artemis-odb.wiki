@@ -30,7 +30,7 @@ Will become `E(id).myRocket().myRocketSize(10).removeMyRocket()`
 
 To exclude a component completely from the fluid interface:
 
-```
+```java
 @Fluid(exclude=true)
 class NotExposed extends Component {
   ..
