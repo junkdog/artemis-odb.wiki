@@ -3,7 +3,7 @@
   * [[Introduction to Entity Component Systems|Introduction-to-Entity-Systems]]
   * [[Getting started|GettingStarted]]
   * [[Platform support|Module-Overview]]
-- **Basic**
+- **Beginner**
   * [[World]]
   * [[Entity]]
   * [[Component]]
@@ -15,22 +15,23 @@
     * [[EntityLinkManager]]
     * [[Dependency Injection|@Wire]]
   * [[Annotations]]
-- **Advanced**
-  * [[Weaving|Bytecode-weaving]]
-    * [[Getting started|Weave Automation]]
-    * [[Pooling|@PooledWeaver]]
-    * [[Hotspot Optimization]]
-    * [[System Profiling|@Profile]]
+- **Intermediate**
+  * [[Fluid Entities]]
   * [[Serialization]]
     * [[libgdx|libgdx-JSON]] (JSON)
     * [[agnostic|other-JSON]] (JSON)
     * [[kryo|Kryo-Serialization]] (binary)
     * [[Serializable Data Types]]
     * [[Entity References|Entity References and Serialization]]
-  * [[Fluid Entities]]
   * [[Entity Transmuter]]
-  * [[InvocationStrategy]]
   * [[Archetype]]
+- **Advanced**
+  * [[Weaving|Bytecode-weaving]]
+    * [[Getting started|Weave Automation]]
+    * [[Pooling|@PooledWeaver]]
+    * [[Hotspot Optimization]]
+    * [[System Profiling|@Profile]]
+  * [[InvocationStrategy]]
   * [[Writing Plugins]]
   * [[Customized injection]]
 - **Extensions and Libraries**
