@@ -18,11 +18,6 @@
 - **Intermediate**
   * [[Fluid Entities]]
   * [[Serialization]]
-    * [[libgdx|libgdx-JSON]] (JSON)
-    * [[agnostic|other-JSON]] (JSON)
-    * [[kryo|Kryo-Serialization]] (binary)
-    * [[Serializable Data Types]]
-    * [[Entity References|Entity References and Serialization]]
   * [[Entity Transmuter]]
   * [[Archetype]]
 - **Advanced**
