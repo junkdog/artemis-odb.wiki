@@ -9,7 +9,7 @@ This module provides serialization to binary format using [Kryo](https://github.
 ```java
      final WorldSerializationManager manager = WorldSerializationManager();
      World world = new World(new WorldConfiguration().setSystem(manager));
-     manager.setSerializer(new KryoArtemisSerializer(world))
+     manager.setSerializer(new KryoArtemisSerializer(world));
 ```
 
 ## Usage
