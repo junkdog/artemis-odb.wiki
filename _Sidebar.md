@@ -11,8 +11,8 @@
   * [[System]]
     * [[Available types|System types]]
     * [[Accessing Components|ComponentMapper]] 
-    * [[Dependency Injection|@Wire]]
 - **Intermediate**
+  * [[Dependency Injection|@Wire]]
   * [[Subscriptions|AspectSubscriptionManager]]
   * [[EntityLinkManager]]
   * [[Fluid Entities]]
