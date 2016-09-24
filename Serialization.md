@@ -1,9 +1,11 @@
-Makes saving and loading entities easy! 
+## Introduction
+The built in serialization API provides helps you persist your world to [[json|libgdx-JSON]] or [[binary|Kryo-Serialization]] format straight out of the box. It also provides a convenient way to [[code your own|Custom Serialization]].
 
-#### Backends
-- [[libgdx-JSON]] (recommended). Uses LibGDX, targets GWT/HTML.
-- [[other-JSON]] if you don't want to use LibGDX.
-- [[kryo|Kryo-Serialization]] Binary format using Kryo. Smaller!
+#### Getting started
+I want to generate:
+- [[json with html5 platform support|libgdx-JSON]] (recommended).
+- [[json without LibGDX|other-json]]
+- [[binary|Kryo-Serialization]]
 
 #### Details
 - [[Serializable Data Types]]
