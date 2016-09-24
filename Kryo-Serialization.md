@@ -26,7 +26,7 @@ This module provides serialization to binary format using [Kryo](https://github.
 #### Save to file
 
 ```java
-     final FileOutputStream fos = new FileOutputStream("level.json");
+     final FileOutputStream fos = new FileOutputStream("level.bin");
      manager.save(fos, new SaveFileFormat(entities));
 ```
 
