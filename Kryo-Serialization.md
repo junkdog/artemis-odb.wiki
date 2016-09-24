@@ -21,6 +21,8 @@ This module provides serialization to binary format using [Kryo](https://github.
      manager.load(is, SaveFileFormat.class);
 ```
 
+Anything already in the world is unaffected by the load, so you can incrementally load parts of a world.
+
 #### Save to file
 
 ```java
