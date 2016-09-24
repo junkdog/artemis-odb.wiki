@@ -12,18 +12,18 @@
     * [[Available types|System types]]
     * [[Accessing Components|ComponentMapper]] 
 - **Intermediate**
-  * [[Archetype]]
   * [[Annotations]]
   * [[Dependency Injection|@Wire]]
-  * [[Entity Transmuter]]
   * [[Fluid Entities]]
-  * [[Managed Links|EntityLinkManager]]
   * [[Pooling|@PooledWeaver]]
   * [[Subscriptions|AspectSubscriptionManager]]
   * [[Serialization]]
 - **Advanced**
+  * [[Archetype]]
   * [[Custom injection|Customized injection]]
   * [[Custom system invocation|InvocationStrategy]]
+  * [[Entity Transmuter]]
+  * [[Managed Links|EntityLinkManager]]
   * [[Weaving|Bytecode-weaving]]
   * [[Writing Plugins]]
 - **Extensions and Libraries**
