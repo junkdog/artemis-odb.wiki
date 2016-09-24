@@ -1,12 +1,10 @@
-#### artemis-odb-serializer-json-libgdx
+## artemis-odb-serializer-json-libgdx 
 
-Provides serialization for all platforms.
+The module is the recommended json serializer when using LibGDX or when you plan to target HTML5 now or in the future. Provides serialization for all odb platforms.
 
-#### When?
+## Setup
 
-The module is the recommended serializer when using LibGDX or when you plan to target HTMl5 now or in the future.
-
-#### Basic Setup
+### Register dependencies
 
 For Gradle LibGDX projects, add the following to your core module.
 
@@ -14,7 +12,7 @@ For Gradle LibGDX projects, add the following to your core module.
 
 To enable GWT support read the [[GWT instructions|libgdx-json-gwt]]
 
-#### Register the Serializer
+### Register the Serializer
 
 ```java
 WorldSerializationManager worldSerializationManager = new WorldSerializationManager();
@@ -27,11 +25,13 @@ WorldConfiguration worldConfig = new WorldConfigurationBuilder()
 
     world = new World(worldConfig);
 
-    // Set serializer
+    // Set default serializer
     worldSerializationManager.setSerializer(new JsonArtemisSerializer(world));
 ```
 
-#### To Json String
+## Using the serializer
+
+### Save World to Json String
 
 ```java
 private String subscriptionToJson(EntitySubscription subscription) {
@@ -42,7 +42,7 @@ private String subscriptionToJson(EntitySubscription subscription) {
 }
 ```
 
-#### Save to Local Storage
+### Save World to Local Storage
 
 ```java
 final EntitySubscription allEntities = world.getManager(AspectSubscriptionManager.class).get(Aspect.all());
@@ -62,7 +62,7 @@ try {
 
 **Local storage has a quota in most browsers!** [Article about local storage quota](http://www.html5rocks.com/en/tutorials/offline/quota-research/)
 
-#### Load from Local Storage
+### Load world from Local Storage
 
 ```java
 try {
