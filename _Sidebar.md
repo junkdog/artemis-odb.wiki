@@ -12,20 +12,20 @@
     * [[Available types|System types]]
     * [[Accessing Components|ComponentMapper]] 
 - **Intermediate**
-  * [[Dependency Injection|@Wire]]
-  * [[Subscriptions|AspectSubscriptionManager]]
-  * [[Managed Links|EntityLinkManager]]
-  * [[Fluid Entities]]
-  * [[Serialization]]
-  * [[Entity Transmuter]]
   * [[Archetype]]
   * [[Annotations]]
+  * [[Dependency Injection|@Wire]]
+  * [[Entity Transmuter]]
+  * [[Fluid Entities]]
+  * [[Managed Links|EntityLinkManager]]
   * [[Pooling|@PooledWeaver]]
+  * [[Subscriptions|AspectSubscriptionManager]]
+  * [[Serialization]]
 - **Advanced**
+  * [[Custom injection|Customized injection]]
+  * [[Custom system invocation|InvocationStrategy]]
   * [[Weaving|Bytecode-weaving]]
-  * [[InvocationStrategy]]
   * [[Writing Plugins]]
-  * [[Customized injection]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
