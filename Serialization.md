@@ -7,7 +7,8 @@ I want to generate:
 - [[json without LibGDX|other-json]]
 - [[binary|Kryo-Serialization]]
 
-#### Details
-- [[Serializable Data Types]]
-- [[Entity References and Serialization]]
+#### FAQ
+- [[What data types are supported?|Serializable Data Types]]
+- [[How are Entity References persisted?|Entity References and Serialization]]
+- [[Saving extra metadata|Serialization Metadata]]
 
