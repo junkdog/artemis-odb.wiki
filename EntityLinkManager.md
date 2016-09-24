@@ -10,7 +10,7 @@ What happens when a component refers to an entity and that entity gets deleted? 
 ## Usage
 
 1. Register `EntityLinkManager.class` with the World/WorldConfiguration.
-2. (Recommended) Setup [[artemis-odb-plugin|Weaving-Gradle]] to avoid slow reflection.
+2. (Recommended) Setup [[artemis-odb-plugin|Bytecode-weaving]] to avoid slow reflection.
 
 Components with [[fields referencing other entities|Entity References and Serialization]] will be automatically managed.
 
