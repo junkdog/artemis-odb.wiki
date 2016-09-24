@@ -10,6 +10,8 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 - Optional [[pooled|@PooledWeaver]] components, leveraged by [[bytecode weaving|Bytecode weaving]].
 - [[Serialization]], json or binary.
 - Convenient [[dependency matrices|Component Dependency Matrix]] for your components and systems.
+- [[Fluid interface generator|Fluid Entities]] for convenient entity access and assembly.
+- [[Managed Links|EntityLinkManager]] to clean up dead entity references.
 
 ### Quickstart
 - **[[Download Artemis|GettingStarted]]**
