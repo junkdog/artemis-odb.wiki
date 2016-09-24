@@ -13,7 +13,7 @@
     * [[Accessing Components|ComponentMapper]] 
     * [[Dependency Injection|@Wire]]
 - **Intermediate**
-  * [[AspectSubscriptionManager]]
+  * [[Subscriptions|AspectSubscriptionManager]]
   * [[EntityLinkManager]]
   * [[Fluid Entities]]
   * [[Serialization]]
