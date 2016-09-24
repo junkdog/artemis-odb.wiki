@@ -4,29 +4,12 @@ The module is the recommended json serializer when using LibGDX or when you plan
 
 ## Setup
 
-### Register dependencies
-
-For Gradle LibGDX projects, add the following to your core module.
-
-```compile "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:2.0.0"```
-
-To enable GWT support read the [[GWT instructions|libgdx-json-gwt]]
-
-### Register the Serializer
-
+1. Add `artemis-odb-serializer-libgdx` module as dependency to your gradle/maven configuration. To your core module for LibGDX projects.
+2. Add the required manager and configure the kryo backend:
 ```java
-WorldSerializationManager worldSerializationManager = new WorldSerializationManager();
-
-WorldConfiguration worldConfig = new WorldConfigurationBuilder()
-    .with(
-        worldSerializationManager
-        // ...your other systems/managers
-    ).build();
-
-    world = new World(worldConfig);
-
-    // Set default serializer
-    worldSerializationManager.setSerializer(new JsonArtemisSerializer(world));
+     final WorldSerializationManager manager = WorldSerializationManager();
+     World world = new World(new WorldConfiguration().setSystem(manager));
+     manager.setSerializer(new JsonArtemisSerializer(world))
 ```
 
 ## Using the serializer
