@@ -7,6 +7,7 @@ What happens when a component refers to an entity and that entity gets deleted? 
 - Remove referencing components when target entity dies.
 - Remove child entities when parent dies.
 
-## Getting started
+## Topics
 - [[Getting started|EntityLinkManager getting started]]
+- [[Listeners|EntityLinkManager Listeners]]
 - [[Advanced API|EntityLinkManager advanced]]
