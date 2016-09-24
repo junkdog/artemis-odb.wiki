@@ -1,4 +1,4 @@
-## artemis-odb-serializer-json-libgdx 
+## Introduction
 
 The module is the recommended json serializer when using LibGDX or when you plan to target HTML5 now or in the future. Provides serialization for all odb platforms.
 
