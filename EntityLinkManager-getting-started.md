@@ -3,7 +3,7 @@
 ### Setup
 
 1. Register `EntityLinkManager.class` with the World/WorldConfiguration.
-2. (Recommended) Setup [[artemis-odb-plugin|Bytecode-weaving]] to avoid slow reflection.
+2. (Recommended) Setup [[artemis-odb-plugin|Bytecode-weaving]] to avoid slow reflection calls.
 
 ### Usage
 
