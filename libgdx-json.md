@@ -5,7 +5,7 @@ The module is the recommended json serializer when using LibGDX or when you plan
 ## Setup
 
 1. Add `artemis-odb-serializer-libgdx` module as dependency to your gradle/maven configuration. To your core module for LibGDX projects.
-2. Add the required manager and configure the kryo backend:
+2. Add the required manager and configure the json backend:
 ```java
      final WorldSerializationManager manager = WorldSerializationManager();
      World world = new World(new WorldConfiguration().setSystem(manager));
