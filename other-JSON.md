@@ -23,6 +23,8 @@ It has no extra benefit over the LibGDX serializer, and lacks serializers for li
      manager.load(is, SaveFileFormat.class);
 ```
 
+Anything already in the world is unaffected by the load, so you can incrementally load parts of a world.
+
 #### Save to string
 
 ```java
