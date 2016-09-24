@@ -5,7 +5,7 @@ The optional serialization API provides helps you persist your world to [[json|l
 I want to generate:
 - [[json with html5 platform support|libgdx-JSON]] (recommended).
 - [[json without LibGDX|other-json]]
-- [[binary|Kryo-Serialization]]
+- [[binary with Kryo|Kryo-Serialization]]
 
 #### FAQ
 - [[Supported data types?|Serializable Data Types]]
