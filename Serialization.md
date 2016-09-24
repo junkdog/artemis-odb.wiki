@@ -8,7 +8,7 @@ I want to generate:
 - [[binary|Kryo-Serialization]]
 
 #### FAQ
-- [[What data types are supported?|Serializable Data Types]]
-- [[How are Entity References persisted?|Entity References and Serialization]]
-- [[Saving extra metadata|Serialization Metadata]]
+- [[Supported data types?|Serializable Data Types]]
+- [[Entity References supported?|Entity References and Serialization]]
+- [[Saving extra metadata?|Serialization Metadata]]
 
