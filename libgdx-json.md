@@ -14,7 +14,24 @@ The module is the recommended json serializer when using LibGDX or when you plan
 
 ## Using the serializer
 
-### Save World to Json String
+#### Load from file
+
+```java
+     final InputStream is = AnyClass.class.getResourceAsStream("level.json");
+     manager.load(is, SaveFileFormat.class);
+```
+
+#### Save to string
+
+```java
+     final StringWriter writer = new StringWriter();
+     manager.save(writer, new SaveFileFormat(entities));
+     String json = writer.toString();
+```
+
+`entities` is an IntBag with entity IDs defining the scope of the save operation.
+
+Full example:
 
 ```java
 private String subscriptionToJson(EntitySubscription subscription) {
@@ -24,6 +41,17 @@ private String subscriptionToJson(EntitySubscription subscription) {
 	return writer.toString();
 }
 ```
+
+#### Save to file
+
+
+```java
+     final PrintWriter writer = new PrintWriter("level.json", "UTF-8");
+     manager.save(writer, new SaveFileFormat(entities));
+     writer.close();
+```
+
+## Usage (Browser)
 
 ### Save World to Local Storage
 
