@@ -21,6 +21,8 @@ The module is the recommended json serializer when using LibGDX or when you plan
      manager.load(is, SaveFileFormat.class);
 ```
 
+Anything already in the world is unaffected by the load, so you can incrementally load parts of a world.
+
 #### Save to file
 
 
