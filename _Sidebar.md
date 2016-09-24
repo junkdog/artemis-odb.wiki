@@ -20,12 +20,9 @@
   * [[Entity Transmuter]]
   * [[Archetype]]
   * [[Annotations]]
+  * [[Pooling|@PooledWeaver]]
 - **Advanced**
   * [[Weaving|Bytecode-weaving]]
-    * [[Getting started|Weave Automation]]
-    * [[Pooling|@PooledWeaver]]
-    * [[Hotspot Optimization]]
-    * [[System Profiling|@Profile]]
   * [[InvocationStrategy]]
   * [[Writing Plugins]]
   * [[Customized injection]]
