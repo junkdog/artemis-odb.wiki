@@ -14,8 +14,6 @@ This module provides serialization to binary format using [Kryo](https://github.
 
 ## Usage
 
-## Usage examples
-
 #### Load from file
 
 ```java
