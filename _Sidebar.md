@@ -14,7 +14,7 @@
 - **Intermediate**
   * [[Dependency Injection|@Wire]]
   * [[Subscriptions|AspectSubscriptionManager]]
-  * [[EntityLinkManager]]
+  * [[Automated References|EntityLinkManager]]
   * [[Fluid Entities]]
   * [[Serialization]]
   * [[Entity Transmuter]]
