@@ -34,3 +34,5 @@ subscription.addSubscriptionListener(new EntitySubscription.SubscriptionListener
     }
 });
 ```
+
+See [[@DelayedComponentRemoval|Annotations]] if you need to components to be readable in listeners after the user removes them.
