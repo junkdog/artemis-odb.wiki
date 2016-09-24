@@ -9,5 +9,3 @@ public class ChildRenderable extends PooledComponent {
 }
 
 ```
-
-## Link behavior 
