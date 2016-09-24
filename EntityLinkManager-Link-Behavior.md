@@ -1,20 +1,6 @@
-## Advanced API for managed entity references
+## Link Behavior
 
-### Guard bags
-
-You can guard entity references in containers:
-
-```java
-public class ChildRenderable extends PooledComponent {
-    @EntityId @LinkPolicy(CHECK_SOURCE_AND_TARGETS)
-    public IntBag children = new IntBag();
-}
-
-```
-
-## Link behavior 
-
-### Excluding
+### Excluding links
 
 You can exclude links from being managed. Tune per relationship with [@LinkPolicy](https://github.com/junkdog/artemis odb/blob/master/artemis/src/main/java/com/artemis/annotations/LinkPolicy.java)
 
