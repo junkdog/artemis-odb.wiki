@@ -1,12 +1,10 @@
-#### When?
+## Introduction
 
 The module is the fallback serializer when you do not (want to) use LibGDX. For GWT/browser support use the [[libgdx-json]] module. 
 
 It has no extra benefit over the LibGDX serializer, and lacks serializers for libgdx classes.
 
-### How to
-
-#### Configure project for (de)serialization
+## Setup
 
 1. Include `artemis-odb-serializer-json` module in your gradle/maven configuration.
 1. Add the required manager and configure a backend: 
@@ -15,6 +13,8 @@ It has no extra benefit over the LibGDX serializer, and lacks serializers for li
      World world = new World(new WorldConfiguration().setSystem(manager));
      manager.setSerializer(new JsonArtemisSerializer(world))
 ```
+
+## Usage examples
 
 #### Load from file
 
