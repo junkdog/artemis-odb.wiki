@@ -4,7 +4,7 @@ Provides serialization for all platforms.
 
 #### When?
 
-The module is the recommended serializer when using LibGDX. It is the only serializer with browser (GWT/HTML) support.
+The module is the recommended serializer when using LibGDX or when you plan to target HTMl5 now or in the future.
 
 #### Basic Setup
 
@@ -15,8 +15,6 @@ For Gradle LibGDX projects, add the following to your core module.
 To enable GWT support read the [[GWT instructions|libgdx-json-gwt]]
 
 #### Register the Serializer
-
-WorldSerializationManager requires a concrete subclass of ArtemisSerializer to be set before saving and loading world state. If you don't want to roll your own, there is already one provided for you named JsonArtemisSerializer. In addition, you'll need to register the WorldSerializationManager with the world.
 
 ```java
 WorldSerializationManager worldSerializationManager = new WorldSerializationManager();
