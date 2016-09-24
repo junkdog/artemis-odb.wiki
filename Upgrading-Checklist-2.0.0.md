@@ -1,5 +1,3 @@
-WIP
-
 ### Upgrading from older versions to odb `2.0.0`
 
 2.0.0 is a rework with minimal API impact. Porting should be relatively easy, unless you use entity factories. If you get stuck hop on [gitter](https://gitter.im/junkdog/artemis-odb) for help.
