@@ -12,7 +12,6 @@
     * [[Available types|System types]]
     * [[Accessing Components|ComponentMapper]] 
     * [[Dependency Injection|@Wire]]
-  * [[Annotations]]
 - **Intermediate**
   * [[AspectSubscriptionManager]]
   * [[EntityLinkManager]]
@@ -20,6 +19,7 @@
   * [[Serialization]]
   * [[Entity Transmuter]]
   * [[Archetype]]
+  * [[Annotations]]
 - **Advanced**
   * [[Weaving|Bytecode-weaving]]
     * [[Getting started|Weave Automation]]
