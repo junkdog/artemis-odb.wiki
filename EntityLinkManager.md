@@ -9,5 +9,8 @@ What happens when a component refers to an entity and that entity gets deleted? 
 
 ## Topics
 - [[Getting started|EntityLinkManager getting started]]
-- [[Link Listeners|EntityLinkManager Listeners]]
-- [[Advanced API|EntityLinkManager advanced]]
+- [[Custom link listeners|EntityLinkManager Listeners]]
+- [[Custom link behavior|EntityLinkManager Link Behavior]]
+
+## FAQ
+- [[Guard links in bags|EntityLinkManager links in bags]]
