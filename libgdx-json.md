@@ -21,6 +21,15 @@ The module is the recommended json serializer when using LibGDX or when you plan
      manager.load(is, SaveFileFormat.class);
 ```
 
+#### Save to file
+
+
+```java
+     final PrintWriter writer = new PrintWriter("level.json", "UTF-8");
+     manager.save(writer, new SaveFileFormat(entities));
+     writer.close();
+```
+
 #### Save to string
 
 ```java
@@ -40,15 +49,6 @@ private String subscriptionToJson(EntitySubscription subscription) {
 	world.getSystem(WorldSerializationManager.class).save(writer, save);
 	return writer.toString();
 }
-```
-
-#### Save to file
-
-
-```java
-     final PrintWriter writer = new PrintWriter("level.json", "UTF-8");
-     manager.save(writer, new SaveFileFormat(entities));
-     writer.close();
 ```
 
 ## Usage (Browser)
