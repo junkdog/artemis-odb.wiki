@@ -27,7 +27,7 @@
     "entities": {
         "0": { // 0 *was* the entityId at the time of saving
             "archetype": 33, // archetypes are also translated upon loading
-            "key": "bottom", // Serializationtag, see SaveFileFormat::get
+            "key": "bottom", // SerializationTag, see SaveFileFormat::get
             "components": {
                 "Affix": {
                     "target": 3, // "affixes" to entity "3"
