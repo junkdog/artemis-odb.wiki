@@ -122,7 +122,7 @@
             }
         }
     },
-    "archetypes": {
+    "archetypes": { // archetypes == compositionId
         "34": [
             "Position",
             "Anchor",
