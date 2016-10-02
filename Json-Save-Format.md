@@ -10,7 +10,7 @@
     "metadata": {
         "version": 1 // in case we ever update
     },
-    "componentIdentifiers": { // this section aliases all component names, avoiding collisions
+    "componentIdentifiers": { // section aliases all components, avoiding collisions
         "net.onedaybeard.core.component.render.Layer": "Layer",
         "net.onedaybeard.core.component.Position": "Position",
         "net.onedaybeard.core.component.Affix": "Affix",
