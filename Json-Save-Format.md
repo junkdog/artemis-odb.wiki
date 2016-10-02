@@ -32,12 +32,12 @@
                 "Affix": {
                     "target": 3, // "affixes" to entity "3"
                     "anchor": {
-                        "x": 1
+                        "x": 1   // no "y", default values excludes field from output
                     }
                 },
                 "Anchor": {
                     "anchor": {
-                        "y": 1
+                        "y": 1  // no "x", default value
                     }
                 },
                 "Layer": {
