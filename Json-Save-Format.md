@@ -143,16 +143,6 @@
             "Layer",
             "TextureReference",
             "HudRenderable"
-        ],
-        "36": [
-            "Position",
-            "DynamicTransform",
-            "Size",
-            "Affix",
-            "DistanceField",
-            "Layer",
-            "FontReference",
-            "FontUpperCase"
         ]
     }
 }
