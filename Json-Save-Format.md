@@ -32,7 +32,7 @@
                 "Affix": {
                     "target": 3, // "affixes" to entity "3"
                     "anchor": {
-                        "x": 1   // no "y", default values excludes field from output
+                        "x": 1  // no "y", default value excludes field from output
                     }
                 },
                 "Anchor": {
