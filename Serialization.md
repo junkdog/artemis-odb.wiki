@@ -11,4 +11,5 @@ I want to generate:
 - [[Supported data types?|Serializable Data Types]]
 - [[Entity References supported?|Entity References and Serialization]]
 - [[Saving extra metadata?|Serialization Metadata]]
+- [[JSON format structure|Json Save Format]]
 
