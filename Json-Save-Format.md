@@ -5,7 +5,7 @@
   - [[Entity references|Entity References and Serialization]] are maintained
   - Relative order of entity ids are preserved
 
-```json
+```js
 {
     "metadata": {
         "version": 1 // in case we ever update
