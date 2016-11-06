@@ -18,6 +18,7 @@
   * [[Pooling|@PooledWeaver]]
   * [[Subscriptions|AspectSubscriptionManager]]
   * [[Serialization]]
+    * [[Prefabs]]
 - **Advanced**
   * [[Archetype]]
   * [[Custom injection|Customized injection]]
