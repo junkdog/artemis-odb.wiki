@@ -61,6 +61,29 @@ public class ChildRenderable extends PooledComponent {
 }
 ```
 
+#### @PrefabData
+Holds the path or identifier for [[prefabs | Prefabs]]. The value from this annotation is passed to the corresponding `PrefabReader`.
+
+```java
+@PrefabData("prefab/player.json")
+public class PlayerPrefab extends Prefab {
+    private ComponentMapper<Position> positionMapper;
+
+    public PlayerPrefab(World world) {
+        super(world, new LocalFileHandleResolver());
+    }
+
+    public SaveFileFormat createPlayer(float x, float y) {
+        SaveFileFormat sfl = create();
+        Entity player = sfl.get("player");
+
+        positionMapper.get(player).xy.set(x, y);
+
+        return sfl;
+    }
+}
+```
+
 #### @SkipWire
 Disables dependency injection for the current class or field.
 
