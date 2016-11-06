@@ -2,6 +2,17 @@ Feature currently under development for `2.1.0`, get it here [#460](https://gith
 
 The Fluid Entity API provides a convenient way to assemble and interact with your entities, making code less verbose, improving readability.
 
+```java
+  E(entityId)
+      .tag("boss")
+      .groups("enemy", "treasure")
+      .pos(10,10)
+      .animSprite("junkdog")
+      .animLayer(1000)
+      .invisible(true);
+```
+
+
 - [[Quick introduction|Fluid Entity Introduction]]
 - [[Getting Started|Fluid Entity Build]] ([[Maven|Fluid-Entity-Maven]] | [[Gradle|Fluid-Entity-Gradle]])
 - [[Basic API overview|Fluid Entity Interface]]
