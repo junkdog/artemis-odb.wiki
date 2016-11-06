@@ -1,6 +1,8 @@
 (WIP, feel free to improve)
 
-## Features
+## currently on available in 2.1.0-SNAPSHOT
+
+## Features 
 - Prefabs wrapping serialized json
 - Configurable data read configuration
 - Included in `artemis-odb-serializer-json-libgdx` and `artemis-odb-serializer-json`
