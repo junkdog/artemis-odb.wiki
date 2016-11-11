@@ -2,6 +2,13 @@
 
 What happens when a component refers to an entity and that entity gets deleted? A mess! This optional module will manage your entity references for you and can deal with complicated relationships easily.
 
+```java
+public class Anchor extends Component {
+    @EntityId public int target = -1; // managed
+    public Entity target2;            // managed
+}
+```
+
 #### Uses
 - Prevent dangling references to entities.
 - Remove referencing components when target entity dies.
