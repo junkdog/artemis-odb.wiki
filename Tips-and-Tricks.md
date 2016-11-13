@@ -3,9 +3,10 @@
 ### IDEA
 #### Live Template: `amap` - `ComponentMapper` field
 
-Expands `amap` to
+Example: expands `amap-TAB-Position-ENTER` to
+
 ```java
-private com.artemis.ComponentMapper<$COMPONENT$> $CAMEL_COMPONENT$Mapper;$END$
+private ComponentMapper<Position> positionMapper;
 ```
 
 - Settings -> Editor -> Live Templates
