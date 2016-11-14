@@ -20,6 +20,14 @@ By default, systems don't inject inherited fields from superclasses. Override th
 
 By default, if @Wire fails to inject a field - typically because the requested type hasn't been added to the world instance - a `MundaneWireException` is thrown. Override this behavior via ```@Wire(failOnNull=false)```. 
 
+#### Explicitly injecting into any object
+
+When injectables are required outside systems, the world can inject any object:
+
+```java
+world.inject(this)
+````
+
 - [[Injecting non-artemis dependencies]]
 - [[GWT reflection common issues and solutions]]
 - Roll your own injection logic with [[Customized-injection]]
