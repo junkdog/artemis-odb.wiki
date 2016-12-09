@@ -6,7 +6,7 @@
 <dependency>
 	<groupId>net.onedaybeard.artemis</groupId>
 	<artifactId>artemis-odb</artifactId>
-	<version>2.0.0</version>
+	<version>2.1.0</version>
 </dependency>
 ```
 
@@ -19,7 +19,7 @@ Add to your core module:
 ```groovy
   dependencies {
         // Support for artemis-odb
-        compile "net.onedaybeard.artemis:artemis-odb:2.0.0"
+        compile "net.onedaybeard.artemis:artemis-odb:2.1.0"
     }
 ```
 
@@ -32,5 +32,5 @@ Check the [[GWT]] page.
 ### Direct Download
 
 Jars can be downloaded manually from the maven repository:
- - **Main library:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb/2.0.0/
- - **Command-line tool [cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/2.0.0/
+ - **Main library:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb/2.1.0/
+ - **Command-line tool [cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/2.1.0/

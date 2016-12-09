@@ -15,7 +15,7 @@
 | CDM             | 0.6.0 |  ✓  |  ✓  |  ✓  |
 | Multi-World     | 0.6.5 |  ✓  |  ✓  |  ✓  |
 | Json Serialization | 0.11.0* |  ✓  |  ✓ |  ✓ |
-| Fluid Entities  | 2.0.0 |  ✓  |  ✓  |  ✓  |
+| Fluid Entities  | 2.1.0 |  ✓  |  ✓  |  ✓  |
 | ~~`@PackedWeaver`~~ | 0.6.0 |  ✓ |  -  |  ✓  |
 | ~~EntityFactory~~   | 0.8.0 |  ✓  |  ✓  |  ✓  |
 
@@ -31,7 +31,7 @@
 | `@PooledWeaver` | 0.5.0 |  ✓  |   ✓    |   ✓   |
 | Optimized ES    | 0.7.0 |  ✓  |   ✓    |   ✓   |
 | CDM             | 0.6.0 |  ✓  |   ✓    |   ✓   |
-| Fluid Entities  | 2.0.0 |  ?  |   ✓    |   ✓   |
+| Fluid Entities  | 2.1.0 |  ?  |   ✓    |   ✓   |
 | ~~`@PackedWeaver`~~ | 0.6.0 - 1.4.0 |  ✓  |   ✓    |   ✓   |
 | ~~`EntityFactory`~~ | 0.8.0 - 1.4.0 | N/A |   ✓    |   ✓   |
 
