@@ -1,6 +1,6 @@
 (WIP, feel free to improve)
 
-## currently only available in 2.1.0-SNAPSHOT
+## since 2.1.0
 
 ## Features 
 - Prefabs wrapping serialized json
