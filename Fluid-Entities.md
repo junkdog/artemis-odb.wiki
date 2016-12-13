@@ -1,4 +1,4 @@
-Feature currently under development for `2.1.0`, get it here [#460](https://github.com/junkdog/artemis-odb/pull/460)
+Available since `2.1.0`.
 
 The Fluid Entity API provides a convenient way to assemble and interact with your entities, making code less verbose, improving readability.
 
