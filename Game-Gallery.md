@@ -29,6 +29,15 @@ Tikotep will leave his village to find out what happens.  <br/>
 He is not prepared to see what he will find. <br/>
 - [forum](http://forums.tigsource.com/index.php?topic=46496.0)
 
+#### I Clean Toilet by Flaterectomy and [@DaanVanYperen][dvy].
+
+[[http://imgur.com/7S3yrRR|width=450px]]
+
+Example use of fluid entities.
+- [ludum dare](http://ludumdare.com/compo/ludum-dare-37/?action=preview&uid=37302)
+- [source](https://github.com/DaanVanYperen/odb-icleantoilet)
+- [play](http://www.mostlyoriginal.net/play-icleantoilet/)
+
 #### Dynasty by [@DaanVanYperen][dvy] and Flaterectomy.
 
 [[http://ludumdare.com/compo/wp-content/uploads/2016/08/dynasty-game.gif|width=450px]]
