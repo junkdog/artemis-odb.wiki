@@ -31,7 +31,7 @@ He is not prepared to see what he will find. <br/>
 
 #### I Clean Toilet by Flaterectomy and [@DaanVanYperen][dvy].
 
-[[http://imgur.com/7S3yrRR|width=450px]]
+[[http://i.imgur.com/7S3yrRR.gif|width=450px]]
 
 Example use of fluid entities.
 - [ludum dare](http://ludumdare.com/compo/ludum-dare-37/?action=preview&uid=37302)
