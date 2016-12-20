@@ -1,6 +1,6 @@
 ## Fluid exit strategy
 
-Since the plugin just generates source files you can just:
+Since the plugin generates source files you can just:
 
 1. Copy the sources over to your main source root.
  - maven: `<module>/target/generated-sources/fluid/` 
