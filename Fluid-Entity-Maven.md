@@ -1,7 +1,5 @@
 ## Fluid Entity API Maven installation
 
-**Notice: since this uses an unreleased version of artemis, install it into your local repo first! `mvn clean:install`**
-
 We recommend making a multi-module maven project and not fighting the Maven conventions.
 
 1. packaging your components in one artifact, example: `my-components`
