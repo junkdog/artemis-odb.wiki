@@ -42,4 +42,4 @@ Or all entities possessing A, B, and C, one of X, Y, or Z, and none of U or V:
 Aspect.all(A, B, C).one(X, Y, Z).exclude(U, V)
 ```
 
-You can consider the matching as: (A and C and B) AND (X or Y or Z or false) AND !(U or V)
+You can consider the matching as: (A and C and B) AND (X or Y or Z) AND !(U or V)
