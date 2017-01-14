@@ -61,12 +61,12 @@ private String subscriptionToJson(EntitySubscription subscription) {
 final EntitySubscription allEntities = world.getManager(AspectSubscriptionManager.class).get(Aspect.all());
 
 try {
-	final StringWriter writer = new StringWriter();
+	final ByteArrayOutputStream baos = new ByteArrayOutputStream();
 	final SaveFileFormat save = new SaveFileFormat(allEntities.getEntities());
-	world.getSystem(WorldSerializationManager.class).save(writer, save);
+	world.getSystem(WorldSerializationManager.class).save(baos , save);
 
 	final Preferences preferences = Gdx.app.getPreferences("MyGame");
-	preferences.putString("MyStateId", writer.toString());
+	preferences.putString("MyStateId", baos.toString("UTF-8"));
 	preferences.flush();
 } catch (Exception e) {
 	Gdx.app.error("MyGame", "Save Failed", e);
@@ -79,7 +79,7 @@ try {
 
 ```java
 try {
-	final Preferences preferences = Gdx.app.getPreferences("MyGame")
+	final Preferences preferences = Gdx.app.getPreferences("MyGame");
 	final String json = preferences.getString("MyStateId");
 	final ByteArrayInputStream is = new ByteArrayInputStream(json.getBytes("UTF-8"));
 	world.getSystem(WorldSerializationManager.class).load(is,SaveFileFormat.class);
