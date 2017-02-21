@@ -17,4 +17,4 @@ public class Anchor extends Component {
 }
 ```
 
-Set `target` and `target2` like you would normally. Whenever the entity referenced by target is removed it will automatically be set to `-1` (or `null` for `Entity`).
+Set `target` and `target2` like you would normally. Whenever the entity referenced by target is removed, it will automatically be set to `-1` (or `null` for `Entity`).
