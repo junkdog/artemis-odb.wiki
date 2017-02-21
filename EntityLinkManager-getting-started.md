@@ -7,7 +7,7 @@
 
 ### Usage
 
-Components with [[fields referencing other entities|Entity References and Serialization]] will be automatically managed.
+Components with [[fields referencing other entities|Entity References and Serialization]] are managed automatically.
 
 ```java
 @PooledWeaver
