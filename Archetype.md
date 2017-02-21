@@ -1,7 +1,7 @@
 # Archetypes
 
 Archetypes provide a reusable blueprint for new entities. 
-Archetypes have a [performance benefit](https://github.com/junkdog/artemis-odb/issues/104#issuecomment-56274913). Calling `Entity#edit` on an entity returned from an archetype voids the performance optimization.
+Archetypes have a [performance benefit](https://github.com/junkdog/artemis-odb/issues/104#issuecomment-56274913). 
 
 ## Creating
 
