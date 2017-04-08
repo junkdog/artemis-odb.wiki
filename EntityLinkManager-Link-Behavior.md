@@ -2,7 +2,7 @@
 
 ### Excluding links
 
-You can exclude links from being managed. Tune per relationship with [@LinkPolicy](https://github.com/junkdog/artemis odb/blob/master/artemis/src/main/java/com/artemis/annotations/LinkPolicy.java)
+You can exclude links from being managed. Tune per relationship with [@LinkPolicy](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/annotations/LinkPolicy.java)
 
 ```java
 public class Anchor extends Component {
