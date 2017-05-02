@@ -29,6 +29,15 @@ Tikotep will leave his village to find out what happens.  <br/>
 He is not prepared to see what he will find. <br/>
 - [forum](http://forums.tigsource.com/index.php?topic=46496.0)
 
+#### Little Fortune Planet by Flaterectomy (Gfx), MeatMachine (Audio) and [@DaanVanYperen][dvy] (Code)
+
+[[http://imgur.com/dqtKSAf.gif|width=450px]]
+
+Example use of fluid entities.
+- [ludum dare](https://ldjam.com/events/ludum-dare/38/little-fortune-planet)
+- [source](https://github.com/DaanVanYperen/odb-little-fortune-planet)
+- [play](http://www.mostlyoriginal.net/play-littlefortuneplanet/)
+
 #### I Clean Toilet by Flaterectomy and [@DaanVanYperen][dvy].
 
 [[http://i.imgur.com/7S3yrRR.gif|width=450px]]
