@@ -22,7 +22,7 @@ Forum:
 - [Polygon piece on Dog Sled Saga](http://www.polygon.com/2013/5/22/4344100/dog-sled-saga).
   
 #### Tikotep Adventure
-[[http://imgur.com/tpRDb84|width=450px]] 
+[[http://imgur.com/tpRDb84.gif|width=450px]] 
 
 Madness has contaminated the forest and the animals living in.  <br/>
 Tikotep will leave his village to find out what happens.  <br/>
