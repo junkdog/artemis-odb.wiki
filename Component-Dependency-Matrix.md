@@ -1,6 +1,8 @@
 ## What it does
 Generates an html report describing the relationship between systems, managers and components.
 
+Currently not compatible with the Fluid Entity API.
+
 ## Example
 [![Shaman's Weirding Game: Component Dependency Matrix](https://raw.githubusercontent.com/wiki/junkdog/artemis-odb/images/cdm.png)](http://junkdog.github.io/matrix.html)
 
