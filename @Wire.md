@@ -16,7 +16,7 @@ public class MySystem extends ... {
 }
 ```
 
-By default, systems don't inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=true)```.
+By default, systems inject inherited fields from superclasses. Override this behavior with ```@Wire(injectInherited=true)```.
 
 By default, if @Wire fails to inject a field - typically because the requested type hasn't been added to the world instance - a `MundaneWireException` is thrown. Override this behavior via ```@Wire(failOnNull=false)```. 
 
