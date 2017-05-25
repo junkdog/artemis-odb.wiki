@@ -8,4 +8,4 @@
   - Tags
   - Groups
 
-In general, [[avoid storing assets, instead store references|Model for Serialization]]
+In general, [[avoid storing assets, instead store references|Model for Serialization]].
