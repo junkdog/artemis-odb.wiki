@@ -7,3 +7,5 @@
 - Manager state
   - Tags
   - Groups
+
+In general, [[avoid storing assets, instead store references|Model for Serialization]]
