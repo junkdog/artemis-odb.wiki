@@ -20,7 +20,7 @@ Upon world instantiation, all systems initialized and injected. Instance entitie
 
 ### Processing World
 
-Call the following piece of code each frame to .
+Call the following piece of code each frame to run the world.
 
 ```java
 world.setDelta(delta);
