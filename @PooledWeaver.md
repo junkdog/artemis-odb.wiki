@@ -5,7 +5,7 @@ Automatically rewrite components so that instances are recycled. This feature he
 Processing of `@PooledWeaver` annotated components is done at build-time. See [[bytecode weaving]] and [[weave automation]] for how to configure it.
 
 ## Minimal example
-###What you type:
+### What you type:
 ```java
 @PooledWeaver
 public class ExampleComponent extends Component {
@@ -16,7 +16,7 @@ public class ExampleComponent extends Component {
     public SomeOtherType obj
 }
 ```
-###What the JVM gets:
+### What the JVM gets:
 ```java
 public class ExampleComponent extends PooledComponent {
     public float x;
