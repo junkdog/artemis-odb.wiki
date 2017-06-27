@@ -9,5 +9,5 @@ Maybe you want to more granular control over system invocations, feed certain sy
 
 
 #### Source links
-- [SystemInvocationStrategy.java](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/SystemInvocationStrategy.java)
-- [default implementation](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/InvocationStrategy.java)
+- [SystemInvocationStrategy.java](https://github.com/junkdog/artemis-odb/blob/master/artemis-core/artemis/src/main/java/com/artemis/SystemInvocationStrategy.java)
+- [default implementation](https://github.com/junkdog/artemis-odb/blob/master/artemis-core/artemis/src/main/java/com/artemis/InvocationStrategy.java)
