@@ -14,6 +14,8 @@ Gradle is a bit more involved. It operates in place on .class files, you will ha
 5. Use `weave.dependsOn` to have it run somewhere after building.
 6. (Optional) make your final build step depend on weave (lastTask.dependsOn weave).
 
+`NOTE for gradle 4.0.1`: From this version onwards gradle splits classes by language type in the build folder in order to support mixed language builds. If you want to comply with this replace `classesDir = sourceSets.main.output.classesDir` with `classesDir = new File(buildDir, "classes/java/main")` to comply with the new system.
+
 ```groovy
 weave {
     classesDir = sourceSets.main.output.classesDir
