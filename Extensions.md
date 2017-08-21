@@ -7,6 +7,7 @@
   * [artemis-odb-contrib](https://github.com/DaanVanYperen/artemis-odb-contrib)
   * **[artemis-odb-orion](https://github.com/FEOMedia/artemis-odb-orion)** - like scene2d actions, but for entities.
   * [kbdluv](https://github.com/junkdog/kbdluv) - libgdx InputProcessor, annotation-driven shortcuts and entities.
+  * [EEEL](https://github.com/GMWolf/artemis-odb-eeel) - Annotation based Entity Listening.
 
 #### artemis-odb-entity-tracker
 [[https://github.com/Namek/artemis-odb-entity-tracker/raw/master/screenshot.png|width=450px]]
