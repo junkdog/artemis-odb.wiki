@@ -1,6 +1,6 @@
 ## Link Listeners
 
-You can react to established and killed links, and changed or dead referenced entities using [per-field listeners](https://github.com/junkdog/artemis-odb/blob/master/artemis/src/main/java/com/artemis/link/LinkListener.java).
+You can react to established and killed links, and changed or dead referenced entities using [per-field listeners](https://github.com/junkdog/artemis-odb/blob/master/artemis-core/artemis/src/main/java/com/artemis/link/LinkListener.java).
 
 ### Example
 
