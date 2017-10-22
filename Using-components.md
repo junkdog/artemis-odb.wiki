@@ -14,7 +14,7 @@ position.x = 10;
 
 The component will now be added to the entity (right during the create() call).
 
-Alternatively see `#get(myEntity)` and `getSafe(myEntity,default)`. Since `2.0.0` `#get()` will return `null` for missing components and can be safely be used instead of getSafe(myEntity).
+Alternatively see `#get(myEntity)` and `getSafe(myEntity,default)`. Since `2.0.0` `#get()` will return `null` for missing components and can safely be used instead of getSafe(myEntity).
 
 #### Remove
 
