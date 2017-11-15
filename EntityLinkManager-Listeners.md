@@ -7,7 +7,7 @@ You can react to established and killed links, and changed or dead referenced en
 Remove component with dangling reference completely
 
 ```java
-    world.getSystem(EntityLinkManager.class).register(InheritScale.class, 
+    world.getSystem(EntityLinkManager.class).register(Anchor.class, 
         new LinkAdapter() { 
            private ComponentMapper<Anchor> mAnchor;
 
