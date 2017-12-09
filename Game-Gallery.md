@@ -35,6 +35,17 @@ Tikotep will leave his village to find out what happens.  <br/>
 He is not prepared to see what he will find. <br/>
 - [forum](http://forums.tigsource.com/index.php?topic=46496.0)
 
+#### Spacelitch by Flaterectomy (Gfx), MeatMachine (Audio) and [@DaanVanYperen][dvy] (Code)
+
+Spacelitch is a vertical shoot-em-up where the bullets you fire may come back to haunt you. So just remember that the more you have flying around, the worse it is. Also, you’re a dog. And there’s a big boss battle at the end, yaaay!
+
+[[https://static.jam.vg/raw/64d/z/e3d0.gif|width=450px]]
+
+Example use of fluid entities.
+- [ludum dare](https://ldjam.com/events/ludum-dare/40/spacelitch)
+- [source](https://github.com/DaanVanYperen/odb-spacelitch)
+- [play](http://www.mostlyoriginal.net/play-spacelitch/)
+
 #### Little Fortune Planet by Flaterectomy (Gfx), MeatMachine (Audio) and [@DaanVanYperen][dvy] (Code)
 
 [[http://imgur.com/dqtKSAf.gif|width=450px]]
