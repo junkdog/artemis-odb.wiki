@@ -6,7 +6,7 @@ since `2.1.0+`
 
 ### Getting started
 
-Set up [Serialization]() in your world. Prefabs are available in `artemis-odb-serializer-json-libgdx` and `artemis-odb-serializer-json.
+Set up [Serialization]() in your world. Prefabs are available in `artemis-odb-serializer-json-libgdx` and `artemis-odb-serializer-json`.
 
 ### Basic prefab
 
