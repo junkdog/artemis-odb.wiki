@@ -1,6 +1,6 @@
-## since 2.1.0
-
 Prefabs allow cheap cloning of entities from a json file. The parsed json is cached. Allows custom loading mechanics.
+
+since `2.1.0+`
 
 ## Usage
 
