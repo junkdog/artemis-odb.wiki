@@ -1,12 +1,50 @@
-(WIP, feel free to improve)
-
 ## since 2.1.0
 
-## Features 
-- Prefabs wrapping serialized json
-- Configurable data read configuration
-- Included in `artemis-odb-serializer-json-libgdx` and `artemis-odb-serializer-json`
+Prefabs allow cheap cloning of entities from a json file. The parsed json is cached. Allows custom loading mechanics.
 
+## Usage
+
+### Getting started
+
+Set up [Serialization]() in your world. Prefabs are available in `artemis-odb-serializer-json-libgdx` and `artemis-odb-serializer-json.
+
+### Basic prefab
+
+```java
+@PrefabData("prefab/bunny.json")
+public class BunnyTemplate extends Prefab {
+    public BunnyTemplate(World world) {
+        super(world, new JsonValuePrefabReader());
+    }
+}
+```
+
+See [libgdx-json#using-the-serializer]() for instructions on how to create `bunny.json` in the first place.
+
+### Using prefab
+
+```java
+public class MySpawnerSystem extends BaseSystem {
+
+    private BunnyTemplate bunnyTemplate;
+
+    @Override
+    protected void initialize() {
+      bunnyTemplate = new BunnyTemplate(world);
+    }
+
+    @Override
+    protected void processSystem() {
+          // spawn all entities from bunny.json in world. Does not replace existing bunnies.
+          SaveFileFormat l = bunnyTemplate.create(); 
+          Entity bunny = l.get("bunny"); // get by SerializationTag.
+    }
+}
+```
+
+### Dependency injection
+
+Prefabs support dependency injection. Can be used to tweak spawned entities slightly.
 
 ```java
 @PrefabData("prefab/player.json")
@@ -17,51 +55,22 @@ public class PlayerPrefab extends Prefab {
         super(world, new FallbackFileResolver());
     }
 
-    public SaveFileFormat createPlayer(float x, float y) {
+    public SaveFileFormat create(float x, float y) {
         SaveFileFormat l = create();
         Entity player = l.get("player");
-
         positionMapper.get(player).xy.set(x, y);
-
         return l;
     }
 }
 ```
 
+### Custom prefab loading
+
 - One `Prefab` creates 1 type of prefab specialization (uses same source json)
   - custom `PrefabReader<JsonValue>` implementations can be used for more dynamic/polymorphic prefabs
 - `@PrefabData(path)` is passed to the `FileHandleResolver`
-  - default implementations cache the JsonValue, to avoid re-parsing the json tree
-  - alternatively, if you need more control: implement `PrefabReader<JsonValue>` (say because you want to different behavior on desktop vs mobile, e.g. non-caching vs caching)
--  `super.create()` is wrapped in a prefab-specific method, aka `createPlayer(x, y)`
-- https://github.com/junkdog/artemis-odb/issues/439 once done, deserialization is a (near) zero overhead operation.
-   - this is the primary reason for the existence of `@PrefabData`; we need a straightforward approach for finding prefabs+json, and converting `.json` to `.class`.
-   - it probably won't work with any esoteric custom `PrefabReader<JsonValue>` impl 
+  - If you need more control: implement `PrefabReader<JsonValue>` (say because you want to different behavior on desktop vs mobile, e.g. non-caching vs caching)
 
-#### mininmum viable world configuration:
+### Related to
 
-```java
-world = new World(new WorldConfiguration()
-    .setSystem(GroupManager.class) // not strictly necessary
-    .setSystem(TagManager.class)   // not strictly necessary
-    .setSystem(WorldSerializationManager.class));
-
-JsonArtemisSerializer backend = new JsonArtemisSerializer(world);
-backend.prettyPrint(true);
-world.getSystem(WorldSerializationManager.class).setSerializer(backend);
-```
-
-#### saving entities to json
-The (/some) tests use:
- 
- ```java
-    public static String save(IntBag entities,
-                              WorldSerializationManager manger)
-            throws Exception {
- 
-        SaveFileFormat save = new SaveFileFormat(entities);
-        ByteArrayOutputStream baos = new ByteArrayOutputStream(256);
-        manger.save(baos, save);
-        return baos.toString(StandardCharsets.UTF_8.name());
-    }
- ```
+- [#439](https://github.com/junkdog/artemis-odb/issues/439) Near zero overhead json prefabs.
