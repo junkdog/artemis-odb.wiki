@@ -15,6 +15,8 @@ Set up [Serialization]() in your world. Prefabs are available in `artemis-odb-se
 public class BunnyTemplate extends Prefab {
     public BunnyTemplate(World world) {
         super(world, new JsonValuePrefabReader());
+        // For libGDX users, you will need to provide JsonValuePrefabReader with a FileHandleResolver, i.e.
+        // super(world, new JsonValuePrefabReader(new ClasspathFileHandleResolver()));
     }
 }
 ```
