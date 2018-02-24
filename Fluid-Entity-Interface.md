@@ -13,7 +13,7 @@
 Pass `entityId` or `entity` to `E(..)`.
 
 ```java
-E(entityId).pos(5,5).angle(10).anim("monkey")
+E(entityId).pos(5,5).angle(10).anim("lion")
 ````
 
 Fluid interface directly exposes methods to create, remove, and access and alter components it knows about.
