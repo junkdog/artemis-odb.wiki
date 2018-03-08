@@ -234,6 +234,12 @@ Free cross platform turn-based tactical RPG
 - [play (mirror)](http://Namek.github.io/jay-in-love-garden)
 - [post mortem](http://namekdev.net/games/jay-in-love-garden-ludum-dare-34/)
 
+#### AloneRL
+[[https://i.imgur.com/Rrk8V6a.png|width=450px]]
+
+Free survival open-world roguelike
+- [source](https://github.com/fabio-t/alone-rl)
+
 #### Online-Multiplayer (no source)
 - [site](http://ludumdare.com/compo/ludum-dare-31/?action=preview&uid=15341) 
 
