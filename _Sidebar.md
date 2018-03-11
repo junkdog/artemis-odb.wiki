@@ -5,6 +5,8 @@
   * [[Platform support|Module-Overview]]
 - **Beginner**
   * [[World]]
+  **[[World Configuration|WorldConfiguration]]
+  **[[World Configuration Builder|WorldConfigurationBuilder]]
   * [[Entity]]
   * [[Component]]
   * [[Aspect]]
