@@ -27,6 +27,6 @@ Outside of systems, or if multiple different types of entities need to be querie
 See [[Components|Component]]
 
 
-### Create predefined entities
+### Predefine entities
 
 See [[Archetypes|Archetype]]
