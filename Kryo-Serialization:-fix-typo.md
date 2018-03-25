@@ -7,7 +7,7 @@ This module provides serialization to binary format using [Kryo](https://github.
 1. Add `artemis-odb-serializer-kryo` module as dependency to your gradle/maven configuration.
 2. Add the required manager and configure the kryo backend:
 ```java
-     final WorldSerializationManager manager = WorldSerializationManager();
+     final WorldSerializationManager manager = new WorldSerializationManager();
      World world = new World(new WorldConfiguration().setSystem(manager));
      manager.setSerializer(new KryoArtemisSerializer(world));
 ```
