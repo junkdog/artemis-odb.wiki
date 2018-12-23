@@ -13,6 +13,7 @@
     * [[Component best practices|Component-best-practices]]
     * [[Example component|Example-component]]
   * [[Aspect]]
+    * [[Using aspects|Using-aspects]]
   * [[System]]
     * [[Available types|System types]]
     * [[Accessing Components|ComponentMapper]] 
