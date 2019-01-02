@@ -6,6 +6,7 @@ Artemis-odb does not specifically support Kotlin. If you want to use Kotlin anyw
 
 #### Resources
 
+- [[Ore-infinium|https://github.com/sreich/ore-infinium]], Open Source multiplayer Terraria-inspired Sci-fi game, focused on technology, devices and researching. Written in Kotlin (JVM), LibGDX. Cross platform. 
 - [[Hestia|https://github.com/hestia-rsps/hestia]], an open-source Kotlin game server.
 - [[DigitalJumper|https://github.com/sf17k/digitaljumper]] game.
 
