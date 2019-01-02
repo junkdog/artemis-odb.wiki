@@ -33,6 +33,7 @@
   * [[Managed Links|EntityLinkManager]]
   * [[Weaving|Bytecode-weaving]]
   * [[Writing Plugins]]
+  * [[Kotlin]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
