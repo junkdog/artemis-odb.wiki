@@ -14,6 +14,10 @@ public class Anchor extends Component {
 - Remove referencing components when target entity dies.
 - Remove child entities when parent dies.
 
+#### Limitations
+ - Requires the field itself to be `public`. A private field with getter/setter is currently not supported.
+ - When using kotlin, coerce it to a field by adding the `@JvmField` annotation. (see https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.jvm/-jvm-field/)
+
 ## Topics
 - [[Getting started|EntityLinkManager getting started]]
 - [[Custom link listeners|EntityLinkManager Listeners]]
