@@ -12,4 +12,4 @@ Artemis-odb does not specifically support Kotlin. If you want to use Kotlin anyw
 #### Known Issues
 - The HTMl5 target requires java source and will not work with Kotlin.
 - [[#541|https://github.com/junkdog/artemis-odb/issues/541]] `@EntityId` causes `ReflectionException: Illegal access to field`.
-    - Can be solved by making fields public. See [[EntityLinkManager]], .
+    - Can be solved by making fields public by adding `@JvmField`. See [[EntityLinkManager]], .
