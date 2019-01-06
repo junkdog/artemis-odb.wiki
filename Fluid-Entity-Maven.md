@@ -12,7 +12,7 @@ We recommend making a multi-module maven project and not fighting the Maven conv
             <plugin>
                 <groupId>net.onedaybeard.artemis</groupId>
                 <artifactId>artemis-fluid-maven-plugin</artifactId>
-                <version>2.1.0-SNAPSHOT</version>
+                <version>2.2.0</version>
                 <executions>
                     <execution>
                         <phase>generate-sources</phase>
