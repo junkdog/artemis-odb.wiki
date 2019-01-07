@@ -1,9 +1,9 @@
 ## Ashley/Artemis Comparison (WIP)
 Disclaimer: i'm one of the maintainers of artemis-odb, might be a bit biased.
 
-**Performance** For a basic game with a couple hundred entities and limited composition changes it probably doesn't matter which framework you pick. A minimal artemis-odb setup is basically a slightly faster Ashley with dependency injection. 
+**Performance** For a basic game with a couple hundred entities and limited composition changes, it probably doesn't matter which framework you pick. A minimal artemis-odb setup is basically a slightly faster Ashley with dependency injection. 
 
-Artemis-odb benchmarks better towards the extremes; loads of transitions, particles, slow platforms etc. Enabling the more advanced features, artemis-odb becomes both faster and both a bigger gun to shoot yourself in the foot with. If you are confident around Java and Gradle doesn't scare you this shouldn't be too much of an issue. If you are new to Java, ECS or Gradle Ashley might be better choice.
+Artemis-odb benchmarks better towards the extremes; loads of transitions, particles, slow platforms etc. Enabling the more advanced features, artemis-odb becomes both faster and both a bigger gun to shoot yourself in the foot with. If you are confident around Java and Gradle (or Maven) doesn't scare you, this shouldn't be too much of an issue. If you are new to Java, ECS or Gradle - Ashley might be a better choice.
 
 **Community health**: Both frameworks see a fair amount of use and are similarly maintained. Ashley has better support on the libGDX Discord.
 
@@ -14,6 +14,7 @@ Artemis-odb benchmarks better towards the extremes; loads of transitions, partic
 **Prototyping**: Artemis-odb has some nice features to prototype really quickly;
 - Dependency injection saves a lot of typing.
 - Fluid entities make entities really easy to edit without having to use component mappers in the first place `e.pos(10,10).anim("chicken").deleteFromWorld()` (at the cost of some performance).
+- Serialization and [[Prefabs]]
 
 tldr; Ashley is at its core a capable ECS with no frills, and part of the core libGDX package. Artemis-odb is performance oriented, feature rich and extensible with several pre-made plugins, requiring a bit more skill to set up.
 
