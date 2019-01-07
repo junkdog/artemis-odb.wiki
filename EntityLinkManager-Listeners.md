@@ -17,7 +17,7 @@ public class Child extends Component {
 | `::onLinkEstablished(owner, target)` | `child.parent` updated after being `null` |
 | `::onTargetChanged('owner, newTarget, oldTarget)` | `child.parent` points to new entity |
 | `::onTargetDead(owner, deadTarget)` | referenced entity deleted (field auto-reset to null or -1) |
-| `::onLinkKilled(owner, target)` | component removal - possibly triggered by entity deletion |
+| `::onLinkKilled(owner, target)` | component removal - possibly due to entity deletion |
 
 
 ### Example
