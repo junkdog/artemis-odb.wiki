@@ -12,7 +12,7 @@ public class Child extends Component {
 }
 ```
 
-| Method | `LinkListener<Child>` | 
+| `LinkListener<Child>` | trigger | 
 |---|---|
 | `::onLinkEstablished(owner, target)` | `child.parent` updated after being `null` |
 | `::onTargetChanged(owner, newTarget, oldTarget)` | `child.parent` points to new entity |
