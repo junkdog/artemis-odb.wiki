@@ -3,7 +3,7 @@ Disclaimer: i'm one of the maintainers of artemis-odb, might be a bit biased.
 
 **Performance** For a basic game with a couple hundred entities and limited composition changes it probably doesn't matter which framework you pick. A minimal artemis-odb setup is basically a slightly faster Ashley with dependency injection. 
 
-Artemis-odb benchmarks better towards the extremes; loads of transitions, particles, slow platforms etc. Enabling the more advanced features, artemis-odb becomes both faster and both a bigger gun to shoot yourself in the foot with. If you are confident around Java and gradle doesn't scare you this shouldn't be too much of an issue. If you are new to java, ECS or gradle Ashley might be better choice.
+Artemis-odb benchmarks better towards the extremes; loads of transitions, particles, slow platforms etc. Enabling the more advanced features, artemis-odb becomes both faster and both a bigger gun to shoot yourself in the foot with. If you are confident around Java and Gradle doesn't scare you this shouldn't be too much of an issue. If you are new to java, ECS or gradle Ashley might be better choice.
 
 **Community health**: Both frameworks see a fair amount of use and are similarly maintained. Ashley has better support on the libGDX Discord.
 
