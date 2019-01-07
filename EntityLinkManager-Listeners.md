@@ -1,6 +1,6 @@
 ## Link Listeners
 
-You can react to established and killed links, and changed or dead referenced entities using [per-field listeners][LinkListener].
+You can react to established and killed links, and changed or dead referenced entities using [per-field listeners][LinkListener]. 
 
 #### LinkListener callbacks
 
@@ -16,8 +16,8 @@ public class Child extends Component {
 |---|---|
 | `::onLinkEstablished(owner, target)` | `child.parent` updated after being `null` |
 | `::onTargetChanged(owner, newTarget, oldTarget)` | `child.parent` points to new entity |
-| `::onTargetDead(owner, deadTarget)` | referenced entity deleted (field automatically reset to null or -1) |
-| `::onLinkKilled(owner, deadTarget)` | an entity with `Child` was deleted |
+| `::onTargetDead(owner, deadTarget)` | referenced entity deleted (field auto-reset to null or -1) |
+| `::onLinkKilled(owner, target)` | component removal - possibly triggered by entity deletion |
 
 
 ### Example
