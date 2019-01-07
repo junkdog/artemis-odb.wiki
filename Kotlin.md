@@ -2,7 +2,7 @@
 
 Kotlin is a statically typed programming language that runs on the Java virtual machine.
 
-Artemis-odb does not specifically support Kotlin. If you want to use Kotlin anyway, this page provides some Kotlin resources to get you started.
+Artemis-odb does not specifically target Kotlin. If you want to use Kotlin anyway, this page provides some Kotlin resources to get you started.
 
 #### Resources
 
