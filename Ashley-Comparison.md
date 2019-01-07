@@ -1,0 +1,35 @@
+## Ashley/Artemis Comparison (WIP)
+
+Disclaimer, composed by one of the maintainers of artemis-odb, might be a bit biased.
+
+Ashley is at its core a capable ECS with no frills, and part of the core libGDX package. Artemis-odb is performance oriented, feature rich and extensible with several pre-made plugins, requiring a bit more skill to set up.
+
+Artemis-odb performs some fairly advanced techniques to improve performance. For a basic game with a couple hundred entities and limited composition changes it probably doesn't matter which framework you pick. Artemis-odb scales better towards the extremes in benchmarks.
+
+### Core features
+
+| Core features        | Ashley | Artemis            | Notes
+|----|----|----|----|
+| Version              | 1.7.3 (2017) | 2.2.0 (2019)             | 
+| Part of libGDX       | Yes | No |
+| libGDX required      | Yes    | No*                | * Except for modules designed for libGDX, like libGDX-json
+| Setup		     | Easy   | Medium/Experienced** | ** [quickstart available](https://github.com/DaanVanYperen/libgdx-artemis-quickstart)
+| Dependency injection | No | Built in  |
+| Reflection on HTML5  | libGDX* | Yes   | odb injects component mappers and systems automatically.
+| Maximum components |  ? | ? | 
+| Maximum systems | ? | ? |
+| Multi world | ? | yes |
+| Multithreaded access to world | ? | not out of the box |
+| Plugin framework     | No  | Built in  |
+| Entity exposed | as object     | as object or int |
+
+### Drop-in plugins
+
+Plugins              | Ashley | Artemis            | Details 
+|----|----|----|----|
+| Operations-DSL (change entity over time, tweening)      | -      | Yes         | [artemis-odb-orion](https://github.com/FEOMedia/artemis-odb-orion), [contrib-plugin-operations](https://github.com/DaanVanYperen/artemis-odb-contrib)
+| Events               | -      | Yes         | [GMWolf/artemis-odb-eeel](https://github.com/GMWolf/artemis-odb-eeel), [contrib-eventbus](https://github.com/DaanVanYperen/artemis-odb-contrib) 
+| Fluid entities (convenience API for altering entities)      | -      | Yes          | 
+| World serialization (Json) | - | Yes          | [3 lines of code to/from json save](https://github.com/junkdog/artemis-odb/wiki/libgdx-json)
+| World serialization (binary/Kryo) | - | Yes          | [2 lines of code to/from binary save](https://github.com/junkdog/artemis-odb/wiki/Kryo-Serialization)
+| System profiler (time-per-system) | - | Yes          | [contrib-plugin-profiler](https://github.com/DaanVanYperen/artemis-odb-contrib)
