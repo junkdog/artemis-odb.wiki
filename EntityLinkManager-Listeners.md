@@ -9,7 +9,7 @@ Consider a component:
 ```java
 /** anchors this entity to {@code target} entity */
 public class Anchor extends Component {
-    @EntityId public int target = -1; // managed
+    @EntityId int target = -1;
 }
 ```
 
