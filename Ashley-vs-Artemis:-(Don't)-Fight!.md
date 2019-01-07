@@ -14,7 +14,7 @@ Artemis-odb benchmarks better towards the extremes; loads of transitions, [parti
 **Prototyping**: Artemis-odb has some nice features to prototype really quickly;
 - Dependency injection saves a lot of typing.
 - Fluid entities make entities really easy to edit without having to use component mappers in the first place `e.pos(10,10).anim("chicken").deleteFromWorld()` (at the cost of some performance).
-- Serialization and [[Prefabs]]
+- Save and load: single entities or full levels, [[Prefabs]] for parameterized loading.
 
 tldr; Ashley is at its core a capable ECS with no frills, and part of the core libGDX package. Artemis-odb is performance oriented, feature rich and extensible with several pre-made plugins, requiring a bit more skill to set up.
 
