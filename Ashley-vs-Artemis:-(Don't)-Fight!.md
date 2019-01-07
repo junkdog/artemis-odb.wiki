@@ -3,7 +3,7 @@ Disclaimer: i'm one of the maintainers of artemis-odb, might be a bit biased.
 
 **Performance** For a basic game with a couple hundred entities and limited composition changes, it probably doesn't matter which framework you pick. A minimal artemis-odb setup is basically a slightly faster Ashley with dependency injection. 
 
-Artemis-odb benchmarks better towards the extremes; loads of transitions, particles, slow platforms etc. Enabling the more advanced features, artemis-odb becomes both faster and both a bigger gun to shoot yourself in the foot with. If you are confident around Java and Gradle (or Maven) doesn't scare you, this shouldn't be too much of an issue. If you are new to Java, ECS or Gradle - Ashley might be a better choice.
+Artemis-odb benchmarks better towards the extremes; loads of transitions, [particles][particles], slow platforms etc. Enabling the more advanced features, artemis-odb becomes both faster and both a bigger gun to shoot yourself in the foot with. If you are confident around Java and Gradle (or Maven) doesn't scare you, this shouldn't be too much of an issue. If you are new to Java, ECS or Gradle - Ashley might be a better choice.
 
 **Community health**: Both frameworks see a fair amount of use and are similarly maintained. Ashley has better support on the libGDX Discord.
 
@@ -46,3 +46,5 @@ Plugins              | Ashley | Artemis            | Details
 | Full/partial World serialization (Json) | - | Yes          | [3 lines of code to/from json save](https://github.com/junkdog/artemis-odb/wiki/libgdx-json)
 | Full/partial World serialization (binary/Kryo) | - | Yes          | [2 lines of code to/from binary save](https://github.com/junkdog/artemis-odb/wiki/Kryo-Serialization)
 | System profiler (time-per-system) | - | Yes          | [contrib-plugin-profiler](https://github.com/DaanVanYperen/artemis-odb-contrib)
+
+ [particles]: https://www.youtube.com/watch?v=Dtn671JpXrU
