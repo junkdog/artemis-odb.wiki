@@ -43,6 +43,6 @@ Plugins              | Ashley | Artemis            | Details
 | Operations-DSL (change entity over time, tweening)      | -      | Yes         | [artemis-odb-orion](https://github.com/FEOMedia/artemis-odb-orion), [contrib-plugin-operations](https://github.com/DaanVanYperen/artemis-odb-contrib)
 | Events               | -      | Yes         | [GMWolf/artemis-odb-eeel](https://github.com/GMWolf/artemis-odb-eeel), [contrib-eventbus](https://github.com/DaanVanYperen/artemis-odb-contrib) 
 | Fluid entities (convenience API for altering entities)      | -      | Yes          | 
-| World serialization (Json) | - | Yes          | [3 lines of code to/from json save](https://github.com/junkdog/artemis-odb/wiki/libgdx-json)
-| World serialization (binary/Kryo) | - | Yes          | [2 lines of code to/from binary save](https://github.com/junkdog/artemis-odb/wiki/Kryo-Serialization)
+| Full/partial World serialization (Json) | - | Yes          | [3 lines of code to/from json save](https://github.com/junkdog/artemis-odb/wiki/libgdx-json)
+| Full/partial World serialization (binary/Kryo) | - | Yes          | [2 lines of code to/from binary save](https://github.com/junkdog/artemis-odb/wiki/Kryo-Serialization)
 | System profiler (time-per-system) | - | Yes          | [contrib-plugin-profiler](https://github.com/DaanVanYperen/artemis-odb-contrib)
