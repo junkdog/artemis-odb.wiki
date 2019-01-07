@@ -1,6 +1,24 @@
 ## Link Listeners
 
-You can react to established and killed links, and changed or dead referenced entities using [per-field listeners](https://github.com/junkdog/artemis-odb/blob/master/artemis-core/artemis/src/main/java/com/artemis/link/LinkListener.java).
+You can react to established and killed links, and changed or dead referenced entities using [per-field listeners][LinkListener].
+
+#### LinkListener callbacks
+
+[LinkListener][LinkListener], or for convenience - [LinkAdapter][LinkAdapter], bind to the field of a component type.
+
+```java
+public class Child extends Component {
+    public Entity parent; // linked field
+}
+```
+
+| Method | `LinkListener<Child>` | 
+|---|---|
+| `::onLinkEstablished(owner, target)` | `child.parent` updated after being `null` |
+| `::onTargetChanged(owner, newTarget, oldTarget)` | `child.parent` points to new entity |
+| `::onTargetDead(owner, deadTarget)` | referenced entity deleted (field automatically reset to null or -1) |
+| `::onLinkKilled(owner, deadTarget)` | an entity with `Child` was deleted |
+
 
 ### Example
 
@@ -38,3 +56,6 @@ To remove component with dangling reference:
 world.delete(targetId); 
 world.process(); // fires onTargetDead
 ```
+
+ [LinkListener]: https://github.com/junkdog/artemis-odb/blob/master/artemis-core/artemis/src/main/java/com/artemis/link/LinkListener.java
+ [LinkAdapter]: https://github.com/junkdog/artemis-odb/blob/master/artemis-core/artemis/src/main/java/com/artemis/link/LinkAdapter.java
