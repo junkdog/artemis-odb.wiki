@@ -13,11 +13,12 @@ public class Anchor extends Component {
 
 ### Policy overview
 
-| Policy | behavior | 
+| Policy | LinkListener callbacks | 
 |---|---|
-| SKIP | Manager does nothing | 
-| CHECK_SOURCE | Activates `#onLinkEstablished`, `#onLinkKilled` on `LinkAdapter` when !? |
-| CHECK_SOURCE_AND_TARGETS | Activates `#onLinkEstablished`, `#onLinkKilled`, `#onTargetChanged`, `#onTargetDead` on `LinkAdapter` when !? |
+| SKIP | `<none>` | 
+| CHECK_SOURCE | `::onLinkEstablished`, `::onLinkKilled` |
+| CHECK_SOURCE_AND_TARGETS | `::onLinkEstablished`, `::onLinkKilled`, `::onTargetChanged`, `::onTargetDead` |
+
 
 #### Default link behavior
 
@@ -29,3 +30,5 @@ Default behavior differs between normal references and bags.
 | `Entity`           | `CHECK_SOURCE_AND_TARGETS` |                                                                     |
 | `@EntityId IntBag` | `CHECK_SOURCE`             | Even with  `CHECK_SOURCE_AND_TARGETS`, never calls #onTargetChanged |
 | `Bag<Entity>`      | `CHECK_SOURCE`             | Even with, `CHECK_SOURCE_AND_TARGETS`, never calls #onTargetChanged |
+
+
