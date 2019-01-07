@@ -1,10 +1,11 @@
 ## Ashley/Artemis Comparison (WIP)
+Disclaimer: i'm one of the maintainers of artemis-odb, might be a bit biased.
 
-Disclaimer, composed by one of the maintainers of artemis-odb, might be a bit biased.
+For a basic game with a couple hundred entities and limited composition changes it probably doesn't matter which framework you pick. A minimal artemis-odb setup is basically a slightly faster Ashley with dependency injection. 
 
-Ashley is at its core a capable ECS with no frills, and part of the core libGDX package. Artemis-odb is performance oriented, feature rich and extensible with several pre-made plugins, requiring a bit more skill to set up.
+Artemis-odb benchmarks better towards the extremes; loads of transitions, particles, etc. Enabling the more advanced features, artemis-odb becomes both faster and both a bigger gun to shoot yourself in the foot with. If you are confident around Java and gradle doesn't scare you this shouldn't be too much of an issue. If you are new to java, ECS or gradle Ashley might be better choice.
 
-Artemis-odb performs some fairly advanced techniques to improve performance. For a basic game with a couple hundred entities and limited composition changes it probably doesn't matter which framework you pick. Artemis-odb scales better towards the extremes in benchmarks.
+tldr; Ashley is at its core a capable ECS with no frills, and part of the core libGDX package. Artemis-odb is performance oriented, feature rich and extensible with several pre-made plugins, requiring a bit more skill to set up.
 
 ### Core features
 
