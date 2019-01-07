@@ -1,5 +1,13 @@
 ## Getting started
 
+- We recommend new projects to use JDK 8 for now because of a libGDX issue [#539](https://github.com/junkdog/artemis-odb/issues/539).
+
+### Direct Download
+
+Jars can be downloaded manually from the maven repository:
+ - **Main library:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb/2.2.0/
+ - **Command-line tool [cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/2.2.0/
+
 ### Maven
 
 ```xml
@@ -28,9 +36,3 @@ See [[weave automation with gradle|Weave-Automation]] and [[annotation processin
 ### GWT
 
 Check the [[GWT]] page.
-
-### Direct Download
-
-Jars can be downloaded manually from the maven repository:
- - **Main library:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb/2.2.0/
- - **Command-line tool [cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/2.2.0/
