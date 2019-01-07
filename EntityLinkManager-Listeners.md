@@ -7,7 +7,7 @@ You can react to established and killed links, and changed or dead referenced en
 Consider a component:
 
 ```java
-/** anchors this entity to {&code target} entity */
+/** anchors this entity to {@code target} entity */
 public class Anchor extends Component {
     @EntityId public int target = -1; // managed
 }
