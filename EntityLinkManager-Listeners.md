@@ -4,11 +4,25 @@ You can react to established and killed links, and changed or dead referenced en
 
 ### Example
 
-Remove component with dangling reference completely
+Consider a component:
+
+```java
+/** anchors this entity to {&code target} entity */
+public class Anchor extends Component {
+    @EntityId public int target = -1; // managed
+}
+```
+
+If `target` entity is deleted, we want to remove the `Anchor` component,
+as it no longer points to an active entity.
+
+To remove component with dangling reference:
 
 ```java
     world.getSystem(EntityLinkManager.class).register(Anchor.class, 
-        new LinkAdapter() { 
+        new LinkAdapter() {
+
+           // relevant fields are injected by default
            private ComponentMapper<Anchor> mAnchor;
 
            @Override
