@@ -3,7 +3,7 @@
   * [[Introduction to Entity Component Systems|Introduction-to-Entity-Systems]]
   * [[Getting started|GettingStarted]]
   * [[Platform support|Module-Overview]]
-  * [[Compared to Ashley|Ashley-Comparison]]
+  * [[Compared to Ashley|Ashley-vs-Artemis:-(Don't)-Fight!]]
 - **Beginner**
   * [[World]]
     * [[World Configuration|WorldConfiguration]]
