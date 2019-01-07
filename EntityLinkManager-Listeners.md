@@ -13,6 +13,8 @@ Remove component with dangling reference completely
 
            @Override
            public void onTargetDead(int sourceId, int deadTargetId) {
+                // deadTargetId is the deleted entity currently referenced
+                // by Anchor, belonging to entity with sourceId
                 mAnchor.remove(sourceId);
            }
         });
