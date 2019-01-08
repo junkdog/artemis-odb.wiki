@@ -31,6 +31,7 @@ tldr; Ashley is at its core a capable ECS with no frills, and part of the core l
 | Maximum components |  ? | ? | 
 | Maximum systems | ? | ? |
 | Multiple engine instances | yes | yes |
+| Entity change listeners | yes | yes | 
 | Custom update cycle | extend Engine? | via interface | See [[InvocationStrategy]]
 | Multithreaded access to world | ? | not out of the box |
 | Plugin framework     | No  | Built in  |
