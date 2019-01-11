@@ -21,7 +21,7 @@ The Fluid Entity API provides a convenient way to assemble and interact with you
 
 - Your game requires worlds in different threads.
 - Your game has the highest performance requirements. 
-- Your prefer proven technology (This API is brand new).
+- You prefer proven technology (This API is brand new).
 - You do not use Gradle or Maven.
 
 ### Performance
