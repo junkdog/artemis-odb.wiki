@@ -6,7 +6,8 @@ Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-ar
 
 1. Add the plugin to the buildscript dependencies.    
     ````
-    Add artemisVersion to gradle.properties.
+    (You might need to first add artemisVersion to gradle.properties.)
+
     dependencies {
         // lib for artemis-odb fluid.
         classpath "net.onedaybeard.artemis:artemis-fluid-gradle-plugin:$artemisVersion"
