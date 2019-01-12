@@ -5,6 +5,7 @@
 Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-artemis-quickstart](https://github.com/DaanVanYperen/libgdx-artemis-quickstart))
 
 1. Add the plugin to the buildscript dependencies.
+    Add artemisVersion to gradle.properties.
 
     ````
     dependencies {
