@@ -9,7 +9,7 @@ Artemis-odb benchmarks better towards the extremes; loads of transitions, [parti
 
 **Maintenance**: If all developers of Ashley get hit by a bus a fork wouldn't be too hard to maintain. If all the developers of artemis-odb get hit by a bus it'll take a bit more effort.
 
-**libGDX support**: Ashley is built upon libGDX, artemis-odb supports libGDX but can be used with other frameworks.
+**libGDX support**: Ashley depends on libGDX for some utility classes, artemis-odb supports libGDX but does not have a dependency on any artifacts.
 
 **Prototyping**: Artemis-odb has some nice features to prototype really quickly;
 - Dependency injection saves a lot of typing.
