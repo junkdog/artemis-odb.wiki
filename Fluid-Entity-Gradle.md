@@ -1,8 +1,19 @@
 ## Fluid Entity API Gradle installation
 
-Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-artemis-quickstart](https://github.com/DaanVanYperen/libgdx-artemis-quickstart))
+# Gradle module setup
 
-1. Add the plugin to the buildscript dependencies.    
+The Fluid API is required to compile your main game logic, and the components are required to generate the Fluid API, so they cannot all be in the same gradle module.
+
+You need to separate your components into a separate gradle module, and add the fluid plugin to your main game module.
+
+![image](https://user-images.githubusercontent.com/6305602/58195839-2f93d900-7cc9-11e9-9ed2-d81677697e71.png)
+
+## Step by step
+
+You can find a [fully functional reference project here](https://github.com/DaanVanYperen/libgdx-artemis-quickstart). Based on libGDX, gradle and artemis-odb.
+
+1. Start with a gradle project set up to compile artemis-odb.
+2. Add the plugin to the buildscript dependencies.    
     ````
     (You might need to first add artemisVersion to gradle.properties.)
 
@@ -11,8 +22,7 @@ Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-ar
         classpath "net.onedaybeard.artemis:artemis-fluid-gradle-plugin:$artemisVersion"
     }
     ````
-
-1. Add a module to your main `build.gradle`: 
+3. Add a new module to your main `build.gradle`: 
 
     ````
     project(":components") {
@@ -20,8 +30,9 @@ Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-ar
     }
     ````
 
-2. Add it to settings.gradle as well
-3. Create `components/build.gradle`, example:
+4. Include the new module in settings.gradle
+5. Add any pre-existing components to `<project root>/components/src` directory.
+6. Create `<project root>/components/build.gradle`:
 
     ```groovy
     apply plugin: "java"
@@ -34,7 +45,7 @@ Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-ar
     }
     ```
 
-4. Add the new `components` as a dependency to your system module in main `build.gradle` 
+7. Include the new component module as a dependency to whatever module is going to hold your game systems. If you are using libGDX's code generator, this is the `:core` module.
 
     ```groovy
     project(":core") {
@@ -44,8 +55,7 @@ Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-ar
             compile project(":components")
     ```
 
-5. Move your components over to the new module.
-6. Add the following to your system module (example: `core/build.gradle`)
+8. Add the following to the gradle configuration for this core module (example: `core/build.gradle`)
 
     ```groovy
     apply plugin: "artemis-fluid"
@@ -83,7 +93,7 @@ Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-ar
     }
     ```
 
-7. Run `gradle core:compile`. If it worked you should find generated source in `(core module)/build/generated-sources/fluid/`.
+10. Run `gradle core:compile`. If it worked you should find generated source in `(core module)/build/generated-sources/fluid/`.
 
 See https://github.com/DaanVanYperen/libgdx-artemis-quickstart/commit/11dc6631bc7ce4e79dee6ff93018c8a94ecc7918 for a 
 
