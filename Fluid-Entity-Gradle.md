@@ -1,7 +1,5 @@
 ## Fluid Entity API Gradle installation
 
-**Notice: since this uses an unreleased version of artemis, install the latest version of odb into your local repo first! `mvn clean:install`**
-
 Assuming a libGDX project that's already set up for artemis-odb. (see [libgdx-artemis-quickstart](https://github.com/DaanVanYperen/libgdx-artemis-quickstart))
 
 1. Add the plugin to the buildscript dependencies.    
