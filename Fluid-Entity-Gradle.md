@@ -8,9 +8,13 @@ You need to separate your components into a separate gradle module, and add the 
 
 ![image](https://user-images.githubusercontent.com/6305602/58195839-2f93d900-7cc9-11e9-9ed2-d81677697e71.png)
 
+## By example
+
+- [Fluid/Gradle quickstart](https://github.com/DaanVanYperen/artemis-odb-examples/tree/master/odb-gradle-fluid) - minimal 'hello world'. Just the essentials.
+- [Fluid/Gradle quickstart for libGDX](https://github.com/DaanVanYperen/libgdx-artemis-quickstart) - Gradle project generated with the libGDX tools, includes odb-contrib.
+
 ## Step by step
 
-You can find a [fully functional reference project here](https://github.com/DaanVanYperen/libgdx-artemis-quickstart). Based on libGDX, gradle and artemis-odb.
 
 1. Start with a gradle project set up to compile artemis-odb.
 2. Add the plugin to the buildscript dependencies.    
