@@ -9,7 +9,7 @@ It has no extra benefit over the LibGDX serializer, and lacks serializers for li
 1. Include `artemis-odb-serializer-json` module in your gradle/maven configuration.
 1. Add the required manager and configure a backend: 
 ```java
-     final WorldSerializationManager manager = WorldSerializationManager();
+     final WorldSerializationManager manager = new WorldSerializationManager();
      World world = new World(new WorldConfiguration().setSystem(manager));
      manager.setSerializer(new JsonArtemisSerializer(world))
 ```
@@ -28,9 +28,9 @@ Anything already in the world is unaffected by the load, so you can incrementall
 #### Save to string
 
 ```java
-     final StringWriter writer = new StringWriter();
-     manager.save(writer, new SaveFileFormat(entities));
-     String json = writer.toString();
+      ByteArrayOutputStream bos = new ByteArrayOutputStream();
+      manager.save(bos, new SaveFileFormat());
+      String json = new String(bos.toByteArray());
 ```
 
 `entities` is an IntBag with entity IDs defining the scope of the save operation.
