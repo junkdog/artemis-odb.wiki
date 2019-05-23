@@ -29,7 +29,7 @@ Anything already in the world is unaffected by the load, so you can incrementall
 
 ```java
       final ByteArrayOutputStream bos = new ByteArrayOutputStream();
-      manager.save(bos, new SaveFileFormat());
+      manager.save(bos, new SaveFileFormat(entities));
       String json = new String(bos.toByteArray());
 ```
 
@@ -39,7 +39,49 @@ Anything already in the world is unaffected by the load, so you can incrementall
 
 
 ```java
-     final PrintWriter writer = new PrintWriter("level.json", "UTF-8");
-     manager.save(writer, new SaveFileFormat(entities));
-     writer.close();
+        Path path = Paths.get("level.json");
+        FileOutputStream fos = new FileOutputStream(path.toFile(), false)
+        manager.save(fos, new SaveFileFormat(entities));
+        fos.flush();
+```
+
+#### Full Sample String and File
+```java
+    public static void main(String[] args) throws IOException {
+        // Setup the world and serializer
+        final WorldSerializationManager manager = new WorldSerializationManager();
+        final TagManager tagManager = new TagManager();
+
+        World world = new World(new WorldConfiguration().setSystem(manager).setSystem(tagManager));
+        manager.setSerializer(new JsonArtemisSerializer(world));
+
+        // Create various simple and complex entities
+        int simple1 = world.create();
+        int simple2 = world.create();
+        int simple3 = world.create();
+
+        // Add some test tags
+        tagManager.register("TestTag1", simple1);
+        tagManager.register("TestTag2", simple2);
+        tagManager.register("TestTag3", simple3);
+
+        // Process once
+        world.process();
+
+        // Collect the entities
+        EntitySubscription entitySubscription = world.getAspectSubscriptionManager().get(Aspect.all());
+        IntBag entities = entitySubscription.getEntities();
+
+        // Write to String
+        ByteArrayOutputStream bos = new ByteArrayOutputStream();
+        manager.save(bos, new SaveFileFormat(entities));
+        String json = new String(bos.toByteArray());
+        System.out.println(json);
+
+        // Write to File
+        Path path = Paths.get("level.json");
+        FileOutputStream fos = new FileOutputStream(path.toFile(), false)
+        manager.save(fos, new SaveFileFormat(entities));
+        fos.flush();
+    }
 ```
