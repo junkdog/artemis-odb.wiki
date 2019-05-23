@@ -28,7 +28,7 @@ Anything already in the world is unaffected by the load, so you can incrementall
 #### Save to string
 
 ```java
-      ByteArrayOutputStream bos = new ByteArrayOutputStream();
+      final ByteArrayOutputStream bos = new ByteArrayOutputStream();
       manager.save(bos, new SaveFileFormat());
       String json = new String(bos.toByteArray());
 ```
