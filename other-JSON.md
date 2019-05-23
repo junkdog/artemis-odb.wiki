@@ -80,7 +80,7 @@ Anything already in the world is unaffected by the load, so you can incrementall
 
         // Write to File
         Path path = Paths.get("level.json");
-        FileOutputStream fos = new FileOutputStream(path.toFile(), false)
+        FileOutputStream fos = new FileOutputStream(path.toFile(), false);
         manager.save(fos, new SaveFileFormat(entities));
         fos.flush();
     }
