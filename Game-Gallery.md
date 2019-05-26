@@ -6,6 +6,12 @@
 Park Bound is a massively multiplayer playground featuring player crafted parks. Parks contain a variety of open worlds with different goals, obstacles, and collectible treasures.
 - [Steam page](http://store.steampowered.com/app/611830/Park_Bound)
 
+#### [G-tribe (open-source, wip)](https://github.com/nanonull/G-Tribe)
+
+Basic 3d turn-based strategy game (libgdx, opengl)
+
+[[https://github.com/nanonull/G-Tribe/blob/master/assembly/preview.png|width=600px]]<br>
+
 #### [Feed the space](http://them.itch.io/feed-the-space) (free)
 [[https://img.itch.io/aW1hZ2UvNDg0NDgvMjI0MDY0LnBuZw==/original/%2FnTyEd.png|width=450px]]<br>
 Top-down 2d arcade about spaceship which arrives to unknown solar system after warp-jump.<br>
