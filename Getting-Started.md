@@ -5,7 +5,7 @@ Check out the [[Quick Start Guide|Quick Start]] to jump straight into things.
 1. Familiarize yourself with Artemis.
     1. New to Entity Component Systems? -> Familiarize yourself with the basic [[concepts]].
     2. Ashley user? -> [[Ashley comparison|Artemis-vs-Ashley:-(Don't)-Fight!]].
-1. Follow the [[short guide|Making a Game]] to understand the basic workflow. 
+1. Follow the [[hello world guide|Making a Game]] to understand the basic workflow. 
 1. Learn more about the core concepts.
     1. [[World]]
     2. [[System]]
