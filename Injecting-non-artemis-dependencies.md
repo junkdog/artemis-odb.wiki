@@ -11,7 +11,7 @@ world world = new World(new WorldConfiguration()
 ```
 
 ```java
-public class MyManager extends Manager
+public class MySystem extends BaseSystem
 {
     @Wire
     protected Sled sled;
