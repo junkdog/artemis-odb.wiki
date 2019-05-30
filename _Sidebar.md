@@ -2,6 +2,7 @@
 - **[[Concepts|Concepts]]**
 - **[[Getting Started|Getting Started]]**
   * [[Quick Start|Quick Start]]
+  * [[Making a Game|Making a Game]]
 - **Beginner**
   * [[World]]
     * [[World Configuration|WorldConfiguration]]
