@@ -40,3 +40,4 @@
 - **[[Tips and Tricks]]**
 - **API reference**
    * [[Platform support|Module-Overview]]
+   * [[Lifecycle - World, Entity, Component|Lifecycles]]
