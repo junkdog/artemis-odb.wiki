@@ -7,8 +7,6 @@
   * [[World]]
   * [[Entity]]
   * [[Component]]
-    * [[Using components|Using-components]]
-    * [[Example component|Example-component]]
   * [[System]]
     * [[Accessing Components|ComponentMapper]] 
 - **Intermediate**
