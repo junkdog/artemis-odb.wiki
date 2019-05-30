@@ -8,7 +8,6 @@
   * [[Entity]]
   * [[Component]]
     * [[Using components|Using-components]]
-    * [[Component best practices|Component-best-practices]]
     * [[Example component|Example-component]]
   * [[System]]
     * [[Accessing Components|ComponentMapper]] 
