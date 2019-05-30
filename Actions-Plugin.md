@@ -27,4 +27,4 @@ sequence(
 ).register(e);
 ```
 
-- Get it here [[artemis-odb-orion|https://github.com/FEOMedia/artemis-odb-orion]]
+You can find [[artemis-odb-orion|https://github.com/FEOMedia/artemis-odb-orion]] on github.
