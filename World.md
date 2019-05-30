@@ -29,6 +29,8 @@ world.setDelta(delta);
 world.process();
 ```
 
+![](https://user-images.githubusercontent.com/6305602/58630734-9c6a2d00-82e0-11e9-8a26-5e70b991bc0f.png)
+
 ## WorldConfigurationBuilder
 
 The builder is where you alter and extend the artemis-odb framework. Here you register systems, [[plugins|Writing-Plugins]] and [[inject Pojo|@Wire]]'s, and more advanced features like [[custom dependency injector|Customized-injection]]
