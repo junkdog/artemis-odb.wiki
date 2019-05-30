@@ -20,6 +20,8 @@
   * [[Fluid API - Fast Prototyping|Fluid Entities]]
   * [[Auto Entity References|EntityLinkManager]]
   * [[Actions DSL|Actions Plugin]]
+  * [[Event Bus|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/EventBasics]]
+  * [[System Profiler|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Profiler-Plugin]]
   * [[Creating plugins|Writing Plugins]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
