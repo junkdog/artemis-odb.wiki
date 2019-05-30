@@ -1,12 +1,25 @@
-## Getting started
+## Quick start
 
-- We recommend new projects to use JDK 8 for now because of a libGDX issue [#539](https://github.com/junkdog/artemis-odb/issues/539).
+You can download a hello world project template from https://github.com/DaanVanYperen/artemis-odb-examples
 
-### Direct Download
+Alternatively, check out the open source games in [[Game-Gallery]].
 
-Jars can be downloaded manually from the maven repository:
- - **Main library:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb/2.2.0/
- - **Command-line tool [cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/2.2.0/
+For developing we suggest:
+- [IntellIJ IDEA](https://www.jetbrains.com/idea/) or Eclipse
+- JDK 8 (see [#539](https://github.com/junkdog/artemis-odb/issues/539) why not JDK 9+)
+- Join the #ecs channel @ [libGDX discord community](https://libgdx.badlogicgames.com/community.html)! 
+
+### Gradle
+
+Add the following dependency to your game:
+```groovy
+  dependencies {
+        // Support for artemis-odb
+        compile "net.onedaybeard.artemis:artemis-odb:2.2.0"
+    }
+```
+
+For (optional) advanced features see [[weave automation with gradle|Weave-Automation]] and [[annotation processing|Annotation-Processor]]
 
 ### Maven
 
@@ -18,21 +31,10 @@ Jars can be downloaded manually from the maven repository:
 </dependency>
 ```
 
-See [[weave automation with maven|Weave-Automation]] and [[annotation processing|Annotation-Processor]] `1.4.0 only` to enable optional advanced features!
+For (optional) advanced features see [[weave automation with maven|Weave-Automation]] and [[annotation processing|Annotation-Processor]]
 
+### Direct Download
 
-### Gradle
-
-Add to your core module:
-```groovy
-  dependencies {
-        // Support for artemis-odb
-        compile "net.onedaybeard.artemis:artemis-odb:2.2.0"
-    }
-```
-
-See [[weave automation with gradle|Weave-Automation]] and [[annotation processing|Annotation-Processor]] `1.4.0 only` to enable optional advanced features!
-
-### GWT
-
-Check the [[GWT]] page.
+If you do not use maven or gradle, artemis-odb can be downloaded manually from the maven repository:
+ - **Main library:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb/2.2.0/
+ - **Command-line tool [cli]:** http://repo1.maven.org/maven2/net/onedaybeard/artemis/artemis-odb-cli/2.2.0/
