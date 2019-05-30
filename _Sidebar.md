@@ -8,7 +8,6 @@
   * [[Entity]]
   * [[Component]]
   * [[System]]
-    * [[Accessing Components|ComponentMapper]] 
 - **Intermediate**
   * [[Annotations]]
   * [[Dependency Injection|@Wire]]
