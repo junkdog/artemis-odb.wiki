@@ -18,8 +18,6 @@
   * [[Fluid API - Fast Prototyping|Fluid Entities]]
   * [[Auto Entity References|EntityLinkManager]]
   * [[Creating plugins|Writing Plugins]]
-- **Intermediate**
-  * [[Dependency Injection|@Wire]]
 - **Advanced**
   * [[Custom injection|Customized injection]]
   * [[Kotlin]]
