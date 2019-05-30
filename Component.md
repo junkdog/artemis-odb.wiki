@@ -7,9 +7,17 @@ public class Health extends Component {
 }
 ```
 
-Components are added/fetched and removed from entities using [[Component mappers|ComponentMapper]].
+#### Interacting with components
 
-In these examples we use `ComponentMapper<Position> mPosition;`
+Component mappers provide high performance component access and mutation from within a [[System|System]].  Component Mappers are as fast as [[Transmuters|Entity-Transmuter]].
+
+```java
+class MySystem extends IteratingSystem {
+  ComponentMapper<Position> mPosition; // You don't need to instance mappers yourself.
+}
+```
+
+Tip: [[IntellIJ Live Template for ComponentMapper]] - Save time!
 
 #### Add / Get
 
