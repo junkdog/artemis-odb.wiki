@@ -44,7 +44,6 @@ public class MySystem extends ... {
     private ComponentMapper<Position> mPosition;
     private MyOtherSystem myOtherSystem;
     private MyObject object;
-    private 
 }
 ```
 
