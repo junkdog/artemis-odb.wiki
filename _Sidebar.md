@@ -5,8 +5,6 @@
   * [[Making a Game|Making a Game]]
 - **Beginner**
   * [[World]]
-    * [[World Configuration|WorldConfiguration]]
-    * [[World Configuration Builder|WorldConfigurationBuilder]]
   * [[Entity]]
   * [[Component]]
     * [[Using components|Using-components]]
