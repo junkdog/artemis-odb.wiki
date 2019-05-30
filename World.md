@@ -1,6 +1,9 @@
-```World``` is an isolated container for your [[entities|Entity]], [[systems|EntitySystem]] and  [[components|Component]].
+You need a container for your entities, systems and components. The ```World``` is this container.
 
-### Creating World
+## Creating a World
+
+To assemble a world, you first configure it with `WorldConfigurationBuilder`.
+![](https://user-images.githubusercontent.com/6305602/58629394-b0139480-82dc-11e9-8384-971430da67b4.png)
 
 ```java
 WorldConfiguration config = new WorldConfigurationBuilder()
@@ -11,22 +14,40 @@ WorldConfiguration config = new WorldConfigurationBuilder()
 		new MySystemC(),
 	).build();
 
+// All systems initialized and injected. 
 World world = new World(config);
+
+// Instance entities and assets here, or via your systems and managers.
 ```
 
-See [[WorldConfigurationBuilder]]
+### Integrating world in your game.
 
-Upon world instantiation, all systems initialized and injected. Instance entities and assets via your systems and managers.
-
-### Processing World
-
-Call the following piece of code each frame to run the world.
+Typically games have a loop where the game gets updated and rendered each frame. Put the following logic in your game loop to have `World` iterate over all systems in order. 
 
 ```java
 world.setDelta(delta);
 world.process();
 ```
 
-### Filling your world
+## WorldConfigurationBuilder
 
-See [[Entity]], [[Component]]
+The builder is where you alter and extend the artemis-odb framework. Here you register systems, [[plugins|Writing-Plugins]] and [[inject Pojo|@Wire]]'s, and more advanced features like [[custom dependency injector|Customized-injection]]
+
+### Usage
+
+```java
+WorldConfiguration config = new WorldConfigurationBuilder()
+   .with( new MyManagerA(), new MyManagerB()  ) 
+   .with( new MySystemA(), new MySystemB(), new MySystemN()  )
+   .with( new MyPluginA(), new MyPluginB(), new MyPluginN()  )
+   .register( new MyDIResolver())
+   .build();
+```
+
+Order of addition is preserved, but can be overridden. This is especially useful for writing [[plugins|Writing-Plugins]].
+
+```java
+  // Systems and managers are called from highest to lowest priority. Default is `NORMAL`.
+  .with( WorldConfigurationBuilder.Priority.HIGH + 1, new MyPluginA())
+```
+
