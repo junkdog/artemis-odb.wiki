@@ -1,6 +1,6 @@
 - **[[Overview|Home]]**
 - **[[Concepts|Concepts]]**
-- **[[What is Artemis-odb?|About]]**
+- **[[Getting Started|Getting Started]]**
   * [[Quick Start|Quick Start]]
   * [[Platform support|Module-Overview]]
   * [[Compared to Ashley|Artemis-vs-Ashley:-(Don't)-Fight!]]
