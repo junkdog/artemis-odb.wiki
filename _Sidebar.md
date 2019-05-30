@@ -12,15 +12,14 @@
 - **More guides**
   * [[Performance Features]]
   * [[Custom Game Loop|InvocationStrategy]]
-  * [[Advanced Concepts]]
+  * [[Custom Injection|Customized injection]]
+  * [[Subscriptions|AspectSubscriptionManager]]
+  * [[Web/iOS/Android/Kotlin|Platforms]]
 - **[[Plugins]]**
   * [[Serialization API|Serialization]]
   * [[Fluid API - Fast Prototyping|Fluid Entities]]
   * [[Auto Entity References|EntityLinkManager]]
   * [[Creating plugins|Writing Plugins]]
-- **Advanced**
-  * [[Custom injection|Customized injection]]
-  * [[Kotlin]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
