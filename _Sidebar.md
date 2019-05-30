@@ -2,8 +2,6 @@
 - **[[Concepts|Concepts]]**
 - **[[Getting Started|Getting Started]]**
   * [[Quick Start|Quick Start]]
-  * [[Platform support|Module-Overview]]
-  * [[Compared to Ashley|Artemis-vs-Ashley:-(Don't)-Fight!]]
 - **Beginner**
   * [[World]]
     * [[World Configuration|WorldConfiguration]]
@@ -41,3 +39,5 @@
 - **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/2.2.0/index.html)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
 - **[[Tips and Tricks]]**
+- **API reference**
+   * [[Platform support|Module-Overview]]
