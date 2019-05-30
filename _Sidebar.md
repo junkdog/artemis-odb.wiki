@@ -5,9 +5,9 @@
   * [[Making a Game|Making a Game]]
 - **Beginner**
   * [[World]]
+  * [[System]]
   * [[Entity]]
   * [[Component]]
-  * [[System]]
 - **Intermediate**
   * [[Annotations]]
   * [[Dependency Injection|@Wire]]
