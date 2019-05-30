@@ -1,8 +1,8 @@
 - **[[Overview|Home]]**
 - **[[Concepts|Concepts]]**
 - **[[What is Artemis-odb?|About]]**
+  * [[Quick Start|Quick Start]]
   * [[Introduction to Entity Component Systems|Introduction-to-Entity-Systems]]
-  * [[Getting started|GettingStarted]]
   * [[Platform support|Module-Overview]]
   * [[Compared to Ashley|Artemis-vs-Ashley:-(Don't)-Fight!]]
 - **Beginner**
