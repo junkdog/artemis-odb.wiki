@@ -32,7 +32,7 @@ Aspects define a component pattern, allowing match entities with certain entitie
 
 Systems run continuously and iterate over entities that match a certain Aspect. Systems give entities behavior. System read and write the state of components, resulting in behavior.
 
-Artemis-odb allows systems to be used as a natural extension point for your game logic with `BaseSystem`.
+Systems in artemis-odb are a natural extension point for your game logic, entity related or otherwise.
 
 ### ComponentMapper
 
