@@ -1,6 +1,6 @@
 ## Artemis-odb
 
-[[Artemis-odb|About]] is a [high performance](https://github.com/junkdog/entity-system-benchmarks) java based [[Entity-Component-System|Introduction-to-Entity-Systems]] framework.
+Artemis-odb is a [high performance](https://github.com/junkdog/entity-system-benchmarks) java based [[Entity-Component-System|Introduction-to-Entity-Systems]] framework.
 
 It is actively maintained, and a continuation of the popular [Artemis](http://gamadu.com/artemis/).
 
