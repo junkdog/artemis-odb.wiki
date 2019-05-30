@@ -18,4 +18,4 @@ Check out the [[Quick Start Guide|Quick Start]] to jump straight into things.
 ### Community resources
 
 - The #ecs channel at [libGDX discord community](https://libgdx.badlogicgames.com/community.html)
-- Post an issue ticket.
+- [Post an issue ticket](https://github.com/junkdog/artemis-odb/issues/new/choose).
