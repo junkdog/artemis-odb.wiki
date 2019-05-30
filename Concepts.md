@@ -4,7 +4,11 @@ A short introduction to the basic concepts in artemis-odb in a nutshell.
 
 ### Entity Component System (ECS)
 
-Artemis-odb is a high performance implementation of ECS, an architectural pattern that attempts to solve the issues with deep and wide hierarchies. It separates data from behavior and prefers composition over inheritance. It is considered to make code easier to extend and maintain. This has several other [[advantages|benefits]].
+ECS is an architectural pattern that attempts to solve the issues with deep and wide hierarchies. It separates data from behavior and prefers composition over inheritance. It is considered to make code easier to extend and maintain. This has several other [[advantages|benefits]].
+
+### Artemis-odb
+
+Artemis is a high performance Entity System framework for games, written in Java, and is a framework to manage entities in a game world. It is inspired by [Entity Systems are the future of MMORPG](http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/) blog series by Adam Martin. We also borrowed ideas from Ted Brown who implemented a [simple high-performance Entity System in Processing](http://www.openprocessing.org/visuals/?visualID=18023) based on Adam Martin's blog.
 
 ### World
 
