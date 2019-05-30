@@ -13,7 +13,6 @@
   * [[Aspect]]
     * [[Using aspects|Using-aspects]]
   * [[System]]
-    * [[Available types|System types]]
     * [[Accessing Components|ComponentMapper]] 
 - **Intermediate**
   * [[Annotations]]
@@ -35,9 +34,10 @@
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
-- **[JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/2.2.0/index.html)**
 - **[Benchmarks](https://github.com/junkdog/entity-system-benchmarks)**
 - **[[Tips and Tricks]]**
 - **API reference**
-   * [[Platform support|Module-Overview]]
+   * [JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/2.2.0/index.html)
    * [[Lifecycle - World, Entity, Component|Lifecycles]]
+   * [[System hierarchy|System types]]
+   * [[Platform support|Module-Overview]]
