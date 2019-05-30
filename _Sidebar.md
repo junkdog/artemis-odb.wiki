@@ -27,7 +27,7 @@
   * **[[Game Gallery]]**
   * **[[Tools and Frameworks|Extensions]]**
 - **[[Tips and Tricks]]**
-- **API reference**
+- **[[API reference]]**
    * [JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/2.2.0/index.html)
    * [[Module Overview]]
    * [[Lifecycle - World, Entity, Component|Lifecycles]]
