@@ -10,7 +10,7 @@ Some lifecycle events are postponed to the end of `world.process` (see entity de
 
 ### Entity deletion lifecycle
 
-When you delete an entity, it will still exist for the engine while the world processes. However, between each system entity subscriptions are updated and this effectively hides the entity from all systems.
+When you delete an entity, it will still exist for the engine while the world processes. However, between each system entity subscriptions are updated and this effectively hides the entity from other systems still to be processed.
 
 Accessing entities that have been deleted and are still active is discouraged as subscription listeners might alter an entities composition upon deletion (release components etc).
 
