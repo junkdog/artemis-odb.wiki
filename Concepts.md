@@ -4,7 +4,7 @@ A short introduction to the basic concepts in artemis-odb in a nutshell.
 
 ### Entity Component System (ECS)
 
-ECS is an architectural pattern that attempts to solve the issues with deep and wide hierarchies. It separates data from behavior and prefers composition over inheritance. It is considered to make code easier to extend and maintain. This has several other [[advantages|benefits]].
+ECS is an architectural pattern that attempts to solve the issues with deep and wide hierarchies. It separates data from behavior and prefers composition over inheritance. It is considered to make code easier to extend and maintain. This has several other [[advantages|benefits]]. Read more about ECS [[here|Introduction-to-Entity-Systems]].
 
 ### Artemis-odb
 
