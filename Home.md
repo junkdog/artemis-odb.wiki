@@ -4,6 +4,15 @@ Artemis-odb is a [high performance](https://github.com/junkdog/entity-system-ben
 
 It is actively maintained, and a continuation of the popular [Artemis](http://gamadu.com/artemis/).
 
+- **[[Getting started guide|Getting Started]]**
+- **[[Downloads and quickstart|Quick Start]]**
+- **[JavaDoc 2.2.0](http://junkdog.github.io/javadoc/artemis-odb/2.2.0/)**
+
+### Resources
+- [Changelog](https://github.com/junkdog/artemis-odb/blob/master/CHANGELOG.md)
+- [[Game Gallery]]
+- [[Upgrade instructions]]
+
 ### Highlights
 - Full Android, [[GWT]], iOS support.
 - High performance, GC-friendly, [[less boilerplate|@Wire]]!
@@ -12,17 +21,3 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 - Convenient [[dependency matrices|Component Dependency Matrix]] for your components and systems.
 - [[Fluid interface generator|Fluid Entities]] for convenient entity access and assembly.
 - [[Managed Links|EntityLinkManager]] to clean up dead entity references.
-
-### Quickstart
-- **[[Download Artemis|GettingStarted]]**
-- **[JavaDoc 2.2.0](http://junkdog.github.io/javadoc/artemis-odb/2.2.0/)**
-- [Google group](https://groups.google.com/forum/#!forum/artemis-odb)
-- [Changelog](https://github.com/junkdog/artemis-odb/blob/master/CHANGELOG.md)
-- [[Game Gallery]]
-
-## Upgrading
-- **[[2.0.0 upgrade instructions|Upgrading Checklist 2.0.0]]**
-- **[[1.0.0 upgrade instructions|Upgrading Checklist 1.0.0]]**
-- **[[0.11 upgrade instructions|Upgrading Checklist 0.11]]**
-- **[[0.10 upgrade instructions|Upgrading Checklist 0.10]]**
-- **[[0.7 upgrade instructions|Upgrading Checklist]]**
