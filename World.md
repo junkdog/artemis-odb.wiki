@@ -29,7 +29,7 @@ world.setDelta(delta);
 world.process();
 ```
 
-![](https://user-images.githubusercontent.com/6305602/58630734-9c6a2d00-82e0-11e9-8a26-5e70b991bc0f.png)
+![](https://user-images.githubusercontent.com/6305602/58630936-3a5df780-82e1-11e9-99f9-df742b8bce86.png)
 
 ## WorldConfigurationBuilder
 
