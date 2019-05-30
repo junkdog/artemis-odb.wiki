@@ -19,6 +19,7 @@
   * [[Serialization API|Serialization]]
   * [[Fluid API - Fast Prototyping|Fluid Entities]]
   * [[Auto Entity References|EntityLinkManager]]
+  * [[Operations/Actions DSL|Actions Plugin]]
   * [[Creating plugins|Writing Plugins]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
