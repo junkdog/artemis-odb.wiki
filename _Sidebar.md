@@ -4,7 +4,7 @@
   * [[Quick Start|Quick Start]]
   * [[Making a Game|Making a Game]]
   * [[Best Practices|Best-Practices]]
-- **Beginner**
+- **Using**
   * [[World]]
   * [[System]]
   * [[Entity]]
