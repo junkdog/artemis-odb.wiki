@@ -17,7 +17,7 @@ WorldConfiguration config = new WorldConfigurationBuilder()
 // All systems initialized and injected. 
 World world = new World(config);
 
-// Instance entities and assets here, or via your systems and managers.
+// Instance entities and assets here, or via your systems.
 ```
 
 ### Integrating world in your game.
@@ -28,8 +28,6 @@ Typically games have a loop where the game gets updated and rendered each frame.
 world.setDelta(delta);
 world.process();
 ```
-
-![](https://user-images.githubusercontent.com/6305602/58630936-3a5df780-82e1-11e9-99f9-df742b8bce86.png)
 
 ## WorldConfigurationBuilder
 
