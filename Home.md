@@ -15,7 +15,7 @@ It is actively maintained, and a continuation of the popular [Artemis](http://ga
 
 ### Highlights
 - Full Android, [[GWT]], iOS support.
-- High performance, GC-friendly, [[less boilerplate|@Wire]]!
+- High performance, GC-friendly, less boilerplate!
 - Optional [[pooled|@PooledWeaver]] components, leveraged by [[bytecode weaving|Bytecode weaving]].
 - [[Serialization]], json or binary.
 - Convenient [[dependency matrices|Component Dependency Matrix]] for your components and systems.
