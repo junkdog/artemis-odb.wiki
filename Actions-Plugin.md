@@ -2,7 +2,7 @@
 
 An Actions mini-DSL for [artemis-odb](https://github.com/junkdog/artemis-odb)
 entities, built on top of [libgdx](https://github.com/libgdx/libgdx). Inspired by similar
-Actions APIs, especially that of libgdx.
+Actions APIs, especially that of libgdx. <br/>See [[artemis-odb-contrib alternative to orion|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Operations-Plugin]].
 
 Provides a core collection of operations, and a simple-to-use framework for building
 custom, project-specific operations.
