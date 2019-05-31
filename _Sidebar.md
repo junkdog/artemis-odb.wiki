@@ -22,6 +22,7 @@
   * [[Actions DSL|Actions Plugin]]
   * [[Event Bus|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/EventBasics]]
   * [[System Profiler|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Profiler-Plugin]]
+  * [[Lifecycle Debugger|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Debugger-Plugin]]
   * [[Creating plugins|Writing Plugins]]
 - **Extensions and Libraries**
   * **[[Game Gallery]]**
