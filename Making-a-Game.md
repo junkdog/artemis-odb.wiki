@@ -25,11 +25,7 @@ public class Hello extends Component {
 
 Create `HelloWorldSystem.java` in package `my.game.systems` containing:
 
-```
-
-/**
- * @author Daan van Yperen
- */
+```java
 @All(Hello.class)
 public class HelloWorldSystem extends IteratingSystem {
 
