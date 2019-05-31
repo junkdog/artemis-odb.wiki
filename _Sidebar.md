@@ -25,8 +25,8 @@
   * [[Lifecycle Debugger|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Debugger-Plugin]]
   * [[Singleton Components|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Singleton Plugin]]
   * [[Creating plugins|Writing Plugins]]
-- **Extensions and Libraries**
-- **[[Game Gallery]]** / **[[Tools and Frameworks|Extensions]]**
+- **[[Game Gallery]]**
+- **[[Tools and Frameworks|Extensions]]**
 - **[[API reference]]**
    * [JavaDoc](http://junkdog.github.io/javadoc/artemis-odb/2.2.0/index.html)
    * [[Module Overview]]
