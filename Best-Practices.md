@@ -1,17 +1,5 @@
 Some conventions and best practices while using odb.
 
-## System best practices
-
-- Operate on entity subscriptions using IteratingSystem.
-- Implement supporting services using BaseSystem.
-- Favor small systems over less systems.
-- Avoid coupling systems whenever possible. 
-- Avoid coupling systems that operate on entities.
-- Put shared code in dedicated utility Pojo's or systems.
-- Consider decoupling systems using [[singleton components|Shttps://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Singleton%20Plugin]] or events.
-- Avoid a deep system hierarchy, keep it flat.
-- Avoid initializing in system constructors.
-
 ## Entity best practices
 
 - Use `int` entities and API calls, instead of the legacy `Entity` API calls.
@@ -37,6 +25,24 @@ Some conventions and best practices while using odb.
 - You'll be typing component names a lot, avoid the `Component` class name suffix.
 - Mark components with unserializable information with `@Transient`.
 - Do not alter composition of deleted entities.
+
+## System best practices
+
+- Operate on entity subscriptions using IteratingSystem.
+- Implement supporting services using BaseSystem.
+- Favor small systems over less systems.
+- Avoid a deep system hierarchy, keep it flat.
+- Avoid initializing in system constructors.
+
+## Decoupling systems
+Always look for ways to decouple systems. 
+
+![](https://user-images.githubusercontent.com/6305602/58748422-c6565780-8478-11e9-8b90-123556061f70.png)
+
+- Put code with multiple call sites in dedicated utility Pojo's or systems.
+- Avoid coupling systems whenever possible. 
+- Avoid coupling systems that operate on entities.
+- Consider decoupling systems using [[singleton components|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Singleton%20Plugin]] or events. (pass data, don't chain behavior).
 
 ## Iterating entities best practices
 
