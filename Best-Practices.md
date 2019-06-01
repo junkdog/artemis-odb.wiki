@@ -5,34 +5,33 @@ Some conventions and best practices while using odb.
 - Use `int` entities and API calls, instead of the legacy `Entity` API calls.
 - Beware the intricacies of the [[entity lifecycle|https://github.com/junkdog/artemis-odb/wiki/Lifecycles#entity-deletion-lifecycle]]. 
   - Subscriptions are frozen during system processing and do not reflect deleted or new entities.
-- Prefer systems over entities for singletons.
 - Consider using [[Fluid-Entities]], but only if you hate typing.
 
 ## Components best practices
 
-- Avoid logic in components, use [[entity systems|EntitySystem]] instead.
-- Strive for reusability in your components.
-  - Limit the amount of fields to the smallest amount possible. A component with position, rotation, sprite hurts re usability.
+- Put data in components, behavior in [[entity systems|EntitySystem]].
+- Strive for reusable components.
+  - Limit the amount of component fields. A component with position, rotation, sprite limits the use cases of the component.
   - Avoid repeating the same information across multiple components.
-- Strive for primitives, strings and simple data as component fields. This is easier to persist and network.
 - Use entity references judiciously. They go stale when you delete them elsewhere and cause bugs.
     - Consider letting [[odb manage entity references|https://github.com/junkdog/artemis-odb/wiki/EntityLinkManager]] for you.
     - Consider referring to entities via identifiers like [[tag|TagManager]] or [[group|GroupManager]]. 
     - Or manage the references via a system or manager by listening in on the EntitySubscription.
-- Prefer component mappers over [[Entity-Transmuter]].
 - Use [[prefabs]] or [[Entity-Transmuter]] for high volume creation of entities, like particles.
+- Prefer component mappers over [[Entity-Transmuter]] in other cases.
 - Consider using [[IDE Code Templates]] for adding component mappers quickly.
-- You'll be typing component names a lot, avoid the `Component` class name suffix.
+- Consider skipping the `Component` class name suffix. You'll be typing component names a lot.
+- Strive for primitives, strings and simple data as component fields. This is easier to persist and network.
 - Mark components with unserializable information with `@Transient`.
-- Do not alter composition of deleted entities.
+- Beware altering deleted entities.
 
 ## System best practices
 
+- Favor small systems over less systems.
+- Avoid initializing in system constructors.
+- Avoid a deep system hierarchy, keep it flat.
 - Operate on entity subscriptions using IteratingSystem.
 - Implement supporting services using BaseSystem.
-- Favor small systems over less systems.
-- Avoid a deep system hierarchy, keep it flat.
-- Avoid initializing in system constructors.
 
 ## Decoupling systems
 Always look for ways to decouple systems. 
