@@ -1,5 +1,17 @@
 Some conventions and best practices while using odb.
 
+## System best practices
+
+- Operate on entity subscriptions using IteratingSystem.
+- Implement supporting services using BaseSystem.
+- Favor small systems over less systems.
+- Avoid coupling systems whenever possible. 
+- Avoid coupling systems that operate on entities.
+- Put shared code in dedicated utility Pojo's or systems.
+- Consider decoupling systems using [[singleton components|Shttps://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Singleton%20Plugin]] or events.
+- Avoid a deep system hierarchy, keep it flat.
+- Avoid initializing in system constructors.
+
 ## Entity best practices
 
 - Use `int` entities and API calls, instead of the legacy `Entity` API calls.
