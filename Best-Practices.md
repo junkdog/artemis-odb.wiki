@@ -1,8 +1,14 @@
-## Entities
+Some conventions and best practices while using odb.
+
+## Entity best practices
 
 - Use `int` entities and API calls, instead of the legacy `Entity` API calls.
+- Beware the intricacies of the [[entity lifecycle|https://github.com/junkdog/artemis-odb/wiki/Lifecycles#entity-deletion-lifecycle]]. 
+  - Subscriptions are frozen during system processing and do not reflect deleted or new entities.
+- Prefer systems over entities for singletons.
+- Consider using [[Fluid-Entities]], but only if you hate typing.
 
-## Components
+## Components best practices
 
 - Avoid logic in components, use [[entity systems|EntitySystem]] instead.
 - Strive for reusability in your components.
@@ -18,3 +24,15 @@
 - Consider using [[IDE Code Templates]] for adding component mappers quickly.
 - You'll be typing component names a lot, avoid the `Component` class name suffix.
 - Mark components with unserializable information with `@Transient`.
+- Do not alter composition of deleted entities.
+
+## Iterating entities best practices
+
+Fastest (and verbose) way to iterate entity identifiers: 
+```java
+IntBag entities = subscription.getEntities();
+int[] ids = entities.getData();
+for (int i = 0, s = entities.size(); s > i; i++) {
+     // do something with ids[i]
+}
+```
