@@ -44,6 +44,12 @@ Always look for ways to decouple systems.
 - Avoid coupling systems that operate on entities.
 - Consider decoupling systems using [[singleton components|https://github.com/DaanVanYperen/artemis-odb-contrib/wiki/Singleton%20Plugin]] or events. (pass data, don't chain behavior).
 
+## Aspects
+
+- Beware the performance of creating aspects at runtime. 
+- Avoid creating aspects in tight loops.
+- Use the aspect annotations over `Aspect.all` builder whenever possible.
+
 ## Iterating entities best practices
 
 Fastest (and verbose) way to iterate entity identifiers: 
