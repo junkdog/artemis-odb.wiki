@@ -234,6 +234,13 @@ Ludum Dare entry.
 - [play](http://www.mostlyoriginal.net/games/minionfactorium/html/)
 - [ludum dare site](http://ludumdare.com/compo/ludum-dare-33/?action=preview&uid=22396)
 
+
+
+#### MMORPG Argentum Online Java (Rewrite Argentum Online in Java)
+[[https://raw.githubusercontent.com/ao-libre/ao-java/master/src/main/resources/readme-example.png|width=450px]]
+- [source](https://github.com/ao-libre/ao-java)
+
+
 #### MMORPG Argentum Online client
 [[http://puu.sh/9LbMw/0276ff86e7.png|width=450px]]
 - [source](https://github.com/rtroncoso/MobClient)
