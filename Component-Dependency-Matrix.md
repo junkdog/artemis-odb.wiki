@@ -24,8 +24,8 @@ Currently not compatible with the Fluid Entity API.
                 </execution>
             </executions>
         </plugin>
-    <plugins>
-<build>
+    </plugins>
+</build>
 ```
 
 ### From the command line
