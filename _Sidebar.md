@@ -12,9 +12,9 @@
 - **More guides**
   * [[Performance Features]]
   * [[Custom Game Loop|InvocationStrategy]]
-  * [[Custom Injection|Customized injection]]
   * [[Subscriptions|AspectSubscriptionManager]]
   * [[Web/iOS/Android/Kotlin|Platforms]]
+  * [[Custom Injection|Customized injection]]
 - **[[Plugins]]**
   * [[Serialization API|Serialization]]
   * [[Fluid API - Fast Prototyping|Fluid Entities]]
