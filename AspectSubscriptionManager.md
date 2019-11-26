@@ -10,7 +10,8 @@ You can subscribe to entities that match a certain [[Aspect]]. You can use this 
 ### Retrieve entity list
 
 ```java
-EntitySubscription subscription = world.getAspectSubscriptionManager().get(Aspect.all(ComponentY.class));
+EntitySubscription subscription = world.getAspectSubscriptionManager()
+        .get(Aspect.all(ComponentY.class));
 IntBag entityIds = subscription.getEntities();
 ```
 
@@ -22,7 +23,8 @@ Note that the bag is only valid while the system is being processed. Don't hold 
 1. Fetch subscription and add listener.
 
 ```java
-EntitySubscription subscription = world.getAspectSubscriptionManager().get(Aspect.all(ComponentY.class));
+EntitySubscription subscription = world.getAspectSubscriptionManager()
+        .get(Aspect.all(ComponentY.class));
 
 subscription.addSubscriptionListener(new EntitySubscription.SubscriptionListener() {
     @Override
