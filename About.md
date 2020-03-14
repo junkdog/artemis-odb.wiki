@@ -1,1 +1,1 @@
-Is this possible?
+Ok, how can I edit your wiki? You should check your permissions ;)
