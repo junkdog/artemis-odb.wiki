@@ -21,7 +21,7 @@ public class BunnyTemplate extends Prefab {
 }
 ```
 
-See [libgdx-json#using-the-serializer]() for instructions on how to create `bunny.json` in the first place.
+See [libgdx-json#using-the-serializer](https://github.com/junkdog/artemis-odb/wiki/libgdx-json#using-the-serializer) for instructions on how to create `bunny.json` in the first place.
 
 ### Using prefab
 
