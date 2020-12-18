@@ -147,8 +147,6 @@ Rogue-like-like Pyramid Simulator
 - [component matrix][tu-cdm]
 
 #### [Tox][tox] by [@DaanVanYperen][dvy]
-[[http://7drl.org/wp-content/uploads/2014/03/featured_tox-479x270.png|width=450px]]
-
 - [source][tox-src]
 - [play][tox-play]
 
@@ -158,8 +156,6 @@ Rogue-like-like Pyramid Simulator
 - [source][zc-src] (ported from Ashley)
 
 #### [Super Christmas Teeth Basher 5000][sctb5k] by [@DaanVanYperen][dvy]
-[[http://ludumdare.com/compo/wp-content/compo2//308734/22396-shot2.png-eq-900-500.jpg|width=450px]]
-
 - [source](http://ludum.mostlyoriginal.net/game/teeth/teeth-ld28-src.zip)
 - [ludum dare][sctb5k]
 
