@@ -3,7 +3,7 @@
 
 #### Stardust Island by CommonWombat
 
-[[https://i.imgur.com/KZ9vGNh.png|width=450px]]
+[[https://i.imgur.com/NBkVVWr.png|width=450px]]
 
 Example use of fluid entities.
 
