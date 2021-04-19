@@ -31,7 +31,7 @@ world.process();
 
 ## WorldConfigurationBuilder
 
-The builder is where you alter and extend the artemis-odb framework. Here you register systems, [[plugins|Writing-Plugins]] and [[inject Pojo|@Wire]]'s, and more advanced features like [[custom dependency injector|Customized-injection]]
+The builder is where you alter and extend the artemis-odb framework. Here you register systems, [[plugins|Writing-Plugins]] and [[inject Pojo|Injecting-non-artemis-dependencies]]'s, and more advanced features like [[custom dependency injector|Customized-injection]]
 
 ### Usage
 
