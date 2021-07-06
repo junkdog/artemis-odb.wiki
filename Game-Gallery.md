@@ -1,5 +1,13 @@
 ## Artemis-odb games
 
+#### Doctor Shrink by [@DaanVanYperen][dvy] and Flaterectomy.
+
+[[https://static.jam.vg/raw/64d/z/3f920.png|width=450px]]
+
+Example use of physics box2d and fluid entities, targets HTML5.
+- [ludum dare](https://ldjam.com/events/ludum-dare/48/doctor-shrink)
+- [source](https://github.com/DaanVanYperen/odb-doctor-shrink/)
+- [play](http://www.mostlyoriginal.net/play-doctorshrink/)
 
 #### Stardust Island by CommonWombat
 
