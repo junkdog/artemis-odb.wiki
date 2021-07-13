@@ -99,5 +99,22 @@ You need to separate your components into a separate gradle module, and add the 
 
 10. Run `gradle core:compile`. If it worked you should find generated source in `(core module)/build/generated-sources/fluid/`.
 
-See https://github.com/DaanVanYperen/libgdx-artemis-quickstart/commit/11dc6631bc7ce4e79dee6ff93018c8a94ecc7918 for a 
+See https://github.com/DaanVanYperen/libgdx-artemis-quickstart/commit/11dc6631bc7ce4e79dee6ff93018c8a94ecc7918 for an example
 
+### Performance tip
+
+When compiling with gradlew fluid -i, the fluid plugin can be seen scanning loads of extra artifacts. To speed up compilation exclude artifacts using the following preference setting. Alternatively limit the supplied classpath.
+
+```groovy
+fluid {
+    preferences.excludeFromClasspath += [
+            // speed up compilation by skipping dependencies without components.
+            "guava-",
+            "reflections-",
+            "commons-lang3-",
+            "javapoet-",
+            "fast-classpath-scanner-",
+            "commons-io-",
+            "javassist-",
+    ]
+```
