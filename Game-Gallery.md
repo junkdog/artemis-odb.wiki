@@ -9,7 +9,7 @@ Example use of physics box2d and fluid entities, targets HTML5.
 - [source](https://github.com/DaanVanYperen/odb-doctor-shrink/)
 - [play](http://www.mostlyoriginal.net/play-doctorshrink/)
 
-#### Stardust Island by CommonWombat
+#### The Isle of Elanor by CommonWombat
 
 [[https://i.imgur.com/NBkVVWr.png|width=450px]]
 
