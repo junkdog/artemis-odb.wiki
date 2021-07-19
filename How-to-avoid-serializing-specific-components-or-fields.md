@@ -11,6 +11,6 @@ MyComponent extends Component {
 ```java
 MyComponent extends Component {
     public transient String skipMe;
-    public transient String includeMe;
+    public String includeMe;
 }
 ```
