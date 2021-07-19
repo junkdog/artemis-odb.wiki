@@ -13,3 +13,4 @@ I want to generate:
 - [[Saving extra metadata?|Serialization Metadata]]
 - [[JSON format structure|Json Save Format]]
 - [[How to avoid giant json files and stack overflows|Model for Serialization]]
+- [[How to avoid serializing specific components or fields]]
