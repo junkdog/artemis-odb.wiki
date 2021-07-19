@@ -6,7 +6,7 @@ MyComponent extends Component {
 }
 ```
 
-### Don't serialize field by class
+### Don't serialize field
 
 ```java
 MyComponent extends Component {
