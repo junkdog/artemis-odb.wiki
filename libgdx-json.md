@@ -5,7 +5,16 @@ The module is the recommended json serializer when using LibGDX or when you plan
 ## Setup
 
 1. Add `artemis-odb-serializer-json-libgdx` module as dependency to your gradle/maven configuration. To your core module for LibGDX projects.
-2. Add the required manager and configure the json backend:
+2. To your Html module: <p>
+    ``` implementation "net.onedaybeard.artemis:artemis-odb-serializer:$artemisOdbVersion:sources"``` <br>
+        ```implementation "net.onedaybeard.artemis:artemis-odb-serializer-json-libgdx:$artemisOdbVersion:sources"```
+3. To your GdxDefinition.gwt.xml:
+    ``` <inherits name="com.artemis-json-libgdx" />```
+
+ 
+
+
+4. Add the required manager and configure the json backend:
 ```java
      final WorldSerializationManager manager = new WorldSerializationManager();
      World world = new World(new WorldConfiguration().setSystem(manager));
