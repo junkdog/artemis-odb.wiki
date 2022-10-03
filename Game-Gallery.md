@@ -1,5 +1,11 @@
 ## Artemis-odb games
 
+
+#### Riiablo by Collin Smith
+
+- [source](https://github.com/collinsmith/riiablo)
+
+
 #### Doctor Shrink by [@DaanVanYperen][dvy] and Flaterectomy.
 
 [[https://static.jam.vg/raw/64d/z/3f920.png|width=450px]]
